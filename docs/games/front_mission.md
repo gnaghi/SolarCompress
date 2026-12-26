@@ -1,0 +1,1779 @@
+# Front Mission (Japan)
+
+Compressed data found in the ROM described below.
+
+| ROM | |
+|---|---|
+| Size | 3145728 bytes (0x300000), no copier header |
+| CRC-32 | `FE27E061` |
+| SHA-1 | `415a01c011a8294630315a2af29f8da5a4645ef4` |
+| Mapping | HiROM |
+| Listed in "Blocks" below | 1702 blocks, 1754067 bytes (56 % of the ROM) |
+
+## Formats
+
+| Format | No. | Routine | Blocks | Compressed | Decompressed | Content |
+|---|---:|---|---:|---:|---:|---|
+| `SC_FRONT_MISSION_2` | 162 | `$C0:8E0C` | 1600 | 1566293 | 2849652 | graphics, tilemaps, data |
+| `SC_FRONT_MISSION_TILES` | 252 | `$C1:05DD` | 102 | 187774 | 425120 | tiles |
+| `SC_SNES_BRR` | 114 | sound chip | 89 | 264177 | 939296 | sound samples: [list below](#sound-samples) |
+
+Format details: [FORMATS.md](../FORMATS.md).
+
+## Where the addresses come from
+
+- Table `$CF:2000` holds one 3-byte pointer per file, whatever the format: the caller knows which one applies.
+
+Groups of 3-byte pointers (low, high, bank) to the blocks below, found by a search of the ROM. "Step" is the distance
+between two pointers; entries may repeat, and a few may belong to something else.
+
+| File offset | Address | Step | Entries | Different blocks |
+|---|---|---:|---:|---:|
+| `0x0F2000` | `$CF:2000` | 3 | 1702 | 1702 |
+
+## Not covered
+
+- `0x0BB400` seems to hold palettes, not a compression.
+
+## Blocks
+
+Sizes are in bytes. "Tiles?" is an automatic guess of the tile depth, right about 95 % of the time on known tiles;
+empty = 2bpp tiles, tilemap, palette or other data. "Pointer at" gives file offsets, two at most.
+
+| File offset | Address | Format | Compressed | Decompressed | Tiles? | Pointer at |
+|---|---|---|---:|---:|---|---|
+| `0x0F33F2` | `$CF:33F2` | FRONT_MISSION_2 | 20 | 128 |  | `0x0F2000` |
+| `0x0F3406` | `$CF:3406` | FRONT_MISSION_2 | 827 | 3072 | 4bpp | `0x0F2003` |
+| `0x0F3741` | `$CF:3741` | FRONT_MISSION_TILES | 295 | 832 |  | `0x0F2006` |
+| `0x0F3869` | `$CF:3869` | FRONT_MISSION_TILES | 775 | 1152 |  | `0x0F2009` |
+| `0x0F3B70` | `$CF:3B70` | FRONT_MISSION_2 | 86 | 192 |  | `0x0F200C` |
+| `0x0F3BC6` | `$CF:3BC6` | FRONT_MISSION_2 | 135 | 128 |  | `0x0F200F` |
+| `0x0F3C4D` | `$CF:3C4D` | FRONT_MISSION_2 | 128 | 128 |  | `0x0F2012` |
+| `0x0F3CCD` | `$CF:3CCD` | FRONT_MISSION_2 | 107 | 128 |  | `0x0F2015` |
+| `0x0F3D38` | `$CF:3D38` | FRONT_MISSION_2 | 102 | 128 |  | `0x0F2018` |
+| `0x0F3D9E` | `$CF:3D9E` | FRONT_MISSION_2 | 8408 | 8192 | 4bpp | `0x0F201B` |
+| `0x0F5E76` | `$CF:5E76` | FRONT_MISSION_2 | 5908 | 8192 | 4bpp | `0x0F201E` |
+| `0x0F758A` | `$CF:758A` | FRONT_MISSION_2 | 1364 | 2080 | 4bpp | `0x0F2021` |
+| `0x0F7ADE` | `$CF:7ADE` | FRONT_MISSION_2 | 8425 | 8192 | 4bpp | `0x0F2024` |
+| `0x0F9BC7` | `$CF:9BC7` | FRONT_MISSION_2 | 3309 | 3392 | 4bpp | `0x0F2027` |
+| `0x0FA8B4` | `$CF:A8B4` | FRONT_MISSION_TILES | 60 | 160 |  | `0x0F202A` |
+| `0x0FA8F0` | `$CF:A8F0` | FRONT_MISSION_2 | 9 | 32 |  | `0x0F202D` |
+| `0x0FA8F9` | `$CF:A8F9` | FRONT_MISSION_2 | 26 | 33 |  | `0x0F2030` |
+| `0x0FA913` | `$CF:A913` | FRONT_MISSION_2 | 35 | 37 |  | `0x0F2033` |
+| `0x0FA936` | `$CF:A936` | FRONT_MISSION_2 | 476 | 1056 | 4bpp | `0x0F2036` |
+| `0x0FAB12` | `$CF:AB12` | FRONT_MISSION_2 | 341 | 768 | 4bpp | `0x0F2039` |
+| `0x0FAC67` | `$CF:AC67` | FRONT_MISSION_2 | 305 | 768 | 4bpp | `0x0F203C` |
+| `0x0FAD98` | `$CF:AD98` | FRONT_MISSION_2 | 351 | 717 | 4bpp | `0x0F203F` |
+| `0x0FAEF7` | `$CF:AEF7` | FRONT_MISSION_2 | 229 | 640 |  | `0x0F2042` |
+| `0x0FAFDC` | `$CF:AFDC` | FRONT_MISSION_2 | 220 | 640 |  | `0x0F2045` |
+| `0x0FB0B8` | `$CF:B0B8` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F2048` |
+| `0x0FB1A4` | `$CF:B1A4` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F204B` |
+| `0x0FB283` | `$CF:B283` | FRONT_MISSION_2 | 351 | 717 | 4bpp | `0x0F204E` |
+| `0x0FB3E2` | `$CF:B3E2` | FRONT_MISSION_2 | 226 | 640 | 4bpp | `0x0F2051` |
+| `0x0FB4C4` | `$CF:B4C4` | FRONT_MISSION_2 | 224 | 640 | 3bpp | `0x0F2054` |
+| `0x0FB5A4` | `$CF:B5A4` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F2057` |
+| `0x0FB67B` | `$CF:B67B` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F205A` |
+| `0x0FB780` | `$CF:B780` | FRONT_MISSION_2 | 343 | 944 | 4bpp | `0x0F205D` |
+| `0x0FB8D7` | `$CF:B8D7` | FRONT_MISSION_2 | 255 | 640 | 4bpp | `0x0F2060` |
+| `0x0FB9D6` | `$CF:B9D6` | FRONT_MISSION_2 | 277 | 640 | 4bpp | `0x0F2063` |
+| `0x0FBAEB` | `$CF:BAEB` | FRONT_MISSION_2 | 343 | 944 | 4bpp | `0x0F2066` |
+| `0x0FBC42` | `$CF:BC42` | FRONT_MISSION_2 | 276 | 640 | 4bpp | `0x0F2069` |
+| `0x0FBD56` | `$CF:BD56` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F206C` |
+| `0x0FBE42` | `$CF:BE42` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F206F` |
+| `0x0FBE47` | `$CF:BE47` | FRONT_MISSION_2 | 10 | 512 |  | `0x0F2072` |
+| `0x0FBE51` | `$CF:BE51` | FRONT_MISSION_2 | 10 | 512 |  | `0x0F2075` |
+| `0x0FBE5B` | `$CF:BE5B` | FRONT_MISSION_2 | 189 | 585 |  | `0x0F2078` |
+| `0x0FBF18` | `$CF:BF18` | FRONT_MISSION_2 | 9 | 384 |  | `0x0F207B` |
+| `0x0FBF21` | `$CF:BF21` | FRONT_MISSION_2 | 9 | 384 |  | `0x0F207E` |
+| `0x0FBF2A` | `$CF:BF2A` | FRONT_MISSION_2 | 189 | 585 |  | `0x0F2081` |
+| `0x0FBFE7` | `$CF:BFE7` | FRONT_MISSION_2 | 9 | 384 |  | `0x0F2084` |
+| `0x0FBFF0` | `$CF:BFF0` | FRONT_MISSION_2 | 9 | 384 |  | `0x0F2087` |
+| `0x0FBFF9` | `$CF:BFF9` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F208A` |
+| `0x0FBFFE` | `$CF:BFFE` | FRONT_MISSION_2 | 9 | 384 |  | `0x0F208D` |
+| `0x0FC007` | `$CF:C007` | FRONT_MISSION_2 | 9 | 384 |  | `0x0F2090` |
+| `0x0FC010` | `$CF:C010` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F2093` |
+| `0x0FC01D` | `$CF:C01D` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F2096` |
+| `0x0FC02A` | `$CF:C02A` | FRONT_MISSION_2 | 143 | 640 |  | `0x0F2099` |
+| `0x0FC0B9` | `$CF:C0B9` | FRONT_MISSION_2 | 132 | 640 |  | `0x0F209C` |
+| `0x0FC13D` | `$CF:C13D` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F209F` |
+| `0x0FC148` | `$CF:C148` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20A2` |
+| `0x0FC153` | `$CF:C153` | FRONT_MISSION_2 | 143 | 640 |  | `0x0F20A5` |
+| `0x0FC1E2` | `$CF:C1E2` | FRONT_MISSION_2 | 131 | 640 |  | `0x0F20A8` |
+| `0x0FC265` | `$CF:C265` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20AB` |
+| `0x0FC270` | `$CF:C270` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20AE` |
+| `0x0FC27B` | `$CF:C27B` | FRONT_MISSION_2 | 193 | 640 |  | `0x0F20B1` |
+| `0x0FC33C` | `$CF:C33C` | FRONT_MISSION_2 | 239 | 640 | 4bpp | `0x0F20B4` |
+| `0x0FC42B` | `$CF:C42B` | FRONT_MISSION_2 | 252 | 640 | 4bpp | `0x0F20B7` |
+| `0x0FC527` | `$CF:C527` | FRONT_MISSION_2 | 201 | 640 | 4bpp | `0x0F20BA` |
+| `0x0FC5F0` | `$CF:C5F0` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F20BD` |
+| `0x0FC5FD` | `$CF:C5FD` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F20C0` |
+| `0x0FC60A` | `$CF:C60A` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20C3` |
+| `0x0FC615` | `$CF:C615` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20C6` |
+| `0x0FC620` | `$CF:C620` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20C9` |
+| `0x0FC62B` | `$CF:C62B` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20CC` |
+| `0x0FC636` | `$CF:C636` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20CF` |
+| `0x0FC641` | `$CF:C641` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20D2` |
+| `0x0FC64C` | `$CF:C64C` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20D5` |
+| `0x0FC657` | `$CF:C657` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20D8` |
+| `0x0FC662` | `$CF:C662` | FRONT_MISSION_2 | 203 | 640 | 4bpp | `0x0F20DB` |
+| `0x0FC72D` | `$CF:C72D` | FRONT_MISSION_2 | 245 | 640 | 4bpp | `0x0F20DE` |
+| `0x0FC822` | `$CF:C822` | FRONT_MISSION_2 | 227 | 640 | 4bpp | `0x0F20E1` |
+| `0x0FC905` | `$CF:C905` | FRONT_MISSION_2 | 252 | 640 | 4bpp | `0x0F20E4` |
+| `0x0FCA01` | `$CF:CA01` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F20E7` |
+| `0x0FCA0E` | `$CF:CA0E` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F20EA` |
+| `0x0FCA1B` | `$CF:CA1B` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20ED` |
+| `0x0FCA26` | `$CF:CA26` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20F0` |
+| `0x0FCA31` | `$CF:CA31` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20F3` |
+| `0x0FCA3C` | `$CF:CA3C` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20F6` |
+| `0x0FCA47` | `$CF:CA47` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20F9` |
+| `0x0FCA52` | `$CF:CA52` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20FC` |
+| `0x0FCA5D` | `$CF:CA5D` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F20FF` |
+| `0x0FCA68` | `$CF:CA68` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2102` |
+| `0x0FCA73` | `$CF:CA73` | FRONT_MISSION_2 | 308 | 640 | 4bpp | `0x0F2105` |
+| `0x0FCBA7` | `$CF:CBA7` | FRONT_MISSION_2 | 311 | 640 | 4bpp | `0x0F2108` |
+| `0x0FCCDE` | `$CF:CCDE` | FRONT_MISSION_2 | 327 | 640 | 4bpp | `0x0F210B` |
+| `0x0FCE25` | `$CF:CE25` | FRONT_MISSION_2 | 292 | 640 | 4bpp | `0x0F210E` |
+| `0x0FCF49` | `$CF:CF49` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F2111` |
+| `0x0FCF56` | `$CF:CF56` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F2114` |
+| `0x0FCF63` | `$CF:CF63` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2117` |
+| `0x0FCF6E` | `$CF:CF6E` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F211A` |
+| `0x0FCF79` | `$CF:CF79` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F211D` |
+| `0x0FCF84` | `$CF:CF84` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2120` |
+| `0x0FCF8F` | `$CF:CF8F` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2123` |
+| `0x0FCF9A` | `$CF:CF9A` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2126` |
+| `0x0FCFA5` | `$CF:CFA5` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2129` |
+| `0x0FCFB0` | `$CF:CFB0` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F212C` |
+| `0x0FCFBB` | `$CF:CFBB` | FRONT_MISSION_2 | 196 | 640 | 3bpp | `0x0F212F` |
+| `0x0FD07F` | `$CF:D07F` | FRONT_MISSION_2 | 211 | 640 | 3bpp | `0x0F2132` |
+| `0x0FD152` | `$CF:D152` | FRONT_MISSION_2 | 228 | 640 | 4bpp | `0x0F2135` |
+| `0x0FD236` | `$CF:D236` | FRONT_MISSION_2 | 211 | 640 | 3bpp | `0x0F2138` |
+| `0x0FD309` | `$CF:D309` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F213B` |
+| `0x0FD316` | `$CF:D316` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F213E` |
+| `0x0FD323` | `$CF:D323` | FRONT_MISSION_2 | 312 | 640 | 4bpp | `0x0F2141` |
+| `0x0FD45B` | `$CF:D45B` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2144` |
+| `0x0FD466` | `$CF:D466` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2147` |
+| `0x0FD471` | `$CF:D471` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F214A` |
+| `0x0FD47C` | `$CF:D47C` | FRONT_MISSION_2 | 335 | 640 | 4bpp | `0x0F214D` |
+| `0x0FD5CB` | `$CF:D5CB` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2150` |
+| `0x0FD5D6` | `$CF:D5D6` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2153` |
+| `0x0FD5E1` | `$CF:D5E1` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2156` |
+| `0x0FD5EC` | `$CF:D5EC` | FRONT_MISSION_2 | 365 | 640 | 4bpp | `0x0F2159` |
+| `0x0FD759` | `$CF:D759` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F215C` |
+| `0x0FD764` | `$CF:D764` | FRONT_MISSION_2 | 377 | 640 | 4bpp | `0x0F215F` |
+| `0x0FD8DD` | `$CF:D8DD` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2162` |
+| `0x0FD8E8` | `$CF:D8E8` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F2165` |
+| `0x0FD8F5` | `$CF:D8F5` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F2168` |
+| `0x0FD902` | `$CF:D902` | FRONT_MISSION_2 | 460 | 640 | 4bpp | `0x0F216B` |
+| `0x0FDACE` | `$CF:DACE` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F216E` |
+| `0x0FDAD9` | `$CF:DAD9` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2171` |
+| `0x0FDAE4` | `$CF:DAE4` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2174` |
+| `0x0FDAEF` | `$CF:DAEF` | FRONT_MISSION_2 | 432 | 640 | 4bpp | `0x0F2177` |
+| `0x0FDC9F` | `$CF:DC9F` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F217A` |
+| `0x0FDCAA` | `$CF:DCAA` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F217D` |
+| `0x0FDCB5` | `$CF:DCB5` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2180` |
+| `0x0FDCC0` | `$CF:DCC0` | FRONT_MISSION_2 | 595 | 650 | 4bpp | `0x0F2183` |
+| `0x0FDF13` | `$CF:DF13` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2186` |
+| `0x0FDF1E` | `$CF:DF1E` | FRONT_MISSION_2 | 617 | 648 | 4bpp | `0x0F2189` |
+| `0x0FE187` | `$CF:E187` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F218C` |
+| `0x0FE192` | `$CF:E192` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F218F` |
+| `0x0FE19F` | `$CF:E19F` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F2192` |
+| `0x0FE1AC` | `$CF:E1AC` | FRONT_MISSION_2 | 462 | 640 | 4bpp | `0x0F2195` |
+| `0x0FE37A` | `$CF:E37A` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2198` |
+| `0x0FE385` | `$CF:E385` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F219B` |
+| `0x0FE390` | `$CF:E390` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F219E` |
+| `0x0FE39B` | `$CF:E39B` | FRONT_MISSION_2 | 519 | 640 | 4bpp | `0x0F21A1` |
+| `0x0FE5A2` | `$CF:E5A2` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F21A4` |
+| `0x0FE5AD` | `$CF:E5AD` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F21A7` |
+| `0x0FE5B8` | `$CF:E5B8` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F21AA` |
+| `0x0FE5C3` | `$CF:E5C3` | FRONT_MISSION_2 | 437 | 640 | 4bpp | `0x0F21AD` |
+| `0x0FE778` | `$CF:E778` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F21B0` |
+| `0x0FE783` | `$CF:E783` | FRONT_MISSION_2 | 536 | 655 | 4bpp | `0x0F21B3` |
+| `0x0FE99B` | `$CF:E99B` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F21B6` |
+| `0x0FE9A6` | `$CF:E9A6` | FRONT_MISSION_2 | 1046 | 1251 | 4bpp | `0x0F21B9` |
+| `0x0FEDBC` | `$CF:EDBC` | FRONT_MISSION_2 | 350 | 768 | 4bpp | `0x0F21BC` |
+| `0x0FEF1A` | `$CF:EF1A` | FRONT_MISSION_2 | 382 | 768 | 4bpp | `0x0F21BF` |
+| `0x0FF098` | `$CF:F098` | FRONT_MISSION_2 | 631 | 704 | 4bpp | `0x0F21C2` |
+| `0x0FF30F` | `$CF:F30F` | FRONT_MISSION_2 | 236 | 640 |  | `0x0F21C5` |
+| `0x0FF3FB` | `$CF:F3FB` | FRONT_MISSION_2 | 250 | 640 | 4bpp | `0x0F21C8` |
+| `0x0FF4F5` | `$CF:F4F5` | FRONT_MISSION_2 | 295 | 640 | 4bpp | `0x0F21CB` |
+| `0x0FF61C` | `$CF:F61C` | FRONT_MISSION_2 | 278 | 640 | 4bpp | `0x0F21CE` |
+| `0x0FF732` | `$CF:F732` | FRONT_MISSION_2 | 812 | 960 | 4bpp | `0x0F21D1` |
+| `0x0FFA5E` | `$CF:FA5E` | FRONT_MISSION_2 | 296 | 640 | 4bpp | `0x0F21D4` |
+| `0x0FFB86` | `$CF:FB86` | FRONT_MISSION_2 | 233 | 640 | 3bpp | `0x0F21D7` |
+| `0x0FFC6F` | `$CF:FC6F` | FRONT_MISSION_2 | 298 | 640 | 4bpp | `0x0F21DA` |
+| `0x0FFD99` | `$CF:FD99` | FRONT_MISSION_2 | 288 | 640 | 4bpp | `0x0F21DD` |
+| `0x0FFEB9` | `$CF:FEB9` | FRONT_MISSION_2 | 645 | 800 | 4bpp | `0x0F21E0` |
+| `0x10013E` | `$D0:013E` | FRONT_MISSION_2 | 248 | 640 | 4bpp | `0x0F21E3` |
+| `0x100236` | `$D0:0236` | FRONT_MISSION_2 | 280 | 640 | 4bpp | `0x0F21E6` |
+| `0x10034E` | `$D0:034E` | FRONT_MISSION_2 | 769 | 994 | 4bpp | `0x0F21E9` |
+| `0x10064F` | `$D0:064F` | FRONT_MISSION_2 | 286 | 640 | 4bpp | `0x0F21EC` |
+| `0x10076D` | `$D0:076D` | FRONT_MISSION_2 | 272 | 640 | 4bpp | `0x0F21EF` |
+| `0x10087D` | `$D0:087D` | FRONT_MISSION_2 | 1004 | 1120 | 4bpp | `0x0F21F2` |
+| `0x100C69` | `$D0:0C69` | FRONT_MISSION_2 | 344 | 768 | 4bpp | `0x0F21F5` |
+| `0x100DC1` | `$D0:0DC1` | FRONT_MISSION_2 | 305 | 768 | 4bpp | `0x0F21F8` |
+| `0x100EF2` | `$D0:0EF2` | FRONT_MISSION_2 | 653 | 864 | 4bpp | `0x0F21FB` |
+| `0x10117F` | `$D0:117F` | FRONT_MISSION_2 | 229 | 640 |  | `0x0F21FE` |
+| `0x101264` | `$D0:1264` | FRONT_MISSION_2 | 220 | 640 |  | `0x0F2201` |
+| `0x101340` | `$D0:1340` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F2204` |
+| `0x10142C` | `$D0:142C` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F2207` |
+| `0x10150B` | `$D0:150B` | FRONT_MISSION_2 | 595 | 781 | 4bpp | `0x0F220A` |
+| `0x10175E` | `$D0:175E` | FRONT_MISSION_2 | 226 | 640 | 4bpp | `0x0F220D` |
+| `0x101840` | `$D0:1840` | FRONT_MISSION_2 | 224 | 640 | 3bpp | `0x0F2210` |
+| `0x101920` | `$D0:1920` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F2213` |
+| `0x1019F7` | `$D0:19F7` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F2216` |
+| `0x101AFC` | `$D0:1AFC` | FRONT_MISSION_2 | 743 | 941 | 4bpp | `0x0F2219` |
+| `0x101DE3` | `$D0:1DE3` | FRONT_MISSION_2 | 255 | 640 | 4bpp | `0x0F221C` |
+| `0x101EE2` | `$D0:1EE2` | FRONT_MISSION_2 | 276 | 640 | 4bpp | `0x0F221F` |
+| `0x101FF6` | `$D0:1FF6` | FRONT_MISSION_2 | 770 | 942 | 4bpp | `0x0F2222` |
+| `0x1022F8` | `$D0:22F8` | FRONT_MISSION_2 | 276 | 640 | 4bpp | `0x0F2225` |
+| `0x10240C` | `$D0:240C` | FRONT_MISSION_2 | 233 | 640 | 4bpp | `0x0F2228` |
+| `0x1024F5` | `$D0:24F5` | FRONT_MISSION_2 | 1101 | 1417 | 4bpp | `0x0F222B` |
+| `0x102942` | `$D0:2942` | FRONT_MISSION_2 | 408 | 768 | 4bpp | `0x0F222E` |
+| `0x102ADA` | `$D0:2ADA` | FRONT_MISSION_2 | 419 | 768 | 4bpp | `0x0F2231` |
+| `0x102C7D` | `$D0:2C7D` | FRONT_MISSION_2 | 566 | 768 | 4bpp | `0x0F2234` |
+| `0x102EB3` | `$D0:2EB3` | FRONT_MISSION_2 | 217 | 640 | 4bpp | `0x0F2237` |
+| `0x102F8C` | `$D0:2F8C` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F223A` |
+| `0x10306B` | `$D0:306B` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F223D` |
+| `0x103157` | `$D0:3157` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F2240` |
+| `0x103236` | `$D0:3236` | FRONT_MISSION_2 | 630 | 832 | 4bpp | `0x0F2243` |
+| `0x1034AC` | `$D0:34AC` | FRONT_MISSION_2 | 253 | 640 | 4bpp | `0x0F2246` |
+| `0x1035A9` | `$D0:35A9` | FRONT_MISSION_2 | 172 | 640 |  | `0x0F2249` |
+| `0x103655` | `$D0:3655` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F224C` |
+| `0x10372C` | `$D0:372C` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F224F` |
+| `0x103831` | `$D0:3831` | FRONT_MISSION_2 | 696 | 1000 | 4bpp | `0x0F2252` |
+| `0x103AE9` | `$D0:3AE9` | FRONT_MISSION_2 | 232 | 640 | 4bpp | `0x0F2255` |
+| `0x103BD1` | `$D0:3BD1` | FRONT_MISSION_2 | 269 | 640 | 4bpp | `0x0F2258` |
+| `0x103CDE` | `$D0:3CDE` | FRONT_MISSION_2 | 796 | 1064 | 4bpp | `0x0F225B` |
+| `0x103FFA` | `$D0:3FFA` | FRONT_MISSION_2 | 281 | 640 | 4bpp | `0x0F225E` |
+| `0x104113` | `$D0:4113` | FRONT_MISSION_2 | 252 | 640 | 4bpp | `0x0F2261` |
+| `0x10420F` | `$D0:420F` | FRONT_MISSION_2 | 1042 | 1344 | 4bpp | `0x0F2264` |
+| `0x104621` | `$D0:4621` | FRONT_MISSION_2 | 353 | 768 | 4bpp | `0x0F2267` |
+| `0x104782` | `$D0:4782` | FRONT_MISSION_2 | 356 | 768 | 4bpp | `0x0F226A` |
+| `0x1048E6` | `$D0:48E6` | FRONT_MISSION_2 | 553 | 832 | 4bpp | `0x0F226D` |
+| `0x104B0F` | `$D0:4B0F` | FRONT_MISSION_2 | 207 | 640 | 3bpp | `0x0F2270` |
+| `0x104BDE` | `$D0:4BDE` | FRONT_MISSION_2 | 193 | 640 |  | `0x0F2273` |
+| `0x104C9F` | `$D0:4C9F` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F2276` |
+| `0x104D7E` | `$D0:4D7E` | FRONT_MISSION_2 | 217 | 640 | 4bpp | `0x0F2279` |
+| `0x104E57` | `$D0:4E57` | FRONT_MISSION_2 | 618 | 800 | 4bpp | `0x0F227C` |
+| `0x1050C1` | `$D0:50C1` | FRONT_MISSION_2 | 219 | 640 | 3bpp | `0x0F227F` |
+| `0x10519C` | `$D0:519C` | FRONT_MISSION_2 | 198 | 640 | 3bpp | `0x0F2282` |
+| `0x105262` | `$D0:5262` | FRONT_MISSION_2 | 257 | 640 | 4bpp | `0x0F2285` |
+| `0x105363` | `$D0:5363` | FRONT_MISSION_2 | 235 | 640 | 4bpp | `0x0F2288` |
+| `0x10544E` | `$D0:544E` | FRONT_MISSION_2 | 565 | 768 | 4bpp | `0x0F228B` |
+| `0x105683` | `$D0:5683` | FRONT_MISSION_2 | 222 | 640 | 4bpp | `0x0F228E` |
+| `0x105761` | `$D0:5761` | FRONT_MISSION_2 | 245 | 640 | 4bpp | `0x0F2291` |
+| `0x105856` | `$D0:5856` | FRONT_MISSION_2 | 653 | 864 | 4bpp | `0x0F2294` |
+| `0x105AE3` | `$D0:5AE3` | FRONT_MISSION_2 | 240 | 640 | 4bpp | `0x0F2297` |
+| `0x105BD3` | `$D0:5BD3` | FRONT_MISSION_2 | 220 | 640 |  | `0x0F229A` |
+| `0x105CAF` | `$D0:5CAF` | FRONT_MISSION_2 | 910 | 1120 | 4bpp | `0x0F229D` |
+| `0x10603D` | `$D0:603D` | FRONT_MISSION_2 | 305 | 768 | 4bpp | `0x0F22A0` |
+| `0x10616E` | `$D0:616E` | FRONT_MISSION_2 | 313 | 768 | 4bpp | `0x0F22A3` |
+| `0x1062A7` | `$D0:62A7` | FRONT_MISSION_2 | 467 | 714 | 4bpp | `0x0F22A6` |
+| `0x10647A` | `$D0:647A` | FRONT_MISSION_2 | 175 | 640 |  | `0x0F22A9` |
+| `0x106529` | `$D0:6529` | FRONT_MISSION_2 | 166 | 640 |  | `0x0F22AC` |
+| `0x1065CF` | `$D0:65CF` | FRONT_MISSION_2 | 220 | 640 | 4bpp | `0x0F22AF` |
+| `0x1066AB` | `$D0:66AB` | FRONT_MISSION_2 | 181 | 640 |  | `0x0F22B2` |
+| `0x106760` | `$D0:6760` | FRONT_MISSION_2 | 494 | 718 | 4bpp | `0x0F22B5` |
+| `0x10694E` | `$D0:694E` | FRONT_MISSION_2 | 194 | 640 | 3bpp | `0x0F22B8` |
+| `0x106A10` | `$D0:6A10` | FRONT_MISSION_2 | 172 | 640 |  | `0x0F22BB` |
+| `0x106ABC` | `$D0:6ABC` | FRONT_MISSION_2 | 222 | 640 | 4bpp | `0x0F22BE` |
+| `0x106B9A` | `$D0:6B9A` | FRONT_MISSION_2 | 195 | 640 |  | `0x0F22C1` |
+| `0x106C5D` | `$D0:6C5D` | FRONT_MISSION_2 | 764 | 960 | 4bpp | `0x0F22C4` |
+| `0x106F59` | `$D0:6F59` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F22C7` |
+| `0x107052` | `$D0:7052` | FRONT_MISSION_2 | 276 | 640 | 4bpp | `0x0F22CA` |
+| `0x107166` | `$D0:7166` | FRONT_MISSION_2 | 827 | 960 | 4bpp | `0x0F22CD` |
+| `0x1074A1` | `$D0:74A1` | FRONT_MISSION_2 | 266 | 640 | 4bpp | `0x0F22D0` |
+| `0x1075AB` | `$D0:75AB` | FRONT_MISSION_2 | 246 | 640 | 4bpp | `0x0F22D3` |
+| `0x1076A1` | `$D0:76A1` | FRONT_MISSION_2 | 1010 | 1344 | 4bpp | `0x0F22D6` |
+| `0x107A93` | `$D0:7A93` | FRONT_MISSION_2 | 346 | 768 | 4bpp | `0x0F22D9` |
+| `0x107BED` | `$D0:7BED` | FRONT_MISSION_2 | 306 | 768 | 4bpp | `0x0F22DC` |
+| `0x107D1F` | `$D0:7D1F` | FRONT_MISSION_2 | 617 | 960 | 4bpp | `0x0F22DF` |
+| `0x107F88` | `$D0:7F88` | FRONT_MISSION_2 | 241 | 640 | 4bpp | `0x0F22E2` |
+| `0x108079` | `$D0:8079` | FRONT_MISSION_2 | 260 | 640 | 4bpp | `0x0F22E5` |
+| `0x10817D` | `$D0:817D` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F22E8` |
+| `0x108269` | `$D0:8269` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F22EB` |
+| `0x108348` | `$D0:8348` | FRONT_MISSION_2 | 622 | 960 | 4bpp | `0x0F22EE` |
+| `0x1085B6` | `$D0:85B6` | FRONT_MISSION_2 | 267 | 640 | 4bpp | `0x0F22F1` |
+| `0x1086C1` | `$D0:86C1` | FRONT_MISSION_2 | 248 | 640 | 4bpp | `0x0F22F4` |
+| `0x1087B9` | `$D0:87B9` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F22F7` |
+| `0x108890` | `$D0:8890` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F22FA` |
+| `0x108995` | `$D0:8995` | FRONT_MISSION_2 | 873 | 1152 | 4bpp | `0x0F22FD` |
+| `0x108CFE` | `$D0:8CFE` | FRONT_MISSION_2 | 301 | 640 | 4bpp | `0x0F2300` |
+| `0x108E2B` | `$D0:8E2B` | FRONT_MISSION_2 | 299 | 640 | 4bpp | `0x0F2303` |
+| `0x108F56` | `$D0:8F56` | FRONT_MISSION_2 | 873 | 1152 | 4bpp | `0x0F2306` |
+| `0x1092BF` | `$D0:92BF` | FRONT_MISSION_2 | 301 | 640 | 4bpp | `0x0F2309` |
+| `0x1093EC` | `$D0:93EC` | FRONT_MISSION_2 | 299 | 640 | 4bpp | `0x0F230C` |
+| `0x109517` | `$D0:9517` | FRONT_MISSION_2 | 1217 | 1507 | 4bpp | `0x0F230F` |
+| `0x1099D8` | `$D0:99D8` | FRONT_MISSION_2 | 421 | 768 | 4bpp | `0x0F2312` |
+| `0x109B7D` | `$D0:9B7D` | FRONT_MISSION_2 | 421 | 768 | 4bpp | `0x0F2315` |
+| `0x109D22` | `$D0:9D22` | FRONT_MISSION_2 | 582 | 768 | 4bpp | `0x0F2318` |
+| `0x109F68` | `$D0:9F68` | FRONT_MISSION_2 | 201 | 640 |  | `0x0F231B` |
+| `0x10A031` | `$D0:A031` | FRONT_MISSION_2 | 198 | 640 |  | `0x0F231E` |
+| `0x10A0F7` | `$D0:A0F7` | FRONT_MISSION_2 | 237 | 640 | 4bpp | `0x0F2321` |
+| `0x10A1E4` | `$D0:A1E4` | FRONT_MISSION_2 | 248 | 640 | 4bpp | `0x0F2324` |
+| `0x10A2DC` | `$D0:A2DC` | FRONT_MISSION_2 | 608 | 768 | 4bpp | `0x0F2327` |
+| `0x10A53C` | `$D0:A53C` | FRONT_MISSION_2 | 251 | 640 | 4bpp | `0x0F232A` |
+| `0x10A637` | `$D0:A637` | FRONT_MISSION_2 | 169 | 640 |  | `0x0F232D` |
+| `0x10A6E0` | `$D0:A6E0` | FRONT_MISSION_2 | 237 | 640 | 4bpp | `0x0F2330` |
+| `0x10A7CD` | `$D0:A7CD` | FRONT_MISSION_2 | 207 | 640 | 4bpp | `0x0F2333` |
+| `0x10A89C` | `$D0:A89C` | FRONT_MISSION_2 | 531 | 704 | 4bpp | `0x0F2336` |
+| `0x10AAAF` | `$D0:AAAF` | FRONT_MISSION_2 | 205 | 640 | 3bpp | `0x0F2339` |
+| `0x10AB7C` | `$D0:AB7C` | FRONT_MISSION_2 | 240 | 640 | 4bpp | `0x0F233C` |
+| `0x10AC6C` | `$D0:AC6C` | FRONT_MISSION_2 | 655 | 832 | 4bpp | `0x0F233F` |
+| `0x10AEFB` | `$D0:AEFB` | FRONT_MISSION_2 | 232 | 640 | 4bpp | `0x0F2342` |
+| `0x10AFE3` | `$D0:AFE3` | FRONT_MISSION_2 | 214 | 640 | 4bpp | `0x0F2345` |
+| `0x10B0B9` | `$D0:B0B9` | FRONT_MISSION_2 | 1116 | 1357 | 4bpp | `0x0F2348` |
+| `0x10B515` | `$D0:B515` | FRONT_MISSION_2 | 364 | 768 | 4bpp | `0x0F234B` |
+| `0x10B681` | `$D0:B681` | FRONT_MISSION_2 | 337 | 768 | 4bpp | `0x0F234E` |
+| `0x10B7D2` | `$D0:B7D2` | FRONT_MISSION_2 | 605 | 768 | 4bpp | `0x0F2351` |
+| `0x10BA2F` | `$D0:BA2F` | FRONT_MISSION_2 | 198 | 640 | 3bpp | `0x0F2354` |
+| `0x10BAF5` | `$D0:BAF5` | FRONT_MISSION_2 | 168 | 640 |  | `0x0F2357` |
+| `0x10BB9D` | `$D0:BB9D` | FRONT_MISSION_2 | 239 | 640 | 4bpp | `0x0F235A` |
+| `0x10BC8C` | `$D0:BC8C` | FRONT_MISSION_2 | 214 | 640 | 4bpp | `0x0F235D` |
+| `0x10BD62` | `$D0:BD62` | FRONT_MISSION_2 | 686 | 768 | 4bpp | `0x0F2360` |
+| `0x10C010` | `$D0:C010` | FRONT_MISSION_2 | 226 | 640 | 4bpp | `0x0F2363` |
+| `0x10C0F2` | `$D0:C0F2` | FRONT_MISSION_2 | 210 | 640 | 3bpp | `0x0F2366` |
+| `0x10C1C4` | `$D0:C1C4` | FRONT_MISSION_2 | 235 | 640 | 4bpp | `0x0F2369` |
+| `0x10C2AF` | `$D0:C2AF` | FRONT_MISSION_2 | 214 | 640 | 4bpp | `0x0F236C` |
+| `0x10C385` | `$D0:C385` | FRONT_MISSION_2 | 751 | 992 | 4bpp | `0x0F236F` |
+| `0x10C674` | `$D0:C674` | FRONT_MISSION_2 | 280 | 640 | 4bpp | `0x0F2372` |
+| `0x10C78C` | `$D0:C78C` | FRONT_MISSION_2 | 320 | 640 | 4bpp | `0x0F2375` |
+| `0x10C8CC` | `$D0:C8CC` | FRONT_MISSION_2 | 944 | 1088 | 4bpp | `0x0F2378` |
+| `0x10CC7C` | `$D0:CC7C` | FRONT_MISSION_2 | 325 | 640 | 4bpp | `0x0F237B` |
+| `0x10CDC1` | `$D0:CDC1` | FRONT_MISSION_2 | 312 | 640 | 4bpp | `0x0F237E` |
+| `0x10CEF9` | `$D0:CEF9` | FRONT_MISSION_2 | 805 | 896 | 4bpp | `0x0F2381` |
+| `0x10D21E` | `$D0:D21E` | FRONT_MISSION_2 | 262 | 768 | 4bpp | `0x0F2384` |
+| `0x10D324` | `$D0:D324` | FRONT_MISSION_2 | 300 | 768 | 4bpp | `0x0F2387` |
+| `0x10D450` | `$D0:D450` | FRONT_MISSION_2 | 547 | 704 | 4bpp | `0x0F238A` |
+| `0x10D673` | `$D0:D673` | FRONT_MISSION_2 | 201 | 640 |  | `0x0F238D` |
+| `0x10D73C` | `$D0:D73C` | FRONT_MISSION_2 | 226 | 640 | 3bpp | `0x0F2390` |
+| `0x10D81E` | `$D0:D81E` | FRONT_MISSION_2 | 237 | 640 | 4bpp | `0x0F2393` |
+| `0x10D90B` | `$D0:D90B` | FRONT_MISSION_2 | 208 | 640 | 4bpp | `0x0F2396` |
+| `0x10D9DB` | `$D0:D9DB` | FRONT_MISSION_2 | 613 | 768 | 4bpp | `0x0F2399` |
+| `0x10DC40` | `$D0:DC40` | FRONT_MISSION_2 | 214 | 640 | 3bpp | `0x0F239C` |
+| `0x10DD16` | `$D0:DD16` | FRONT_MISSION_2 | 190 | 640 | 3bpp | `0x0F239F` |
+| `0x10DDD4` | `$D0:DDD4` | FRONT_MISSION_2 | 237 | 640 | 4bpp | `0x0F23A2` |
+| `0x10DEC1` | `$D0:DEC1` | FRONT_MISSION_2 | 199 | 640 | 4bpp | `0x0F23A5` |
+| `0x10DF88` | `$D0:DF88` | FRONT_MISSION_2 | 621 | 768 | 4bpp | `0x0F23A8` |
+| `0x10E1F5` | `$D0:E1F5` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F23AB` |
+| `0x10E2E9` | `$D0:E2E9` | FRONT_MISSION_2 | 254 | 640 |  | `0x0F23AE` |
+| `0x10E3E7` | `$D0:E3E7` | FRONT_MISSION_2 | 719 | 896 | 4bpp | `0x0F23B1` |
+| `0x10E6B6` | `$D0:E6B6` | FRONT_MISSION_2 | 268 | 640 | 4bpp | `0x0F23B4` |
+| `0x10E7C2` | `$D0:E7C2` | FRONT_MISSION_2 | 247 | 640 |  | `0x0F23B7` |
+| `0x10E8B9` | `$D0:E8B9` | FRONT_MISSION_2 | 744 | 929 | 4bpp | `0x0F23BA` |
+| `0x10EBA1` | `$D0:EBA1` | FRONT_MISSION_2 | 291 | 768 | 4bpp | `0x0F23BD` |
+| `0x10ECC4` | `$D0:ECC4` | FRONT_MISSION_2 | 277 | 768 | 4bpp | `0x0F23C0` |
+| `0x10EDD9` | `$D0:EDD9` | FRONT_MISSION_2 | 500 | 704 | 4bpp | `0x0F23C3` |
+| `0x10EFCD` | `$D0:EFCD` | FRONT_MISSION_2 | 173 | 640 |  | `0x0F23C6` |
+| `0x10F07A` | `$D0:F07A` | FRONT_MISSION_2 | 182 | 640 | 3bpp | `0x0F23C9` |
+| `0x10F130` | `$D0:F130` | FRONT_MISSION_2 | 202 | 640 | 4bpp | `0x0F23CC` |
+| `0x10F1FA` | `$D0:F1FA` | FRONT_MISSION_2 | 194 | 640 |  | `0x0F23CF` |
+| `0x10F2BC` | `$D0:F2BC` | FRONT_MISSION_2 | 579 | 768 | 4bpp | `0x0F23D2` |
+| `0x10F4FF` | `$D0:F4FF` | FRONT_MISSION_2 | 223 | 640 | 3bpp | `0x0F23D5` |
+| `0x10F5DE` | `$D0:F5DE` | FRONT_MISSION_2 | 172 | 640 | 3bpp | `0x0F23D8` |
+| `0x10F68A` | `$D0:F68A` | FRONT_MISSION_2 | 199 | 640 | 4bpp | `0x0F23DB` |
+| `0x10F751` | `$D0:F751` | FRONT_MISSION_2 | 212 | 640 | 4bpp | `0x0F23DE` |
+| `0x10F825` | `$D0:F825` | FRONT_MISSION_2 | 597 | 768 | 4bpp | `0x0F23E1` |
+| `0x10FA7A` | `$D0:FA7A` | FRONT_MISSION_2 | 241 | 640 | 3bpp | `0x0F23E4` |
+| `0x10FB6B` | `$D0:FB6B` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F23E7` |
+| `0x10FC5F` | `$D0:FC5F` | FRONT_MISSION_2 | 678 | 837 | 4bpp | `0x0F23EA` |
+| `0x10FF05` | `$D0:FF05` | FRONT_MISSION_2 | 260 | 640 | 4bpp | `0x0F23ED` |
+| `0x110009` | `$D1:0009` | FRONT_MISSION_2 | 237 | 640 | 4bpp | `0x0F23F0` |
+| `0x1100F6` | `$D1:00F6` | FRONT_MISSION_2 | 886 | 1056 | 4bpp | `0x0F23F3` |
+| `0x11046C` | `$D1:046C` | FRONT_MISSION_2 | 322 | 768 | 4bpp | `0x0F23F6` |
+| `0x1105AE` | `$D1:05AE` | FRONT_MISSION_2 | 280 | 768 | 4bpp | `0x0F23F9` |
+| `0x1106C6` | `$D1:06C6` | FRONT_MISSION_2 | 566 | 704 | 4bpp | `0x0F23FC` |
+| `0x1108FC` | `$D1:08FC` | FRONT_MISSION_2 | 214 | 640 |  | `0x0F23FF` |
+| `0x1109D2` | `$D1:09D2` | FRONT_MISSION_2 | 207 | 640 |  | `0x0F2402` |
+| `0x110AA1` | `$D1:0AA1` | FRONT_MISSION_2 | 235 | 640 | 4bpp | `0x0F2405` |
+| `0x110B8C` | `$D1:0B8C` | FRONT_MISSION_2 | 245 | 640 | 4bpp | `0x0F2408` |
+| `0x110C81` | `$D1:0C81` | FRONT_MISSION_2 | 631 | 832 | 4bpp | `0x0F240B` |
+| `0x110EF8` | `$D1:0EF8` | FRONT_MISSION_2 | 230 | 640 |  | `0x0F240E` |
+| `0x110FDE` | `$D1:0FDE` | FRONT_MISSION_2 | 185 | 640 |  | `0x0F2411` |
+| `0x111097` | `$D1:1097` | FRONT_MISSION_2 | 240 | 640 |  | `0x0F2414` |
+| `0x111187` | `$D1:1187` | FRONT_MISSION_2 | 241 | 640 | 4bpp | `0x0F2417` |
+| `0x111278` | `$D1:1278` | FRONT_MISSION_2 | 600 | 768 | 4bpp | `0x0F241A` |
+| `0x1114D0` | `$D1:14D0` | FRONT_MISSION_2 | 240 | 640 | 4bpp | `0x0F241D` |
+| `0x1115C0` | `$D1:15C0` | FRONT_MISSION_2 | 248 | 640 | 4bpp | `0x0F2420` |
+| `0x1116B8` | `$D1:16B8` | FRONT_MISSION_2 | 726 | 864 | 4bpp | `0x0F2423` |
+| `0x11198E` | `$D1:198E` | FRONT_MISSION_2 | 259 | 640 | 4bpp | `0x0F2426` |
+| `0x111A91` | `$D1:1A91` | FRONT_MISSION_2 | 221 | 640 |  | `0x0F2429` |
+| `0x111B6E` | `$D1:1B6E` | FRONT_MISSION_2 | 936 | 1120 | 4bpp | `0x0F242C` |
+| `0x111F16` | `$D1:1F16` | FRONT_MISSION_2 | 315 | 768 | 4bpp | `0x0F242F` |
+| `0x112051` | `$D1:2051` | FRONT_MISSION_2 | 288 | 768 | 4bpp | `0x0F2432` |
+| `0x112171` | `$D1:2171` | FRONT_MISSION_2 | 539 | 768 | 4bpp | `0x0F2435` |
+| `0x11238C` | `$D1:238C` | FRONT_MISSION_2 | 205 | 640 |  | `0x0F2438` |
+| `0x112459` | `$D1:2459` | FRONT_MISSION_2 | 207 | 640 |  | `0x0F243B` |
+| `0x112528` | `$D1:2528` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F243E` |
+| `0x11261C` | `$D1:261C` | FRONT_MISSION_2 | 232 | 640 | 4bpp | `0x0F2441` |
+| `0x112704` | `$D1:2704` | FRONT_MISSION_2 | 589 | 768 | 4bpp | `0x0F2444` |
+| `0x112951` | `$D1:2951` | FRONT_MISSION_2 | 218 | 640 | 3bpp | `0x0F2447` |
+| `0x112A2B` | `$D1:2A2B` | FRONT_MISSION_2 | 187 | 640 | 3bpp | `0x0F244A` |
+| `0x112AE6` | `$D1:2AE6` | FRONT_MISSION_2 | 239 | 640 | 4bpp | `0x0F244D` |
+| `0x112BD5` | `$D1:2BD5` | FRONT_MISSION_2 | 229 | 640 | 4bpp | `0x0F2450` |
+| `0x112CBA` | `$D1:2CBA` | FRONT_MISSION_2 | 595 | 800 | 4bpp | `0x0F2453` |
+| `0x112F0D` | `$D1:2F0D` | FRONT_MISSION_2 | 243 | 640 | 4bpp | `0x0F2456` |
+| `0x113000` | `$D1:3000` | FRONT_MISSION_2 | 268 | 640 | 4bpp | `0x0F2459` |
+| `0x11310C` | `$D1:310C` | FRONT_MISSION_2 | 721 | 928 | 4bpp | `0x0F245C` |
+| `0x1133DD` | `$D1:33DD` | FRONT_MISSION_2 | 273 | 640 | 4bpp | `0x0F245F` |
+| `0x1134EE` | `$D1:34EE` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F2462` |
+| `0x1135CD` | `$D1:35CD` | FRONT_MISSION_2 | 936 | 1120 | 4bpp | `0x0F2465` |
+| `0x113975` | `$D1:3975` | FRONT_MISSION_2 | 315 | 768 | 4bpp | `0x0F2468` |
+| `0x113AB0` | `$D1:3AB0` | FRONT_MISSION_2 | 288 | 768 | 4bpp | `0x0F246B` |
+| `0x113BD0` | `$D1:3BD0` | FRONT_MISSION_2 | 371 | 705 | 4bpp | `0x0F246E` |
+| `0x113D43` | `$D1:3D43` | FRONT_MISSION_2 | 145 | 640 |  | `0x0F2471` |
+| `0x113DD4` | `$D1:3DD4` | FRONT_MISSION_2 | 151 | 640 |  | `0x0F2474` |
+| `0x113E6B` | `$D1:3E6B` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F2477` |
+| `0x113F57` | `$D1:3F57` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F247A` |
+| `0x114036` | `$D1:4036` | FRONT_MISSION_2 | 371 | 705 | 4bpp | `0x0F247D` |
+| `0x1141A9` | `$D1:41A9` | FRONT_MISSION_2 | 145 | 640 |  | `0x0F2480` |
+| `0x11423A` | `$D1:423A` | FRONT_MISSION_2 | 151 | 640 |  | `0x0F2483` |
+| `0x1142D1` | `$D1:42D1` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F2486` |
+| `0x1143A8` | `$D1:43A8` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F2489` |
+| `0x1144AD` | `$D1:44AD` | FRONT_MISSION_2 | 977 | 1216 | 4bpp | `0x0F248C` |
+| `0x11487E` | `$D1:487E` | FRONT_MISSION_2 | 325 | 640 | 4bpp | `0x0F248F` |
+| `0x1149C3` | `$D1:49C3` | FRONT_MISSION_2 | 334 | 640 | 4bpp | `0x0F2492` |
+| `0x114B11` | `$D1:4B11` | FRONT_MISSION_2 | 985 | 1344 | 4bpp | `0x0F2495` |
+| `0x114EEA` | `$D1:4EEA` | FRONT_MISSION_2 | 350 | 640 | 4bpp | `0x0F2498` |
+| `0x115048` | `$D1:5048` | FRONT_MISSION_2 | 287 | 640 | 4bpp | `0x0F249B` |
+| `0x115167` | `$D1:5167` | FRONT_MISSION_2 | 851 | 1088 | 4bpp | `0x0F249E` |
+| `0x1154BA` | `$D1:54BA` | FRONT_MISSION_2 | 270 | 768 | 4bpp | `0x0F24A1` |
+| `0x1155C8` | `$D1:55C8` | FRONT_MISSION_2 | 277 | 768 | 4bpp | `0x0F24A4` |
+| `0x1156DD` | `$D1:56DD` | FRONT_MISSION_2 | 557 | 704 | 4bpp | `0x0F24A7` |
+| `0x11590A` | `$D1:590A` | FRONT_MISSION_2 | 207 | 640 |  | `0x0F24AA` |
+| `0x1159D9` | `$D1:59D9` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F24AD` |
+| `0x115AD2` | `$D1:5AD2` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F24B0` |
+| `0x115BB1` | `$D1:5BB1` | FRONT_MISSION_2 | 237 | 640 | 4bpp | `0x0F24B3` |
+| `0x115C9E` | `$D1:5C9E` | FRONT_MISSION_2 | 664 | 832 | 4bpp | `0x0F24B6` |
+| `0x115F36` | `$D1:5F36` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F24B9` |
+| `0x11602F` | `$D1:602F` | FRONT_MISSION_2 | 229 | 640 | 3bpp | `0x0F24BC` |
+| `0x116114` | `$D1:6114` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F24BF` |
+| `0x1161F3` | `$D1:61F3` | FRONT_MISSION_2 | 207 | 640 | 4bpp | `0x0F24C2` |
+| `0x1162C2` | `$D1:62C2` | FRONT_MISSION_2 | 644 | 768 | 4bpp | `0x0F24C5` |
+| `0x116546` | `$D1:6546` | FRONT_MISSION_2 | 242 | 640 | 4bpp | `0x0F24C8` |
+| `0x116638` | `$D1:6638` | FRONT_MISSION_2 | 304 | 640 | 4bpp | `0x0F24CB` |
+| `0x116768` | `$D1:6768` | FRONT_MISSION_2 | 711 | 960 | 4bpp | `0x0F24CE` |
+| `0x116A2F` | `$D1:6A2F` | FRONT_MISSION_2 | 263 | 640 | 4bpp | `0x0F24D1` |
+| `0x116B36` | `$D1:6B36` | FRONT_MISSION_2 | 292 | 640 | 4bpp | `0x0F24D4` |
+| `0x116C5A` | `$D1:6C5A` | FRONT_MISSION_2 | 851 | 1088 | 4bpp | `0x0F24D7` |
+| `0x116FAD` | `$D1:6FAD` | FRONT_MISSION_2 | 341 | 768 | 4bpp | `0x0F24DA` |
+| `0x117102` | `$D1:7102` | FRONT_MISSION_2 | 305 | 768 | 4bpp | `0x0F24DD` |
+| `0x117233` | `$D1:7233` | FRONT_MISSION_2 | 557 | 704 | 4bpp | `0x0F24E0` |
+| `0x117460` | `$D1:7460` | FRONT_MISSION_2 | 207 | 640 |  | `0x0F24E3` |
+| `0x11752F` | `$D1:752F` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F24E6` |
+| `0x117628` | `$D1:7628` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F24E9` |
+| `0x117714` | `$D1:7714` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F24EC` |
+| `0x1177F3` | `$D1:77F3` | FRONT_MISSION_2 | 664 | 832 | 4bpp | `0x0F24EF` |
+| `0x117A8B` | `$D1:7A8B` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F24F2` |
+| `0x117B84` | `$D1:7B84` | FRONT_MISSION_2 | 229 | 640 | 3bpp | `0x0F24F5` |
+| `0x117C69` | `$D1:7C69` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F24F8` |
+| `0x117D40` | `$D1:7D40` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F24FB` |
+| `0x117E45` | `$D1:7E45` | FRONT_MISSION_2 | 1081 | 1376 | 4bpp | `0x0F24FE` |
+| `0x11827E` | `$D1:827E` | FRONT_MISSION_2 | 376 | 640 | 4bpp | `0x0F2501` |
+| `0x1183F6` | `$D1:83F6` | FRONT_MISSION_2 | 380 | 640 | 4bpp | `0x0F2504` |
+| `0x118572` | `$D1:8572` | FRONT_MISSION_2 | 1152 | 1472 | 4bpp | `0x0F2507` |
+| `0x1189F2` | `$D1:89F2` | FRONT_MISSION_2 | 392 | 640 | 4bpp | `0x0F250A` |
+| `0x118B7A` | `$D1:8B7A` | FRONT_MISSION_2 | 376 | 640 | 4bpp | `0x0F250D` |
+| `0x118CF2` | `$D1:8CF2` | FRONT_MISSION_2 | 960 | 1312 | 4bpp | `0x0F2510` |
+| `0x1190B2` | `$D1:90B2` | FRONT_MISSION_2 | 330 | 768 | 4bpp | `0x0F2513` |
+| `0x1191FC` | `$D1:91FC` | FRONT_MISSION_2 | 301 | 768 | 4bpp | `0x0F2516` |
+| `0x119329` | `$D1:9329` | FRONT_MISSION_2 | 466 | 721 | 4bpp | `0x0F2519` |
+| `0x1194FB` | `$D1:94FB` | FRONT_MISSION_2 | 162 | 640 |  | `0x0F251C` |
+| `0x11959D` | `$D1:959D` | FRONT_MISSION_2 | 159 | 640 |  | `0x0F251F` |
+| `0x11963C` | `$D1:963C` | FRONT_MISSION_2 | 204 | 640 |  | `0x0F2522` |
+| `0x119708` | `$D1:9708` | FRONT_MISSION_2 | 206 | 640 | 4bpp | `0x0F2525` |
+| `0x1197D6` | `$D1:97D6` | FRONT_MISSION_2 | 572 | 832 | 4bpp | `0x0F2528` |
+| `0x119A12` | `$D1:9A12` | FRONT_MISSION_2 | 203 | 640 |  | `0x0F252B` |
+| `0x119ADD` | `$D1:9ADD` | FRONT_MISSION_2 | 147 | 640 |  | `0x0F252E` |
+| `0x119B70` | `$D1:9B70` | FRONT_MISSION_2 | 201 | 640 |  | `0x0F2531` |
+| `0x119C39` | `$D1:9C39` | FRONT_MISSION_2 | 206 | 640 | 4bpp | `0x0F2534` |
+| `0x119D07` | `$D1:9D07` | FRONT_MISSION_2 | 686 | 864 | 4bpp | `0x0F2537` |
+| `0x119FB5` | `$D1:9FB5` | FRONT_MISSION_2 | 269 | 640 | 4bpp | `0x0F253A` |
+| `0x11A0C2` | `$D1:A0C2` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F253D` |
+| `0x11A1BB` | `$D1:A1BB` | FRONT_MISSION_2 | 724 | 896 | 4bpp | `0x0F2540` |
+| `0x11A48F` | `$D1:A48F` | FRONT_MISSION_2 | 272 | 640 | 4bpp | `0x0F2543` |
+| `0x11A59F` | `$D1:A59F` | FRONT_MISSION_2 | 224 | 640 | 4bpp | `0x0F2546` |
+| `0x11A67F` | `$D1:A67F` | FRONT_MISSION_2 | 952 | 1193 | 4bpp | `0x0F2549` |
+| `0x11AA37` | `$D1:AA37` | FRONT_MISSION_2 | 292 | 768 | 4bpp | `0x0F254C` |
+| `0x11AB5B` | `$D1:AB5B` | FRONT_MISSION_2 | 264 | 768 | 4bpp | `0x0F254F` |
+| `0x11AC63` | `$D1:AC63` | FRONT_MISSION_2 | 400 | 704 | 4bpp | `0x0F2552` |
+| `0x11ADF3` | `$D1:ADF3` | FRONT_MISSION_2 | 119 | 640 |  | `0x0F2555` |
+| `0x11AE6A` | `$D1:AE6A` | FRONT_MISSION_2 | 154 | 640 |  | `0x0F2558` |
+| `0x11AF04` | `$D1:AF04` | FRONT_MISSION_2 | 173 | 640 |  | `0x0F255B` |
+| `0x11AFB1` | `$D1:AFB1` | FRONT_MISSION_2 | 163 | 640 |  | `0x0F255E` |
+| `0x11B054` | `$D1:B054` | FRONT_MISSION_2 | 502 | 704 | 4bpp | `0x0F2561` |
+| `0x11B24A` | `$D1:B24A` | FRONT_MISSION_2 | 179 | 640 |  | `0x0F2564` |
+| `0x11B2FD` | `$D1:B2FD` | FRONT_MISSION_2 | 128 | 640 |  | `0x0F2567` |
+| `0x11B37D` | `$D1:B37D` | FRONT_MISSION_2 | 170 | 640 |  | `0x0F256A` |
+| `0x11B427` | `$D1:B427` | FRONT_MISSION_2 | 149 | 640 |  | `0x0F256D` |
+| `0x11B4BC` | `$D1:B4BC` | FRONT_MISSION_2 | 571 | 782 | 4bpp | `0x0F2570` |
+| `0x11B6F7` | `$D1:B6F7` | FRONT_MISSION_2 | 206 | 640 | 4bpp | `0x0F2573` |
+| `0x11B7C5` | `$D1:B7C5` | FRONT_MISSION_2 | 254 | 640 | 4bpp | `0x0F2576` |
+| `0x11B8C3` | `$D1:B8C3` | FRONT_MISSION_2 | 733 | 1136 | 4bpp | `0x0F2579` |
+| `0x11BBA0` | `$D1:BBA0` | FRONT_MISSION_2 | 266 | 640 | 4bpp | `0x0F257C` |
+| `0x11BCAA` | `$D1:BCAA` | FRONT_MISSION_2 | 241 | 640 |  | `0x0F257F` |
+| `0x11BD9B` | `$D1:BD9B` | FRONT_MISSION_2 | 846 | 928 | 4bpp | `0x0F2582` |
+| `0x11C0E9` | `$D1:C0E9` | FRONT_MISSION_2 | 286 | 768 | 4bpp | `0x0F2585` |
+| `0x11C207` | `$D1:C207` | FRONT_MISSION_2 | 285 | 768 | 4bpp | `0x0F2588` |
+| `0x11C324` | `$D1:C324` | FRONT_MISSION_2 | 521 | 704 | 4bpp | `0x0F258B` |
+| `0x11C52D` | `$D1:C52D` | FRONT_MISSION_2 | 208 | 640 | 3bpp | `0x0F258E` |
+| `0x11C5FD` | `$D1:C5FD` | FRONT_MISSION_2 | 171 | 640 |  | `0x0F2591` |
+| `0x11C6A8` | `$D1:C6A8` | FRONT_MISSION_2 | 210 | 640 | 4bpp | `0x0F2594` |
+| `0x11C77A` | `$D1:C77A` | FRONT_MISSION_2 | 194 | 640 |  | `0x0F2597` |
+| `0x11C83C` | `$D1:C83C` | FRONT_MISSION_2 | 600 | 768 | 4bpp | `0x0F259A` |
+| `0x11CA94` | `$D1:CA94` | FRONT_MISSION_2 | 209 | 640 |  | `0x0F259D` |
+| `0x11CB65` | `$D1:CB65` | FRONT_MISSION_2 | 192 | 640 | 3bpp | `0x0F25A0` |
+| `0x11CC25` | `$D1:CC25` | FRONT_MISSION_2 | 210 | 640 | 4bpp | `0x0F25A3` |
+| `0x11CCF7` | `$D1:CCF7` | FRONT_MISSION_2 | 194 | 640 |  | `0x0F25A6` |
+| `0x11CDB9` | `$D1:CDB9` | FRONT_MISSION_2 | 656 | 832 | 4bpp | `0x0F25A9` |
+| `0x11D049` | `$D1:D049` | FRONT_MISSION_2 | 255 | 640 | 4bpp | `0x0F25AC` |
+| `0x11D148` | `$D1:D148` | FRONT_MISSION_2 | 240 | 640 |  | `0x0F25AF` |
+| `0x11D238` | `$D1:D238` | FRONT_MISSION_2 | 705 | 864 | 4bpp | `0x0F25B2` |
+| `0x11D4F9` | `$D1:D4F9` | FRONT_MISSION_2 | 275 | 640 | 4bpp | `0x0F25B5` |
+| `0x11D60C` | `$D1:D60C` | FRONT_MISSION_2 | 227 | 640 | 4bpp | `0x0F25B8` |
+| `0x11D6EF` | `$D1:D6EF` | FRONT_MISSION_2 | 1154 | 1312 | 4bpp | `0x0F25BB` |
+| `0x11DB71` | `$D1:DB71` | FRONT_MISSION_2 | 395 | 768 | 4bpp | `0x0F25BE` |
+| `0x11DCFC` | `$D1:DCFC` | FRONT_MISSION_2 | 356 | 768 | 4bpp | `0x0F25C1` |
+| `0x11DE60` | `$D1:DE60` | FRONT_MISSION_2 | 711 | 832 | 4bpp | `0x0F25C4` |
+| `0x11E127` | `$D1:E127` | FRONT_MISSION_2 | 242 | 640 |  | `0x0F25C7` |
+| `0x11E219` | `$D1:E219` | FRONT_MISSION_2 | 251 | 640 | 4bpp | `0x0F25CA` |
+| `0x11E314` | `$D1:E314` | FRONT_MISSION_2 | 243 | 640 | 4bpp | `0x0F25CD` |
+| `0x11E407` | `$D1:E407` | FRONT_MISSION_2 | 243 | 640 | 4bpp | `0x0F25D0` |
+| `0x11E4FA` | `$D1:E4FA` | FRONT_MISSION_2 | 764 | 928 | 4bpp | `0x0F25D3` |
+| `0x11E7F6` | `$D1:E7F6` | FRONT_MISSION_2 | 255 | 640 | 4bpp | `0x0F25D6` |
+| `0x11E8F5` | `$D1:E8F5` | FRONT_MISSION_2 | 252 | 640 | 4bpp | `0x0F25D9` |
+| `0x11E9F1` | `$D1:E9F1` | FRONT_MISSION_2 | 240 | 640 | 4bpp | `0x0F25DC` |
+| `0x11EAE1` | `$D1:EAE1` | FRONT_MISSION_2 | 226 | 640 | 4bpp | `0x0F25DF` |
+| `0x11EBC3` | `$D1:EBC3` | FRONT_MISSION_2 | 795 | 992 | 4bpp | `0x0F25E2` |
+| `0x11EEDE` | `$D1:EEDE` | FRONT_MISSION_2 | 263 | 640 | 4bpp | `0x0F25E5` |
+| `0x11EFE5` | `$D1:EFE5` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F25E8` |
+| `0x11F0D9` | `$D1:F0D9` | FRONT_MISSION_2 | 755 | 992 | 4bpp | `0x0F25EB` |
+| `0x11F3CC` | `$D1:F3CC` | FRONT_MISSION_2 | 266 | 640 | 4bpp | `0x0F25EE` |
+| `0x11F4D6` | `$D1:F4D6` | FRONT_MISSION_2 | 232 | 640 | 4bpp | `0x0F25F1` |
+| `0x11F5BE` | `$D1:F5BE` | FRONT_MISSION_2 | 1120 | 1509 | 4bpp | `0x0F25F4` |
+| `0x11FA1E` | `$D1:FA1E` | FRONT_MISSION_2 | 396 | 768 | 4bpp | `0x0F25F7` |
+| `0x11FBAA` | `$D1:FBAA` | FRONT_MISSION_2 | 380 | 768 | 4bpp | `0x0F25FA` |
+| `0x11FD26` | `$D1:FD26` | FRONT_MISSION_2 | 689 | 864 | 4bpp | `0x0F25FD` |
+| `0x11FFD7` | `$D1:FFD7` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F2600` |
+| `0x1200CB` | `$D2:00CB` | FRONT_MISSION_2 | 240 | 640 | 4bpp | `0x0F2603` |
+| `0x1201BB` | `$D2:01BB` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F2606` |
+| `0x1202A7` | `$D2:02A7` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F2609` |
+| `0x120386` | `$D2:0386` | FRONT_MISSION_2 | 709 | 896 | 4bpp | `0x0F260C` |
+| `0x12064B` | `$D2:064B` | FRONT_MISSION_2 | 269 | 640 | 4bpp | `0x0F260F` |
+| `0x120758` | `$D2:0758` | FRONT_MISSION_2 | 235 | 640 | 4bpp | `0x0F2612` |
+| `0x120843` | `$D2:0843` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F2615` |
+| `0x12091A` | `$D2:091A` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F2618` |
+| `0x120A1F` | `$D2:0A1F` | FRONT_MISSION_2 | 651 | 1006 | 4bpp | `0x0F261B` |
+| `0x120CAA` | `$D2:0CAA` | FRONT_MISSION_2 | 264 | 640 | 4bpp | `0x0F261E` |
+| `0x120DB2` | `$D2:0DB2` | FRONT_MISSION_2 | 220 | 640 | 4bpp | `0x0F2621` |
+| `0x120E8E` | `$D2:0E8E` | FRONT_MISSION_2 | 692 | 1024 | 4bpp | `0x0F2624` |
+| `0x121142` | `$D2:1142` | FRONT_MISSION_2 | 292 | 640 | 4bpp | `0x0F2627` |
+| `0x121266` | `$D2:1266` | FRONT_MISSION_2 | 222 | 640 | 4bpp | `0x0F262A` |
+| `0x121344` | `$D2:1344` | FRONT_MISSION_2 | 975 | 1152 | 4bpp | `0x0F262D` |
+| `0x121713` | `$D2:1713` | FRONT_MISSION_2 | 333 | 768 | 4bpp | `0x0F2630` |
+| `0x121860` | `$D2:1860` | FRONT_MISSION_2 | 298 | 768 | 4bpp | `0x0F2633` |
+| `0x12198A` | `$D2:198A` | FRONT_MISSION_2 | 485 | 708 | 4bpp | `0x0F2636` |
+| `0x121B6F` | `$D2:1B6F` | FRONT_MISSION_2 | 188 | 640 |  | `0x0F2639` |
+| `0x121C2B` | `$D2:1C2B` | FRONT_MISSION_2 | 194 | 640 |  | `0x0F263C` |
+| `0x121CED` | `$D2:1CED` | FRONT_MISSION_2 | 221 | 640 | 4bpp | `0x0F263F` |
+| `0x121DCA` | `$D2:1DCA` | FRONT_MISSION_2 | 209 | 640 | 4bpp | `0x0F2642` |
+| `0x121E9B` | `$D2:1E9B` | FRONT_MISSION_2 | 589 | 736 | 4bpp | `0x0F2645` |
+| `0x1220E8` | `$D2:20E8` | FRONT_MISSION_2 | 227 | 640 | 4bpp | `0x0F2648` |
+| `0x1221CB` | `$D2:21CB` | FRONT_MISSION_2 | 172 | 640 |  | `0x0F264B` |
+| `0x122277` | `$D2:2277` | FRONT_MISSION_2 | 216 | 640 | 4bpp | `0x0F264E` |
+| `0x12234F` | `$D2:234F` | FRONT_MISSION_2 | 206 | 640 | 4bpp | `0x0F2651` |
+| `0x12241D` | `$D2:241D` | FRONT_MISSION_2 | 605 | 768 | 4bpp | `0x0F2654` |
+| `0x12267A` | `$D2:267A` | FRONT_MISSION_2 | 251 | 640 | 4bpp | `0x0F2657` |
+| `0x122775` | `$D2:2775` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F265A` |
+| `0x12286E` | `$D2:286E` | FRONT_MISSION_2 | 645 | 896 | 4bpp | `0x0F265D` |
+| `0x122AF3` | `$D2:2AF3` | FRONT_MISSION_2 | 254 | 640 | 4bpp | `0x0F2660` |
+| `0x122BF1` | `$D2:2BF1` | FRONT_MISSION_2 | 250 | 640 | 4bpp | `0x0F2663` |
+| `0x122CEB` | `$D2:2CEB` | FRONT_MISSION_2 | 1022 | 1248 | 4bpp | `0x0F2666` |
+| `0x1230E9` | `$D2:30E9` | FRONT_MISSION_2 | 329 | 768 | 4bpp | `0x0F2669` |
+| `0x123232` | `$D2:3232` | FRONT_MISSION_2 | 315 | 768 | 4bpp | `0x0F266C` |
+| `0x12336D` | `$D2:336D` | FRONT_MISSION_2 | 509 | 704 | 4bpp | `0x0F266F` |
+| `0x12356A` | `$D2:356A` | FRONT_MISSION_2 | 186 | 640 |  | `0x0F2672` |
+| `0x123624` | `$D2:3624` | FRONT_MISSION_2 | 181 | 640 |  | `0x0F2675` |
+| `0x1236D9` | `$D2:36D9` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F2678` |
+| `0x1237CD` | `$D2:37CD` | FRONT_MISSION_2 | 222 | 640 | 4bpp | `0x0F267B` |
+| `0x1238AB` | `$D2:38AB` | FRONT_MISSION_2 | 559 | 768 | 4bpp | `0x0F267E` |
+| `0x123ADA` | `$D2:3ADA` | FRONT_MISSION_2 | 220 | 640 | 3bpp | `0x0F2681` |
+| `0x123BB6` | `$D2:3BB6` | FRONT_MISSION_2 | 173 | 640 |  | `0x0F2684` |
+| `0x123C63` | `$D2:3C63` | FRONT_MISSION_2 | 242 | 640 | 4bpp | `0x0F2687` |
+| `0x123D55` | `$D2:3D55` | FRONT_MISSION_2 | 224 | 640 | 4bpp | `0x0F268A` |
+| `0x123E35` | `$D2:3E35` | FRONT_MISSION_2 | 857 | 1088 | 4bpp | `0x0F268D` |
+| `0x12418E` | `$D2:418E` | FRONT_MISSION_2 | 292 | 640 | 4bpp | `0x0F2690` |
+| `0x1242B2` | `$D2:42B2` | FRONT_MISSION_2 | 320 | 640 | 4bpp | `0x0F2693` |
+| `0x1243F2` | `$D2:43F2` | FRONT_MISSION_2 | 1072 | 1280 | 4bpp | `0x0F2696` |
+| `0x124822` | `$D2:4822` | FRONT_MISSION_2 | 334 | 640 | 4bpp | `0x0F2699` |
+| `0x124970` | `$D2:4970` | FRONT_MISSION_2 | 273 | 640 | 4bpp | `0x0F269C` |
+| `0x124A81` | `$D2:4A81` | FRONT_MISSION_2 | 1273 | 1511 | 4bpp | `0x0F269F` |
+| `0x124F7A` | `$D2:4F7A` | FRONT_MISSION_2 | 403 | 768 | 4bpp | `0x0F26A2` |
+| `0x12510D` | `$D2:510D` | FRONT_MISSION_2 | 423 | 768 | 4bpp | `0x0F26A5` |
+| `0x1252B4` | `$D2:52B4` | FRONT_MISSION_2 | 580 | 800 | 4bpp | `0x0F26A8` |
+| `0x1254F8` | `$D2:54F8` | FRONT_MISSION_2 | 241 | 640 | 3bpp | `0x0F26AB` |
+| `0x1255E9` | `$D2:55E9` | FRONT_MISSION_2 | 241 | 640 | 4bpp | `0x0F26AE` |
+| `0x1256DA` | `$D2:56DA` | FRONT_MISSION_2 | 276 | 640 | 4bpp | `0x0F26B1` |
+| `0x1257EE` | `$D2:57EE` | FRONT_MISSION_2 | 248 | 640 | 4bpp | `0x0F26B4` |
+| `0x1258E6` | `$D2:58E6` | FRONT_MISSION_2 | 705 | 896 | 4bpp | `0x0F26B7` |
+| `0x125BA7` | `$D2:5BA7` | FRONT_MISSION_2 | 259 | 640 | 4bpp | `0x0F26BA` |
+| `0x125CAA` | `$D2:5CAA` | FRONT_MISSION_2 | 220 | 640 | 3bpp | `0x0F26BD` |
+| `0x125D86` | `$D2:5D86` | FRONT_MISSION_2 | 270 | 640 | 4bpp | `0x0F26C0` |
+| `0x125E94` | `$D2:5E94` | FRONT_MISSION_2 | 246 | 640 | 4bpp | `0x0F26C3` |
+| `0x125F8A` | `$D2:5F8A` | FRONT_MISSION_2 | 852 | 992 | 4bpp | `0x0F26C6` |
+| `0x1262DE` | `$D2:62DE` | FRONT_MISSION_2 | 286 | 640 | 4bpp | `0x0F26C9` |
+| `0x1263FC` | `$D2:63FC` | FRONT_MISSION_2 | 297 | 640 | 4bpp | `0x0F26CC` |
+| `0x126525` | `$D2:6525` | FRONT_MISSION_2 | 911 | 1126 | 4bpp | `0x0F26CF` |
+| `0x1268B4` | `$D2:68B4` | FRONT_MISSION_2 | 299 | 640 | 4bpp | `0x0F26D2` |
+| `0x1269DF` | `$D2:69DF` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F26D5` |
+| `0x126AE4` | `$D2:6AE4` | FRONT_MISSION_2 | 1115 | 1312 | 4bpp | `0x0F26D8` |
+| `0x126F3F` | `$D2:6F3F` | FRONT_MISSION_2 | 401 | 768 | 4bpp | `0x0F26DB` |
+| `0x1270D0` | `$D2:70D0` | FRONT_MISSION_2 | 379 | 768 | 4bpp | `0x0F26DE` |
+| `0x12724B` | `$D2:724B` | FRONT_MISSION_2 | 595 | 711 | 4bpp | `0x0F26E1` |
+| `0x12749E` | `$D2:749E` | FRONT_MISSION_2 | 218 | 640 |  | `0x0F26E4` |
+| `0x127578` | `$D2:7578` | FRONT_MISSION_2 | 211 | 640 |  | `0x0F26E7` |
+| `0x12764B` | `$D2:764B` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F26EA` |
+| `0x127750` | `$D2:7750` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F26ED` |
+| `0x127844` | `$D2:7844` | FRONT_MISSION_2 | 674 | 864 | 4bpp | `0x0F26F0` |
+| `0x127AE6` | `$D2:7AE6` | FRONT_MISSION_2 | 246 | 640 | 4bpp | `0x0F26F3` |
+| `0x127BDC` | `$D2:7BDC` | FRONT_MISSION_2 | 186 | 640 |  | `0x0F26F6` |
+| `0x127C96` | `$D2:7C96` | FRONT_MISSION_2 | 260 | 640 | 4bpp | `0x0F26F9` |
+| `0x127D9A` | `$D2:7D9A` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F26FC` |
+| `0x127E8E` | `$D2:7E8E` | FRONT_MISSION_2 | 777 | 928 | 4bpp | `0x0F26FF` |
+| `0x128197` | `$D2:8197` | FRONT_MISSION_2 | 264 | 640 | 4bpp | `0x0F2702` |
+| `0x12829F` | `$D2:829F` | FRONT_MISSION_2 | 299 | 640 | 4bpp | `0x0F2705` |
+| `0x1283CA` | `$D2:83CA` | FRONT_MISSION_2 | 853 | 1056 | 4bpp | `0x0F2708` |
+| `0x12871F` | `$D2:871F` | FRONT_MISSION_2 | 301 | 640 | 4bpp | `0x0F270B` |
+| `0x12884C` | `$D2:884C` | FRONT_MISSION_2 | 285 | 640 | 4bpp | `0x0F270E` |
+| `0x128969` | `$D2:8969` | FRONT_MISSION_2 | 1064 | 1312 | 4bpp | `0x0F2711` |
+| `0x128D91` | `$D2:8D91` | FRONT_MISSION_2 | 378 | 768 | 4bpp | `0x0F2714` |
+| `0x128F0B` | `$D2:8F0B` | FRONT_MISSION_2 | 364 | 768 | 4bpp | `0x0F2717` |
+| `0x129077` | `$D2:9077` | FRONT_MISSION_2 | 616 | 834 | 4bpp | `0x0F271A` |
+| `0x1292DF` | `$D2:92DF` | FRONT_MISSION_2 | 238 | 640 | 3bpp | `0x0F271D` |
+| `0x1293CD` | `$D2:93CD` | FRONT_MISSION_2 | 225 | 640 | 3bpp | `0x0F2720` |
+| `0x1294AE` | `$D2:94AE` | FRONT_MISSION_2 | 250 | 640 | 4bpp | `0x0F2723` |
+| `0x1295A8` | `$D2:95A8` | FRONT_MISSION_2 | 230 | 640 | 4bpp | `0x0F2726` |
+| `0x12968E` | `$D2:968E` | FRONT_MISSION_2 | 699 | 832 | 4bpp | `0x0F2729` |
+| `0x129949` | `$D2:9949` | FRONT_MISSION_2 | 253 | 640 | 4bpp | `0x0F272C` |
+| `0x129A46` | `$D2:9A46` | FRONT_MISSION_2 | 218 | 640 | 3bpp | `0x0F272F` |
+| `0x129B20` | `$D2:9B20` | FRONT_MISSION_2 | 252 | 640 | 4bpp | `0x0F2732` |
+| `0x129C1C` | `$D2:9C1C` | FRONT_MISSION_2 | 225 | 640 | 4bpp | `0x0F2735` |
+| `0x129CFD` | `$D2:9CFD` | FRONT_MISSION_2 | 696 | 864 | 4bpp | `0x0F2738` |
+| `0x129FB5` | `$D2:9FB5` | FRONT_MISSION_2 | 263 | 640 | 4bpp | `0x0F273B` |
+| `0x12A0BC` | `$D2:A0BC` | FRONT_MISSION_2 | 275 | 640 | 4bpp | `0x0F273E` |
+| `0x12A1CF` | `$D2:A1CF` | FRONT_MISSION_2 | 848 | 992 | 4bpp | `0x0F2741` |
+| `0x12A51F` | `$D2:A51F` | FRONT_MISSION_2 | 294 | 640 | 4bpp | `0x0F2744` |
+| `0x12A645` | `$D2:A645` | FRONT_MISSION_2 | 268 | 640 | 4bpp | `0x0F2747` |
+| `0x12A751` | `$D2:A751` | FRONT_MISSION_2 | 1263 | 1553 | 4bpp | `0x0F274A` |
+| `0x12AC40` | `$D2:AC40` | FRONT_MISSION_2 | 421 | 768 | 4bpp | `0x0F274D` |
+| `0x12ADE5` | `$D2:ADE5` | FRONT_MISSION_2 | 413 | 768 | 4bpp | `0x0F2750` |
+| `0x12AF82` | `$D2:AF82` | FRONT_MISSION_2 | 757 | 832 | 4bpp | `0x0F2753` |
+| `0x12B277` | `$D2:B277` | FRONT_MISSION_2 | 254 | 640 | 3bpp | `0x0F2756` |
+| `0x12B375` | `$D2:B375` | FRONT_MISSION_2 | 221 | 640 |  | `0x0F2759` |
+| `0x12B452` | `$D2:B452` | FRONT_MISSION_2 | 265 | 640 | 4bpp | `0x0F275C` |
+| `0x12B55B` | `$D2:B55B` | FRONT_MISSION_2 | 251 | 640 | 4bpp | `0x0F275F` |
+| `0x12B656` | `$D2:B656` | FRONT_MISSION_2 | 757 | 896 | 4bpp | `0x0F2762` |
+| `0x12B94B` | `$D2:B94B` | FRONT_MISSION_2 | 278 | 640 | 4bpp | `0x0F2765` |
+| `0x12BA61` | `$D2:BA61` | FRONT_MISSION_2 | 219 | 640 | 3bpp | `0x0F2768` |
+| `0x12BB3C` | `$D2:BB3C` | FRONT_MISSION_2 | 258 | 640 | 4bpp | `0x0F276B` |
+| `0x12BC3E` | `$D2:BC3E` | FRONT_MISSION_2 | 244 | 640 | 4bpp | `0x0F276E` |
+| `0x12BD32` | `$D2:BD32` | FRONT_MISSION_2 | 1018 | 1280 | 4bpp | `0x0F2771` |
+| `0x12C12C` | `$D2:C12C` | FRONT_MISSION_2 | 354 | 640 | 4bpp | `0x0F2774` |
+| `0x12C28E` | `$D2:C28E` | FRONT_MISSION_2 | 381 | 640 | 4bpp | `0x0F2777` |
+| `0x12C40B` | `$D2:C40B` | FRONT_MISSION_2 | 1056 | 1294 | 4bpp | `0x0F277A` |
+| `0x12C82B` | `$D2:C82B` | FRONT_MISSION_2 | 396 | 640 | 4bpp | `0x0F277D` |
+| `0x12C9B7` | `$D2:C9B7` | FRONT_MISSION_2 | 332 | 640 | 4bpp | `0x0F2780` |
+| `0x12CB03` | `$D2:CB03` | FRONT_MISSION_2 | 1056 | 1280 | 4bpp | `0x0F2783` |
+| `0x12CF23` | `$D2:CF23` | FRONT_MISSION_2 | 370 | 768 | 4bpp | `0x0F2786` |
+| `0x12D095` | `$D2:D095` | FRONT_MISSION_2 | 382 | 768 | 4bpp | `0x0F2789` |
+| `0x12D213` | `$D2:D213` | FRONT_MISSION_2 | 766 | 869 | 4bpp | `0x0F278C` |
+| `0x12D511` | `$D2:D511` | FRONT_MISSION_2 | 263 | 640 | 4bpp | `0x0F278F` |
+| `0x12D618` | `$D2:D618` | FRONT_MISSION_2 | 259 | 640 | 4bpp | `0x0F2792` |
+| `0x12D71B` | `$D2:D71B` | FRONT_MISSION_2 | 271 | 640 | 4bpp | `0x0F2795` |
+| `0x12D82A` | `$D2:D82A` | FRONT_MISSION_2 | 258 | 640 | 4bpp | `0x0F2798` |
+| `0x12D92C` | `$D2:D92C` | FRONT_MISSION_2 | 753 | 928 | 4bpp | `0x0F279B` |
+| `0x12DC1D` | `$D2:DC1D` | FRONT_MISSION_2 | 297 | 640 | 4bpp | `0x0F279E` |
+| `0x12DD46` | `$D2:DD46` | FRONT_MISSION_2 | 260 | 640 | 4bpp | `0x0F27A1` |
+| `0x12DE4A` | `$D2:DE4A` | FRONT_MISSION_2 | 272 | 640 | 4bpp | `0x0F27A4` |
+| `0x12DF5A` | `$D2:DF5A` | FRONT_MISSION_2 | 238 | 640 | 4bpp | `0x0F27A7` |
+| `0x12E048` | `$D2:E048` | FRONT_MISSION_2 | 860 | 1120 | 4bpp | `0x0F27AA` |
+| `0x12E3A4` | `$D2:E3A4` | FRONT_MISSION_2 | 307 | 640 | 4bpp | `0x0F27AD` |
+| `0x12E4D7` | `$D2:E4D7` | FRONT_MISSION_2 | 287 | 640 | 4bpp | `0x0F27B0` |
+| `0x12E5F6` | `$D2:E5F6` | FRONT_MISSION_2 | 819 | 1120 | 4bpp | `0x0F27B3` |
+| `0x12E929` | `$D2:E929` | FRONT_MISSION_2 | 300 | 640 | 4bpp | `0x0F27B6` |
+| `0x12EA55` | `$D2:EA55` | FRONT_MISSION_2 | 277 | 640 | 4bpp | `0x0F27B9` |
+| `0x12EB6A` | `$D2:EB6A` | FRONT_MISSION_2 | 1019 | 1216 | 4bpp | `0x0F27BC` |
+| `0x12EF65` | `$D2:EF65` | FRONT_MISSION_2 | 378 | 768 | 4bpp | `0x0F27BF` |
+| `0x12F0DF` | `$D2:F0DF` | FRONT_MISSION_2 | 300 | 768 | 4bpp | `0x0F27C2` |
+| `0x12F20B` | `$D2:F20B` | FRONT_MISSION_2 | 643 | 704 | 4bpp | `0x0F27C5` |
+| `0x12F48E` | `$D2:F48E` | FRONT_MISSION_2 | 212 | 640 |  | `0x0F27C8` |
+| `0x12F562` | `$D2:F562` | FRONT_MISSION_2 | 215 | 640 | 3bpp | `0x0F27CB` |
+| `0x12F639` | `$D2:F639` | FRONT_MISSION_2 | 238 | 640 | 4bpp | `0x0F27CE` |
+| `0x12F727` | `$D2:F727` | FRONT_MISSION_2 | 210 | 640 | 3bpp | `0x0F27D1` |
+| `0x12F7F9` | `$D2:F7F9` | FRONT_MISSION_2 | 626 | 768 | 4bpp | `0x0F27D4` |
+| `0x12FA6B` | `$D2:FA6B` | FRONT_MISSION_2 | 223 | 640 | 3bpp | `0x0F27D7` |
+| `0x12FB4A` | `$D2:FB4A` | FRONT_MISSION_2 | 208 | 640 | 3bpp | `0x0F27DA` |
+| `0x12FC1A` | `$D2:FC1A` | FRONT_MISSION_2 | 235 | 640 | 4bpp | `0x0F27DD` |
+| `0x12FD05` | `$D2:FD05` | FRONT_MISSION_2 | 206 | 640 |  | `0x0F27E0` |
+| `0x12FDD3` | `$D2:FDD3` | FRONT_MISSION_2 | 824 | 1088 | 4bpp | `0x0F27E3` |
+| `0x13010B` | `$D3:010B` | FRONT_MISSION_2 | 297 | 640 | 4bpp | `0x0F27E6` |
+| `0x130234` | `$D3:0234` | FRONT_MISSION_2 | 271 | 640 | 4bpp | `0x0F27E9` |
+| `0x130343` | `$D3:0343` | FRONT_MISSION_2 | 811 | 1120 | 4bpp | `0x0F27EC` |
+| `0x13066E` | `$D3:066E` | FRONT_MISSION_2 | 279 | 640 | 4bpp | `0x0F27EF` |
+| `0x130785` | `$D3:0785` | FRONT_MISSION_2 | 297 | 640 | 4bpp | `0x0F27F2` |
+| `0x1308AE` | `$D3:08AE` | FRONT_MISSION_2 | 785 | 1184 | 4bpp | `0x0F27F5` |
+| `0x130BBF` | `$D3:0BBF` | FRONT_MISSION_2 | 306 | 768 | 4bpp | `0x0F27F8` |
+| `0x130CF1` | `$D3:0CF1` | FRONT_MISSION_2 | 294 | 768 | 4bpp | `0x0F27FB` |
+| `0x130E17` | `$D3:0E17` | FRONT_MISSION_2 | 629 | 832 | 4bpp | `0x0F27FE` |
+| `0x13108C` | `$D3:108C` | FRONT_MISSION_2 | 234 | 640 | 4bpp | `0x0F2801` |
+| `0x131176` | `$D3:1176` | FRONT_MISSION_2 | 264 | 640 | 4bpp | `0x0F2804` |
+| `0x13127E` | `$D3:127E` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F2807` |
+| `0x13136A` | `$D3:136A` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F280A` |
+| `0x131449` | `$D3:1449` | FRONT_MISSION_2 | 705 | 928 | 4bpp | `0x0F280D` |
+| `0x13170A` | `$D3:170A` | FRONT_MISSION_2 | 258 | 640 | 4bpp | `0x0F2810` |
+| `0x13180C` | `$D3:180C` | FRONT_MISSION_2 | 226 | 640 | 4bpp | `0x0F2813` |
+| `0x1318EE` | `$D3:18EE` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F2816` |
+| `0x1319C5` | `$D3:19C5` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F2819` |
+| `0x131ACA` | `$D3:1ACA` | FRONT_MISSION_2 | 851 | 1184 | 4bpp | `0x0F281C` |
+| `0x131E1D` | `$D3:1E1D` | FRONT_MISSION_2 | 304 | 640 | 4bpp | `0x0F281F` |
+| `0x131F4D` | `$D3:1F4D` | FRONT_MISSION_2 | 342 | 640 | 4bpp | `0x0F2822` |
+| `0x1320A3` | `$D3:20A3` | FRONT_MISSION_2 | 898 | 1184 | 4bpp | `0x0F2825` |
+| `0x132425` | `$D3:2425` | FRONT_MISSION_2 | 333 | 640 | 4bpp | `0x0F2828` |
+| `0x132572` | `$D3:2572` | FRONT_MISSION_2 | 323 | 640 | 4bpp | `0x0F282B` |
+| `0x1326B5` | `$D3:26B5` | FRONT_MISSION_2 | 925 | 1248 | 4bpp | `0x0F282E` |
+| `0x132A52` | `$D3:2A52` | FRONT_MISSION_2 | 305 | 768 | 4bpp | `0x0F2831` |
+| `0x132B83` | `$D3:2B83` | FRONT_MISSION_2 | 273 | 768 | 4bpp | `0x0F2834` |
+| `0x132C94` | `$D3:2C94` | FRONT_MISSION_2 | 539 | 719 | 4bpp | `0x0F2837` |
+| `0x132EAF` | `$D3:2EAF` | FRONT_MISSION_2 | 203 | 640 |  | `0x0F283A` |
+| `0x132F7A` | `$D3:2F7A` | FRONT_MISSION_2 | 186 | 640 |  | `0x0F283D` |
+| `0x133034` | `$D3:3034` | FRONT_MISSION_2 | 246 | 640 | 4bpp | `0x0F2840` |
+| `0x13312A` | `$D3:312A` | FRONT_MISSION_2 | 251 | 640 | 4bpp | `0x0F2843` |
+| `0x133225` | `$D3:3225` | FRONT_MISSION_2 | 514 | 717 | 4bpp | `0x0F2846` |
+| `0x133427` | `$D3:3427` | FRONT_MISSION_2 | 188 | 640 |  | `0x0F2849` |
+| `0x1334E3` | `$D3:34E3` | FRONT_MISSION_2 | 181 | 640 |  | `0x0F284C` |
+| `0x133598` | `$D3:3598` | FRONT_MISSION_2 | 249 | 640 | 4bpp | `0x0F284F` |
+| `0x133691` | `$D3:3691` | FRONT_MISSION_2 | 242 | 640 | 4bpp | `0x0F2852` |
+| `0x133783` | `$D3:3783` | FRONT_MISSION_2 | 811 | 928 | 4bpp | `0x0F2855` |
+| `0x133AAE` | `$D3:3AAE` | FRONT_MISSION_2 | 272 | 640 | 4bpp | `0x0F2858` |
+| `0x133BBE` | `$D3:3BBE` | FRONT_MISSION_2 | 266 | 640 | 4bpp | `0x0F285B` |
+| `0x133CC8` | `$D3:3CC8` | FRONT_MISSION_2 | 763 | 896 | 4bpp | `0x0F285E` |
+| `0x133FC3` | `$D3:3FC3` | FRONT_MISSION_2 | 293 | 640 | 4bpp | `0x0F2861` |
+| `0x1340E8` | `$D3:40E8` | FRONT_MISSION_2 | 257 | 640 | 4bpp | `0x0F2864` |
+| `0x1341E9` | `$D3:41E9` | FRONT_MISSION_2 | 937 | 1184 | 4bpp | `0x0F2867` |
+| `0x134592` | `$D3:4592` | FRONT_MISSION_2 | 340 | 768 | 4bpp | `0x0F286A` |
+| `0x1346E6` | `$D3:46E6` | FRONT_MISSION_2 | 319 | 768 | 4bpp | `0x0F286D` |
+| `0x134825` | `$D3:4825` | FRONT_MISSION_2 | 844 | 1152 | 4bpp | `0x0F2870` |
+| `0x134B71` | `$D3:4B71` | FRONT_MISSION_2 | 334 | 640 | 4bpp | `0x0F2873` |
+| `0x134CBF` | `$D3:4CBF` | FRONT_MISSION_2 | 301 | 640 | 4bpp | `0x0F2876` |
+| `0x134DEC` | `$D3:4DEC` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F2879` |
+| `0x134ED8` | `$D3:4ED8` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F287C` |
+| `0x134FB7` | `$D3:4FB7` | FRONT_MISSION_2 | 760 | 1152 | 4bpp | `0x0F287F` |
+| `0x1352AF` | `$D3:52AF` | FRONT_MISSION_2 | 316 | 640 | 4bpp | `0x0F2882` |
+| `0x1353EB` | `$D3:53EB` | FRONT_MISSION_2 | 318 | 640 | 4bpp | `0x0F2885` |
+| `0x135529` | `$D3:5529` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F2888` |
+| `0x135600` | `$D3:5600` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F288B` |
+| `0x135705` | `$D3:5705` | FRONT_MISSION_2 | 901 | 1280 | 4bpp | `0x0F288E` |
+| `0x135A8A` | `$D3:5A8A` | FRONT_MISSION_2 | 328 | 640 | 4bpp | `0x0F2891` |
+| `0x135BD2` | `$D3:5BD2` | FRONT_MISSION_2 | 362 | 640 | 4bpp | `0x0F2894` |
+| `0x135D3C` | `$D3:5D3C` | FRONT_MISSION_2 | 945 | 1280 | 4bpp | `0x0F2897` |
+| `0x1360ED` | `$D3:60ED` | FRONT_MISSION_2 | 356 | 640 | 4bpp | `0x0F289A` |
+| `0x136251` | `$D3:6251` | FRONT_MISSION_2 | 303 | 640 | 4bpp | `0x0F289D` |
+| `0x136380` | `$D3:6380` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28A0` |
+| `0x136385` | `$D3:6385` | FRONT_MISSION_2 | 475 | 768 | 4bpp | `0x0F28A3` |
+| `0x136560` | `$D3:6560` | FRONT_MISSION_2 | 453 | 768 | 4bpp | `0x0F28A6` |
+| `0x136725` | `$D3:6725` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28A9` |
+| `0x13672A` | `$D3:672A` | FRONT_MISSION_2 | 218 | 640 | 4bpp | `0x0F28AC` |
+| `0x136804` | `$D3:6804` | FRONT_MISSION_2 | 197 | 640 | 3bpp | `0x0F28AF` |
+| `0x1368C9` | `$D3:68C9` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F28B2` |
+| `0x1368D4` | `$D3:68D4` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F28B5` |
+| `0x1369B3` | `$D3:69B3` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28B8` |
+| `0x1369B8` | `$D3:69B8` | FRONT_MISSION_2 | 247 | 640 | 4bpp | `0x0F28BB` |
+| `0x136AAF` | `$D3:6AAF` | FRONT_MISSION_2 | 172 | 640 |  | `0x0F28BE` |
+| `0x136B5B` | `$D3:6B5B` | FRONT_MISSION_2 | 215 | 640 |  | `0x0F28C1` |
+| `0x136C32` | `$D3:6C32` | FRONT_MISSION_2 | 261 | 640 | 4bpp | `0x0F28C4` |
+| `0x136D37` | `$D3:6D37` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28C7` |
+| `0x136D3C` | `$D3:6D3C` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F28CA` |
+| `0x136E28` | `$D3:6E28` | FRONT_MISSION_2 | 277 | 640 | 4bpp | `0x0F28CD` |
+| `0x136F3D` | `$D3:6F3D` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28D0` |
+| `0x136F42` | `$D3:6F42` | FRONT_MISSION_2 | 274 | 640 | 4bpp | `0x0F28D3` |
+| `0x137054` | `$D3:7054` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F28D6` |
+| `0x137140` | `$D3:7140` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28D9` |
+| `0x137145` | `$D3:7145` | FRONT_MISSION_2 | 283 | 640 | 4bpp | `0x0F28DC` |
+| `0x137260` | `$D3:7260` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F28DF` |
+| `0x13726B` | `$D3:726B` | FRONT_MISSION_2 | 292 | 640 | 4bpp | `0x0F28E2` |
+| `0x13738F` | `$D3:738F` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F28E5` |
+| `0x13739A` | `$D3:739A` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28E8` |
+| `0x13739F` | `$D3:739F` | FRONT_MISSION_2 | 255 | 640 | 4bpp | `0x0F28EB` |
+| `0x13749E` | `$D3:749E` | FRONT_MISSION_2 | 312 | 640 | 4bpp | `0x0F28EE` |
+| `0x1375D6` | `$D3:75D6` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F28F1` |
+| `0x1375E1` | `$D3:75E1` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F28F4` |
+| `0x1375EC` | `$D3:75EC` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F28F7` |
+| `0x1375F1` | `$D3:75F1` | FRONT_MISSION_2 | 490 | 768 | 4bpp | `0x0F28FA` |
+| `0x1377DB` | `$D3:77DB` | FRONT_MISSION_2 | 483 | 768 | 4bpp | `0x0F28FD` |
+| `0x1379BE` | `$D3:79BE` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2900` |
+| `0x1379C3` | `$D3:79C3` | FRONT_MISSION_2 | 346 | 640 | 4bpp | `0x0F2903` |
+| `0x137B1D` | `$D3:7B1D` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2906` |
+| `0x137B28` | `$D3:7B28` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2909` |
+| `0x137B33` | `$D3:7B33` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F290C` |
+| `0x137B3E` | `$D3:7B3E` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F290F` |
+| `0x137B43` | `$D3:7B43` | FRONT_MISSION_2 | 379 | 640 | 4bpp | `0x0F2912` |
+| `0x137CBE` | `$D3:7CBE` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2915` |
+| `0x137CC9` | `$D3:7CC9` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2918` |
+| `0x137CD4` | `$D3:7CD4` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F291B` |
+| `0x137CDF` | `$D3:7CDF` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F291E` |
+| `0x137CE4` | `$D3:7CE4` | FRONT_MISSION_2 | 379 | 640 | 4bpp | `0x0F2921` |
+| `0x137E5F` | `$D3:7E5F` | FRONT_MISSION_2 | 386 | 640 | 4bpp | `0x0F2924` |
+| `0x137FE1` | `$D3:7FE1` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2927` |
+| `0x137FE6` | `$D3:7FE6` | FRONT_MISSION_2 | 409 | 640 | 4bpp | `0x0F292A` |
+| `0x13817F` | `$D3:817F` | FRONT_MISSION_2 | 387 | 640 | 4bpp | `0x0F292D` |
+| `0x138302` | `$D3:8302` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2930` |
+| `0x138307` | `$D3:8307` | FRONT_MISSION_2 | 391 | 640 | 4bpp | `0x0F2933` |
+| `0x13848E` | `$D3:848E` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2936` |
+| `0x138499` | `$D3:8499` | FRONT_MISSION_2 | 439 | 640 | 4bpp | `0x0F2939` |
+| `0x138650` | `$D3:8650` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F293C` |
+| `0x13865B` | `$D3:865B` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F293F` |
+| `0x138660` | `$D3:8660` | FRONT_MISSION_2 | 423 | 640 | 4bpp | `0x0F2942` |
+| `0x138807` | `$D3:8807` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2945` |
+| `0x138812` | `$D3:8812` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2948` |
+| `0x13881D` | `$D3:881D` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F294B` |
+| `0x138828` | `$D3:8828` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F294E` |
+| `0x13882D` | `$D3:882D` | FRONT_MISSION_2 | 402 | 640 | 4bpp | `0x0F2951` |
+| `0x1389BF` | `$D3:89BF` | FRONT_MISSION_2 | 442 | 640 | 4bpp | `0x0F2954` |
+| `0x138B79` | `$D3:8B79` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2957` |
+| `0x138B84` | `$D3:8B84` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F295A` |
+| `0x138B8F` | `$D3:8B8F` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F295D` |
+| `0x138B94` | `$D3:8B94` | FRONT_MISSION_2 | 465 | 640 | 4bpp | `0x0F2960` |
+| `0x138D65` | `$D3:8D65` | FRONT_MISSION_2 | 427 | 650 | 4bpp | `0x0F2963` |
+| `0x138F10` | `$D3:8F10` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2966` |
+| `0x138F1B` | `$D3:8F1B` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2969` |
+| `0x138F26` | `$D3:8F26` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F296C` |
+| `0x138F2B` | `$D3:8F2B` | FRONT_MISSION_2 | 493 | 640 | 4bpp | `0x0F296F` |
+| `0x139118` | `$D3:9118` | FRONT_MISSION_2 | 402 | 640 | 4bpp | `0x0F2972` |
+| `0x1392AA` | `$D3:92AA` | FRONT_MISSION_2 | 450 | 640 | 4bpp | `0x0F2975` |
+| `0x13946C` | `$D3:946C` | FRONT_MISSION_2 | 454 | 640 | 4bpp | `0x0F2978` |
+| `0x139632` | `$D3:9632` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F297B` |
+| `0x139637` | `$D3:9637` | FRONT_MISSION_2 | 487 | 640 | 4bpp | `0x0F297E` |
+| `0x13981E` | `$D3:981E` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2981` |
+| `0x139829` | `$D3:9829` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2984` |
+| `0x139834` | `$D3:9834` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2987` |
+| `0x13983F` | `$D3:983F` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F298A` |
+| `0x139844` | `$D3:9844` | FRONT_MISSION_2 | 524 | 640 | 4bpp | `0x0F298D` |
+| `0x139A50` | `$D3:9A50` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2990` |
+| `0x139A5B` | `$D3:9A5B` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2993` |
+| `0x139A66` | `$D3:9A66` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2996` |
+| `0x139A71` | `$D3:9A71` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2999` |
+| `0x139A76` | `$D3:9A76` | FRONT_MISSION_2 | 544 | 640 | 4bpp | `0x0F299C` |
+| `0x139C96` | `$D3:9C96` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F299F` |
+| `0x139CA1` | `$D3:9CA1` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29A2` |
+| `0x139CAC` | `$D3:9CAC` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29A5` |
+| `0x139CB7` | `$D3:9CB7` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29A8` |
+| `0x139CBC` | `$D3:9CBC` | FRONT_MISSION_2 | 767 | 768 | 4bpp | `0x0F29AB` |
+| `0x139FBB` | `$D3:9FBB` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F29AE` |
+| `0x139FC8` | `$D3:9FC8` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29B1` |
+| `0x139FCD` | `$D3:9FCD` | FRONT_MISSION_2 | 442 | 640 | 4bpp | `0x0F29B4` |
+| `0x13A187` | `$D3:A187` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29B7` |
+| `0x13A192` | `$D3:A192` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29BA` |
+| `0x13A19D` | `$D3:A19D` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29BD` |
+| `0x13A1A8` | `$D3:A1A8` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29C0` |
+| `0x13A1AD` | `$D3:A1AD` | FRONT_MISSION_2 | 477 | 640 | 4bpp | `0x0F29C3` |
+| `0x13A38A` | `$D3:A38A` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29C6` |
+| `0x13A395` | `$D3:A395` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29C9` |
+| `0x13A3A0` | `$D3:A3A0` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29CC` |
+| `0x13A3AB` | `$D3:A3AB` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29CF` |
+| `0x13A3B0` | `$D3:A3B0` | FRONT_MISSION_2 | 619 | 656 | 4bpp | `0x0F29D2` |
+| `0x13A61B` | `$D3:A61B` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29D5` |
+| `0x13A626` | `$D3:A626` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29D8` |
+| `0x13A62B` | `$D3:A62B` | FRONT_MISSION_2 | 648 | 644 | 4bpp | `0x0F29DB` |
+| `0x13A8B3` | `$D3:A8B3` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29DE` |
+| `0x13A8BE` | `$D3:A8BE` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29E1` |
+| `0x13A8C3` | `$D3:A8C3` | FRONT_MISSION_2 | 774 | 771 | 4bpp | `0x0F29E4` |
+| `0x13ABC9` | `$D3:ABC9` | FRONT_MISSION_2 | 13 | 768 |  | `0x0F29E7` |
+| `0x13ABD6` | `$D3:ABD6` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29EA` |
+| `0x13ABDB` | `$D3:ABDB` | FRONT_MISSION_2 | 553 | 640 | 4bpp | `0x0F29ED` |
+| `0x13AE04` | `$D3:AE04` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29F0` |
+| `0x13AE0F` | `$D3:AE0F` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29F3` |
+| `0x13AE1A` | `$D3:AE1A` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29F6` |
+| `0x13AE25` | `$D3:AE25` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F29F9` |
+| `0x13AE2A` | `$D3:AE2A` | FRONT_MISSION_2 | 594 | 640 | 4bpp | `0x0F29FC` |
+| `0x13B07C` | `$D3:B07C` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F29FF` |
+| `0x13B087` | `$D3:B087` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2A02` |
+| `0x13B092` | `$D3:B092` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2A05` |
+| `0x13B09D` | `$D3:B09D` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2A08` |
+| `0x13B0A2` | `$D3:B0A2` | FRONT_MISSION_2 | 575 | 640 | 4bpp | `0x0F2A0B` |
+| `0x13B2E1` | `$D3:B2E1` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2A0E` |
+| `0x13B2EC` | `$D3:B2EC` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2A11` |
+| `0x13B2F1` | `$D3:B2F1` | FRONT_MISSION_2 | 616 | 652 | 4bpp | `0x0F2A14` |
+| `0x13B559` | `$D3:B559` | FRONT_MISSION_2 | 11 | 640 |  | `0x0F2A17` |
+| `0x13B564` | `$D3:B564` | FRONT_MISSION_2 | 664 | 864 | 4bpp | `0x0F2A1A` |
+| `0x13B7FC` | `$D3:B7FC` | FRONT_MISSION_2 | 288 | 640 | 4bpp | `0x0F2A1D` |
+| `0x13B91C` | `$D3:B91C` | FRONT_MISSION_2 | 247 | 640 | 4bpp | `0x0F2A20` |
+| `0x13BA13` | `$D3:BA13` | FRONT_MISSION_2 | 1059 | 1280 | 4bpp | `0x0F2A23` |
+| `0x13BE36` | `$D3:BE36` | FRONT_MISSION_2 | 354 | 640 | 4bpp | `0x0F2A26` |
+| `0x13BF98` | `$D3:BF98` | FRONT_MISSION_2 | 294 | 640 | 4bpp | `0x0F2A29` |
+| `0x13C0BE` | `$D3:C0BE` | FRONT_MISSION_2 | 341 | 640 | 4bpp | `0x0F2A2C` |
+| `0x13C213` | `$D3:C213` | FRONT_MISSION_2 | 335 | 640 | 4bpp | `0x0F2A2F` |
+| `0x13C362` | `$D3:C362` | FRONT_MISSION_2 | 236 | 640 | 4bpp | `0x0F2A32` |
+| `0x13C44E` | `$D3:C44E` | FRONT_MISSION_2 | 223 | 640 | 4bpp | `0x0F2A35` |
+| `0x13C52D` | `$D3:C52D` | FRONT_MISSION_2 | 896 | 1060 | 4bpp | `0x0F2A38` |
+| `0x13C8AD` | `$D3:C8AD` | FRONT_MISSION_2 | 313 | 640 | 4bpp | `0x0F2A3B` |
+| `0x13C9E6` | `$D3:C9E6` | FRONT_MISSION_2 | 345 | 640 | 4bpp | `0x0F2A3E` |
+| `0x13CB3F` | `$D3:CB3F` | FRONT_MISSION_2 | 949 | 1280 | 4bpp | `0x0F2A41` |
+| `0x13CEF4` | `$D3:CEF4` | FRONT_MISSION_2 | 354 | 640 | 4bpp | `0x0F2A44` |
+| `0x13D056` | `$D3:D056` | FRONT_MISSION_2 | 303 | 640 | 4bpp | `0x0F2A47` |
+| `0x13D185` | `$D3:D185` | FRONT_MISSION_2 | 278 | 644 | 4bpp | `0x0F2A4A` |
+| `0x13D29B` | `$D3:D29B` | FRONT_MISSION_2 | 98 | 512 |  | `0x0F2A4D` |
+| `0x13D2FD` | `$D3:D2FD` | FRONT_MISSION_2 | 88 | 512 |  | `0x0F2A50` |
+| `0x13D355` | `$D3:D355` | FRONT_MISSION_2 | 271 | 643 | 4bpp | `0x0F2A53` |
+| `0x13D464` | `$D3:D464` | FRONT_MISSION_2 | 112 | 512 |  | `0x0F2A56` |
+| `0x13D4D4` | `$D3:D4D4` | FRONT_MISSION_2 | 115 | 512 |  | `0x0F2A59` |
+| `0x13D547` | `$D3:D547` | FRONT_MISSION_2 | 555 | 897 | 4bpp | `0x0F2A5C` |
+| `0x13D772` | `$D3:D772` | FRONT_MISSION_2 | 202 | 512 |  | `0x0F2A5F` |
+| `0x13D83C` | `$D3:D83C` | FRONT_MISSION_2 | 201 | 512 | 3bpp | `0x0F2A62` |
+| `0x13D905` | `$D3:D905` | FRONT_MISSION_2 | 853 | 1324 | 4bpp | `0x0F2A65` |
+| `0x13DC5A` | `$D3:DC5A` | FRONT_MISSION_2 | 328 | 512 | 4bpp | `0x0F2A68` |
+| `0x13DDA2` | `$D3:DDA2` | FRONT_MISSION_2 | 332 | 512 | 4bpp | `0x0F2A6B` |
+| `0x13DEEE` | `$D3:DEEE` | FRONT_MISSION_2 | 629 | 832 | 4bpp | `0x0F2A6E` |
+| `0x13E163` | `$D3:E163` | FRONT_MISSION_2 | 221 | 512 |  | `0x0F2A71` |
+| `0x13E240` | `$D3:E240` | FRONT_MISSION_2 | 190 | 512 |  | `0x0F2A74` |
+| `0x13E2FE` | `$D3:E2FE` | FRONT_MISSION_2 | 975 | 1423 | 4bpp | `0x0F2A77` |
+| `0x13E6CD` | `$D3:E6CD` | FRONT_MISSION_2 | 339 | 512 | 4bpp | `0x0F2A7A` |
+| `0x13E820` | `$D3:E820` | FRONT_MISSION_2 | 340 | 512 | 4bpp | `0x0F2A7D` |
+| `0x13E974` | `$D3:E974` | FRONT_MISSION_2 | 564 | 768 | 4bpp | `0x0F2A80` |
+| `0x13EBA8` | `$D3:EBA8` | FRONT_MISSION_2 | 187 | 512 |  | `0x0F2A83` |
+| `0x13EC63` | `$D3:EC63` | FRONT_MISSION_2 | 185 | 512 |  | `0x0F2A86` |
+| `0x13ED1C` | `$D3:ED1C` | FRONT_MISSION_2 | 486 | 768 | 4bpp | `0x0F2A89` |
+| `0x13EF02` | `$D3:EF02` | FRONT_MISSION_2 | 181 | 512 |  | `0x0F2A8C` |
+| `0x13EFB7` | `$D3:EFB7` | FRONT_MISSION_2 | 205 | 512 |  | `0x0F2A8F` |
+| `0x13F084` | `$D3:F084` | FRONT_MISSION_2 | 726 | 1184 | 4bpp | `0x0F2A92` |
+| `0x13F35A` | `$D3:F35A` | FRONT_MISSION_2 | 308 | 512 | 4bpp | `0x0F2A95` |
+| `0x13F48E` | `$D3:F48E` | FRONT_MISSION_2 | 284 | 512 | 4bpp | `0x0F2A98` |
+| `0x13F5AA` | `$D3:F5AA` | FRONT_MISSION_2 | 669 | 1060 | 4bpp | `0x0F2A9B` |
+| `0x13F847` | `$D3:F847` | FRONT_MISSION_2 | 271 | 512 | 4bpp | `0x0F2A9E` |
+| `0x13F956` | `$D3:F956` | FRONT_MISSION_2 | 256 | 512 | 4bpp | `0x0F2AA1` |
+| `0x13FA56` | `$D3:FA56` | FRONT_MISSION_2 | 516 | 833 | 4bpp | `0x0F2AA4` |
+| `0x13FC5A` | `$D3:FC5A` | FRONT_MISSION_2 | 182 | 512 |  | `0x0F2AA7` |
+| `0x13FD10` | `$D3:FD10` | FRONT_MISSION_2 | 201 | 512 | 4bpp | `0x0F2AAA` |
+| `0x13FDD9` | `$D3:FDD9` | FRONT_MISSION_2 | 555 | 896 | 4bpp | `0x0F2AAD` |
+| `0x140004` | `$D4:0004` | FRONT_MISSION_2 | 199 | 512 | 4bpp | `0x0F2AB0` |
+| `0x1400CB` | `$D4:00CB` | FRONT_MISSION_2 | 221 | 512 | 4bpp | `0x0F2AB3` |
+| `0x1401A8` | `$D4:01A8` | FRONT_MISSION_2 | 552 | 769 | 4bpp | `0x0F2AB6` |
+| `0x1403D0` | `$D4:03D0` | FRONT_MISSION_2 | 207 | 512 | 4bpp | `0x0F2AB9` |
+| `0x14049F` | `$D4:049F` | FRONT_MISSION_2 | 219 | 512 |  | `0x0F2ABC` |
+| `0x14057A` | `$D4:057A` | FRONT_MISSION_2 | 529 | 832 | 4bpp | `0x0F2ABF` |
+| `0x14078B` | `$D4:078B` | FRONT_MISSION_2 | 206 | 512 | 4bpp | `0x0F2AC2` |
+| `0x140859` | `$D4:0859` | FRONT_MISSION_2 | 224 | 512 | 4bpp | `0x0F2AC5` |
+| `0x140939` | `$D4:0939` | FRONT_MISSION_2 | 879 | 1249 | 4bpp | `0x0F2AC8` |
+| `0x140CA8` | `$D4:0CA8` | FRONT_MISSION_2 | 336 | 512 | 4bpp | `0x0F2ACB` |
+| `0x140DF8` | `$D4:0DF8` | FRONT_MISSION_2 | 255 | 512 | 4bpp | `0x0F2ACE` |
+| `0x140EF7` | `$D4:0EF7` | FRONT_MISSION_2 | 541 | 832 | 4bpp | `0x0F2AD1` |
+| `0x141114` | `$D4:1114` | FRONT_MISSION_2 | 194 | 512 |  | `0x0F2AD4` |
+| `0x1411D6` | `$D4:11D6` | FRONT_MISSION_2 | 208 | 512 | 4bpp | `0x0F2AD7` |
+| `0x1412A6` | `$D4:12A6` | FRONT_MISSION_2 | 557 | 960 | 4bpp | `0x0F2ADA` |
+| `0x1414D3` | `$D4:14D3` | FRONT_MISSION_2 | 217 | 512 | 4bpp | `0x0F2ADD` |
+| `0x1415AC` | `$D4:15AC` | FRONT_MISSION_2 | 224 | 512 | 4bpp | `0x0F2AE0` |
+| `0x14168C` | `$D4:168C` | FRONT_MISSION_2 | 386 | 704 | 4bpp | `0x0F2AE3` |
+| `0x14180E` | `$D4:180E` | FRONT_MISSION_2 | 173 | 512 |  | `0x0F2AE6` |
+| `0x1418BB` | `$D4:18BB` | FRONT_MISSION_2 | 181 | 512 |  | `0x0F2AE9` |
+| `0x141970` | `$D4:1970` | FRONT_MISSION_2 | 625 | 1005 | 4bpp | `0x0F2AEC` |
+| `0x141BE1` | `$D4:1BE1` | FRONT_MISSION_2 | 240 | 512 | 4bpp | `0x0F2AEF` |
+| `0x141CD1` | `$D4:1CD1` | FRONT_MISSION_2 | 278 | 512 | 4bpp | `0x0F2AF2` |
+| `0x141DE7` | `$D4:1DE7` | FRONT_MISSION_2 | 391 | 768 | 4bpp | `0x0F2AF5` |
+| `0x141F6E` | `$D4:1F6E` | FRONT_MISSION_2 | 145 | 512 |  | `0x0F2AF8` |
+| `0x141FFF` | `$D4:1FFF` | FRONT_MISSION_2 | 153 | 512 |  | `0x0F2AFB` |
+| `0x142098` | `$D4:2098` | FRONT_MISSION_2 | 562 | 843 | 4bpp | `0x0F2AFE` |
+| `0x1422CA` | `$D4:22CA` | FRONT_MISSION_2 | 206 | 512 | 4bpp | `0x0F2B01` |
+| `0x142398` | `$D4:2398` | FRONT_MISSION_2 | 214 | 512 |  | `0x0F2B04` |
+| `0x14246E` | `$D4:246E` | FRONT_MISSION_2 | 605 | 801 | 4bpp | `0x0F2B07` |
+| `0x1426CB` | `$D4:26CB` | FRONT_MISSION_2 | 209 | 512 | 4bpp | `0x0F2B0A` |
+| `0x14279C` | `$D4:279C` | FRONT_MISSION_2 | 189 | 512 | 4bpp | `0x0F2B0D` |
+| `0x142859` | `$D4:2859` | FRONT_MISSION_2 | 474 | 768 | 4bpp | `0x0F2B10` |
+| `0x142A33` | `$D4:2A33` | FRONT_MISSION_2 | 162 | 512 |  | `0x0F2B13` |
+| `0x142AD5` | `$D4:2AD5` | FRONT_MISSION_2 | 174 | 512 |  | `0x0F2B16` |
+| `0x142B83` | `$D4:2B83` | FRONT_MISSION_2 | 411 | 704 | 4bpp | `0x0F2B19` |
+| `0x142D1E` | `$D4:2D1E` | FRONT_MISSION_2 | 181 | 512 |  | `0x0F2B1C` |
+| `0x142DD3` | `$D4:2DD3` | FRONT_MISSION_2 | 194 | 512 | 4bpp | `0x0F2B1F` |
+| `0x142E95` | `$D4:2E95` | FRONT_MISSION_2 | 546 | 849 | 4bpp | `0x0F2B22` |
+| `0x1430B7` | `$D4:30B7` | FRONT_MISSION_2 | 190 | 512 | 4bpp | `0x0F2B25` |
+| `0x143175` | `$D4:3175` | FRONT_MISSION_2 | 185 | 512 | 4bpp | `0x0F2B28` |
+| `0x14322E` | `$D4:322E` | FRONT_MISSION_2 | 806 | 1091 | 4bpp | `0x0F2B2B` |
+| `0x143554` | `$D4:3554` | FRONT_MISSION_2 | 277 | 512 | 4bpp | `0x0F2B2E` |
+| `0x143669` | `$D4:3669` | FRONT_MISSION_2 | 270 | 512 | 4bpp | `0x0F2B31` |
+| `0x143777` | `$D4:3777` | FRONT_MISSION_2 | 411 | 704 | 4bpp | `0x0F2B34` |
+| `0x143912` | `$D4:3912` | FRONT_MISSION_2 | 138 | 512 |  | `0x0F2B37` |
+| `0x14399C` | `$D4:399C` | FRONT_MISSION_2 | 138 | 512 |  | `0x0F2B3A` |
+| `0x143A26` | `$D4:3A26` | FRONT_MISSION_2 | 563 | 800 | 4bpp | `0x0F2B3D` |
+| `0x143C59` | `$D4:3C59` | FRONT_MISSION_2 | 220 | 512 | 4bpp | `0x0F2B40` |
+| `0x143D35` | `$D4:3D35` | FRONT_MISSION_2 | 212 | 512 | 4bpp | `0x0F2B43` |
+| `0x143E09` | `$D4:3E09` | FRONT_MISSION_2 | 368 | 704 | 4bpp | `0x0F2B46` |
+| `0x143F79` | `$D4:3F79` | FRONT_MISSION_2 | 133 | 512 |  | `0x0F2B49` |
+| `0x143FFE` | `$D4:3FFE` | FRONT_MISSION_2 | 158 | 512 |  | `0x0F2B4C` |
+| `0x14409C` | `$D4:409C` | FRONT_MISSION_2 | 752 | 1251 | 4bpp | `0x0F2B4F` |
+| `0x14438C` | `$D4:438C` | FRONT_MISSION_2 | 287 | 512 | 4bpp | `0x0F2B52` |
+| `0x1444AB` | `$D4:44AB` | FRONT_MISSION_2 | 292 | 512 | 4bpp | `0x0F2B55` |
+| `0x1445CF` | `$D4:45CF` | FRONT_MISSION_2 | 630 | 928 | 4bpp | `0x0F2B58` |
+| `0x144845` | `$D4:4845` | FRONT_MISSION_2 | 229 | 512 | 4bpp | `0x0F2B5B` |
+| `0x14492A` | `$D4:492A` | FRONT_MISSION_2 | 244 | 512 | 4bpp | `0x0F2B5E` |
+| `0x144A1E` | `$D4:4A1E` | FRONT_MISSION_2 | 287 | 640 | 4bpp | `0x0F2B61` |
+| `0x144B3D` | `$D4:4B3D` | FRONT_MISSION_2 | 119 | 512 |  | `0x0F2B64` |
+| `0x144BB4` | `$D4:4BB4` | FRONT_MISSION_2 | 131 | 512 |  | `0x0F2B67` |
+| `0x144C37` | `$D4:4C37` | FRONT_MISSION_2 | 701 | 869 | 4bpp | `0x0F2B6A` |
+| `0x144EF4` | `$D4:4EF4` | FRONT_MISSION_2 | 245 | 512 | 4bpp | `0x0F2B6D` |
+| `0x144FE9` | `$D4:4FE9` | FRONT_MISSION_2 | 260 | 512 | 4bpp | `0x0F2B70` |
+| `0x1450ED` | `$D4:50ED` | FRONT_MISSION_2 | 527 | 704 | 4bpp | `0x0F2B73` |
+| `0x1452FC` | `$D4:52FC` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2B76` |
+| `0x1453B8` | `$D4:53B8` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2B79` |
+| `0x145475` | `$D4:5475` | FRONT_MISSION_2 | 426 | 640 | 4bpp | `0x0F2B7C` |
+| `0x14561F` | `$D4:561F` | FRONT_MISSION_2 | 125 | 384 |  | `0x0F2B7F` |
+| `0x14569C` | `$D4:569C` | FRONT_MISSION_2 | 172 | 384 |  | `0x0F2B82` |
+| `0x145748` | `$D4:5748` | FRONT_MISSION_2 | 294 | 640 | 4bpp | `0x0F2B85` |
+| `0x14586E` | `$D4:586E` | FRONT_MISSION_2 | 125 | 384 |  | `0x0F2B88` |
+| `0x1458EB` | `$D4:58EB` | FRONT_MISSION_2 | 156 | 384 |  | `0x0F2B8B` |
+| `0x145987` | `$D4:5987` | FRONT_MISSION_2 | 475 | 769 | 4bpp | `0x0F2B8E` |
+| `0x145B62` | `$D4:5B62` | FRONT_MISSION_2 | 136 | 384 |  | `0x0F2B91` |
+| `0x145BEA` | `$D4:5BEA` | FRONT_MISSION_2 | 136 | 384 |  | `0x0F2B94` |
+| `0x145C72` | `$D4:5C72` | FRONT_MISSION_2 | 590 | 832 | 4bpp | `0x0F2B97` |
+| `0x145EC0` | `$D4:5EC0` | FRONT_MISSION_2 | 198 | 384 |  | `0x0F2B9A` |
+| `0x145F86` | `$D4:5F86` | FRONT_MISSION_2 | 218 | 384 |  | `0x0F2B9D` |
+| `0x146060` | `$D4:6060` | FRONT_MISSION_2 | 447 | 640 | 4bpp | `0x0F2BA0` |
+| `0x14621F` | `$D4:621F` | FRONT_MISSION_2 | 165 | 384 |  | `0x0F2BA3` |
+| `0x1462C4` | `$D4:62C4` | FRONT_MISSION_2 | 209 | 384 |  | `0x0F2BA6` |
+| `0x146395` | `$D4:6395` | FRONT_MISSION_2 | 358 | 640 | 4bpp | `0x0F2BA9` |
+| `0x1464FB` | `$D4:64FB` | FRONT_MISSION_2 | 138 | 384 |  | `0x0F2BAC` |
+| `0x146585` | `$D4:6585` | FRONT_MISSION_2 | 122 | 392 |  | `0x0F2BAF` |
+| `0x1465FF` | `$D4:65FF` | FRONT_MISSION_2 | 636 | 776 | 4bpp | `0x0F2BB2` |
+| `0x14687B` | `$D4:687B` | FRONT_MISSION_2 | 219 | 384 |  | `0x0F2BB5` |
+| `0x146956` | `$D4:6956` | FRONT_MISSION_2 | 192 | 384 |  | `0x0F2BB8` |
+| `0x146A16` | `$D4:6A16` | FRONT_MISSION_2 | 272 | 576 | 4bpp | `0x0F2BBB` |
+| `0x146B26` | `$D4:6B26` | FRONT_MISSION_2 | 111 | 384 |  | `0x0F2BBE` |
+| `0x146B95` | `$D4:6B95` | FRONT_MISSION_2 | 104 | 384 |  | `0x0F2BC1` |
+| `0x146BFD` | `$D4:6BFD` | FRONT_MISSION_2 | 532 | 774 | 4bpp | `0x0F2BC4` |
+| `0x146E11` | `$D4:6E11` | FRONT_MISSION_2 | 181 | 384 |  | `0x0F2BC7` |
+| `0x146EC6` | `$D4:6EC6` | FRONT_MISSION_2 | 157 | 384 |  | `0x0F2BCA` |
+| `0x146F63` | `$D4:6F63` | FRONT_MISSION_2 | 430 | 704 | 4bpp | `0x0F2BCD` |
+| `0x147111` | `$D4:7111` | FRONT_MISSION_2 | 182 | 384 |  | `0x0F2BD0` |
+| `0x1471C7` | `$D4:71C7` | FRONT_MISSION_2 | 194 | 384 |  | `0x0F2BD3` |
+| `0x147289` | `$D4:7289` | FRONT_MISSION_2 | 461 | 704 | 4bpp | `0x0F2BD6` |
+| `0x147456` | `$D4:7456` | FRONT_MISSION_2 | 169 | 384 |  | `0x0F2BD9` |
+| `0x1474FF` | `$D4:74FF` | FRONT_MISSION_2 | 164 | 384 |  | `0x0F2BDC` |
+| `0x1475A3` | `$D4:75A3` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2BDF` |
+| `0x1475A8` | `$D4:75A8` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2BE2` |
+| `0x147664` | `$D4:7664` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2BE5` |
+| `0x147721` | `$D4:7721` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2BE8` |
+| `0x147726` | `$D4:7726` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2BEB` |
+| `0x1477E2` | `$D4:77E2` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2BEE` |
+| `0x14789F` | `$D4:789F` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2BF1` |
+| `0x1478A4` | `$D4:78A4` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2BF4` |
+| `0x147960` | `$D4:7960` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2BF7` |
+| `0x147A1D` | `$D4:7A1D` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2BFA` |
+| `0x147A22` | `$D4:7A22` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2BFD` |
+| `0x147ADE` | `$D4:7ADE` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2C00` |
+| `0x147B9B` | `$D4:7B9B` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2C03` |
+| `0x147BA0` | `$D4:7BA0` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2C06` |
+| `0x147C5C` | `$D4:7C5C` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2C09` |
+| `0x147D19` | `$D4:7D19` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2C0C` |
+| `0x147D1E` | `$D4:7D1E` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2C0F` |
+| `0x147DDA` | `$D4:7DDA` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2C12` |
+| `0x147E97` | `$D4:7E97` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2C15` |
+| `0x147E9C` | `$D4:7E9C` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2C18` |
+| `0x147F58` | `$D4:7F58` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2C1B` |
+| `0x148015` | `$D4:8015` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2C1E` |
+| `0x14801A` | `$D4:801A` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2C21` |
+| `0x1480D6` | `$D4:80D6` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2C24` |
+| `0x148193` | `$D4:8193` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2C27` |
+| `0x148198` | `$D4:8198` | FRONT_MISSION_2 | 115 | 384 |  | `0x0F2C2A` |
+| `0x14820B` | `$D4:820B` | FRONT_MISSION_2 | 150 | 384 |  | `0x0F2C2D` |
+| `0x1482A1` | `$D4:82A1` | FRONT_MISSION_2 | 527 | 704 | 4bpp | `0x0F2C30` |
+| `0x1484B0` | `$D4:84B0` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2C33` |
+| `0x14856C` | `$D4:856C` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2C36` |
+| `0x148629` | `$D4:8629` | FRONT_MISSION_2 | 333 | 642 | 4bpp | `0x0F2C39` |
+| `0x148776` | `$D4:8776` | FRONT_MISSION_2 | 146 | 384 |  | `0x0F2C3C` |
+| `0x148808` | `$D4:8808` | FRONT_MISSION_2 | 131 | 384 |  | `0x0F2C3F` |
+| `0x14888B` | `$D4:888B` | FRONT_MISSION_2 | 434 | 769 | 4bpp | `0x0F2C42` |
+| `0x148A3D` | `$D4:8A3D` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2C45` |
+| `0x148AFA` | `$D4:8AFA` | FRONT_MISSION_2 | 134 | 384 |  | `0x0F2C48` |
+| `0x148B80` | `$D4:8B80` | FRONT_MISSION_2 | 475 | 783 | 4bpp | `0x0F2C4B` |
+| `0x148D5B` | `$D4:8D5B` | FRONT_MISSION_2 | 136 | 384 |  | `0x0F2C4E` |
+| `0x148DE3` | `$D4:8DE3` | FRONT_MISSION_2 | 136 | 384 |  | `0x0F2C51` |
+| `0x148E6B` | `$D4:8E6B` | FRONT_MISSION_2 | 590 | 832 | 4bpp | `0x0F2C54` |
+| `0x1490B9` | `$D4:90B9` | FRONT_MISSION_2 | 198 | 384 |  | `0x0F2C57` |
+| `0x14917F` | `$D4:917F` | FRONT_MISSION_2 | 218 | 384 |  | `0x0F2C5A` |
+| `0x149259` | `$D4:9259` | FRONT_MISSION_2 | 469 | 785 | 4bpp | `0x0F2C5D` |
+| `0x14942E` | `$D4:942E` | FRONT_MISSION_2 | 211 | 384 |  | `0x0F2C60` |
+| `0x149501` | `$D4:9501` | FRONT_MISSION_2 | 140 | 384 |  | `0x0F2C63` |
+| `0x14958D` | `$D4:958D` | FRONT_MISSION_2 | 358 | 640 | 4bpp | `0x0F2C66` |
+| `0x1496F3` | `$D4:96F3` | FRONT_MISSION_2 | 138 | 384 |  | `0x0F2C69` |
+| `0x14977D` | `$D4:977D` | FRONT_MISSION_2 | 122 | 392 |  | `0x0F2C6C` |
+| `0x1497F7` | `$D4:97F7` | FRONT_MISSION_2 | 636 | 776 | 4bpp | `0x0F2C6F` |
+| `0x149A73` | `$D4:9A73` | FRONT_MISSION_2 | 219 | 384 |  | `0x0F2C72` |
+| `0x149B4E` | `$D4:9B4E` | FRONT_MISSION_2 | 192 | 384 |  | `0x0F2C75` |
+| `0x149C0E` | `$D4:9C0E` | FRONT_MISSION_2 | 272 | 576 | 4bpp | `0x0F2C78` |
+| `0x149D1E` | `$D4:9D1E` | FRONT_MISSION_2 | 111 | 384 |  | `0x0F2C7B` |
+| `0x149D8D` | `$D4:9D8D` | FRONT_MISSION_2 | 104 | 384 |  | `0x0F2C7E` |
+| `0x149DF5` | `$D4:9DF5` | FRONT_MISSION_2 | 532 | 774 | 4bpp | `0x0F2C81` |
+| `0x14A009` | `$D4:A009` | FRONT_MISSION_2 | 181 | 384 |  | `0x0F2C84` |
+| `0x14A0BE` | `$D4:A0BE` | FRONT_MISSION_2 | 157 | 384 |  | `0x0F2C87` |
+| `0x14A15B` | `$D4:A15B` | FRONT_MISSION_2 | 704 | 864 | 4bpp | `0x0F2C8A` |
+| `0x14A41B` | `$D4:A41B` | FRONT_MISSION_2 | 191 | 384 |  | `0x0F2C8D` |
+| `0x14A4DA` | `$D4:A4DA` | FRONT_MISSION_2 | 184 | 384 |  | `0x0F2C90` |
+| `0x14A592` | `$D4:A592` | FRONT_MISSION_2 | 461 | 704 | 4bpp | `0x0F2C93` |
+| `0x14A75F` | `$D4:A75F` | FRONT_MISSION_2 | 169 | 384 |  | `0x0F2C96` |
+| `0x14A808` | `$D4:A808` | FRONT_MISSION_2 | 164 | 384 |  | `0x0F2C99` |
+| `0x14A8AC` | `$D4:A8AC` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2C9C` |
+| `0x14A8B1` | `$D4:A8B1` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2C9F` |
+| `0x14A96D` | `$D4:A96D` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CA2` |
+| `0x14AA2A` | `$D4:AA2A` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CA5` |
+| `0x14AA2F` | `$D4:AA2F` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2CA8` |
+| `0x14AAEB` | `$D4:AAEB` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CAB` |
+| `0x14ABA8` | `$D4:ABA8` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CAE` |
+| `0x14ABAD` | `$D4:ABAD` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2CB1` |
+| `0x14AC69` | `$D4:AC69` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CB4` |
+| `0x14AD26` | `$D4:AD26` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CB7` |
+| `0x14AD2B` | `$D4:AD2B` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2CBA` |
+| `0x14ADE7` | `$D4:ADE7` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CBD` |
+| `0x14AEA4` | `$D4:AEA4` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CC0` |
+| `0x14AEA9` | `$D4:AEA9` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2CC3` |
+| `0x14AF65` | `$D4:AF65` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CC6` |
+| `0x14B022` | `$D4:B022` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CC9` |
+| `0x14B027` | `$D4:B027` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2CCC` |
+| `0x14B0E3` | `$D4:B0E3` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CCF` |
+| `0x14B1A0` | `$D4:B1A0` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CD2` |
+| `0x14B1A5` | `$D4:B1A5` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2CD5` |
+| `0x14B261` | `$D4:B261` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CD8` |
+| `0x14B31E` | `$D4:B31E` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CDB` |
+| `0x14B323` | `$D4:B323` | FRONT_MISSION_2 | 188 | 384 |  | `0x0F2CDE` |
+| `0x14B3DF` | `$D4:B3DF` | FRONT_MISSION_2 | 189 | 384 |  | `0x0F2CE1` |
+| `0x14B49C` | `$D4:B49C` | FRONT_MISSION_2 | 5 | 32 |  | `0x0F2CE4` |
+| `0x14B4A1` | `$D4:B4A1` | FRONT_MISSION_2 | 153 | 384 |  | `0x0F2CE7` |
+| `0x14B53A` | `$D4:B53A` | FRONT_MISSION_2 | 121 | 384 |  | `0x0F2CEA` |
+| `0x14B5B3` | `$D4:B5B3` | FRONT_MISSION_2 | 661 | 768 | 4bpp | `0x0F2CED` |
+| `0x14B848` | `$D4:B848` | FRONT_MISSION_2 | 237 | 384 |  | `0x0F2CF0` |
+| `0x14B935` | `$D4:B935` | FRONT_MISSION_2 | 197 | 384 |  | `0x0F2CF3` |
+| `0x14B9FA` | `$D4:B9FA` | FRONT_MISSION_2 | 443 | 704 | 4bpp | `0x0F2CF6` |
+| `0x14BBB5` | `$D4:BBB5` | FRONT_MISSION_2 | 163 | 384 |  | `0x0F2CF9` |
+| `0x14BC58` | `$D4:BC58` | FRONT_MISSION_2 | 146 | 384 |  | `0x0F2CFC` |
+| `0x14BCEA` | `$D4:BCEA` | FRONT_MISSION_2 | 477 | 704 | 4bpp | `0x0F2CFF` |
+| `0x14BEC7` | `$D4:BEC7` | FRONT_MISSION_2 | 163 | 384 |  | `0x0F2D02` |
+| `0x14BF6A` | `$D4:BF6A` | FRONT_MISSION_2 | 184 | 384 |  | `0x0F2D05` |
+| `0x14C022` | `$D4:C022` | FRONT_MISSION_2 | 744 | 896 | 4bpp | `0x0F2D08` |
+| `0x14C30A` | `$D4:C30A` | FRONT_MISSION_2 | 247 | 384 |  | `0x0F2D0B` |
+| `0x14C401` | `$D4:C401` | FRONT_MISSION_2 | 263 | 384 |  | `0x0F2D0E` |
+| `0x14C508` | `$D4:C508` | FRONT_MISSION_2 | 245 | 320 |  | `0x0F2D11` |
+| `0x14C5FD` | `$D4:C5FD` | FRONT_MISSION_2 | 94 | 128 |  | `0x0F2D14` |
+| `0x14C65B` | `$D4:C65B` | FRONT_MISSION_TILES | 2076 | 4352 | 4bpp | `0x0F2D17` |
+| `0x14CE77` | `$D4:CE77` | FRONT_MISSION_TILES | 2196 | 4352 | 4bpp | `0x0F2D1A` |
+| `0x14D70B` | `$D4:D70B` | FRONT_MISSION_TILES | 1036 | 4352 | 4bpp | `0x0F2D1D` |
+| `0x14DB18` | `$D4:DB18` | FRONT_MISSION_TILES | 984 | 4352 | 4bpp | `0x0F2D20` |
+| `0x14DEF1` | `$D4:DEF1` | FRONT_MISSION_TILES | 1202 | 4352 | 4bpp | `0x0F2D23` |
+| `0x14E3A3` | `$D4:E3A3` | FRONT_MISSION_TILES | 1123 | 4352 | 4bpp | `0x0F2D26` |
+| `0x14E806` | `$D4:E806` | FRONT_MISSION_TILES | 925 | 4352 | 4bpp | `0x0F2D29` |
+| `0x14EBA4` | `$D4:EBA4` | FRONT_MISSION_TILES | 1127 | 4352 | 4bpp | `0x0F2D2C` |
+| `0x14F00C` | `$D4:F00C` | FRONT_MISSION_TILES | 943 | 4352 | 4bpp | `0x0F2D2F` |
+| `0x14F3BC` | `$D4:F3BC` | FRONT_MISSION_TILES | 2032 | 4352 | 4bpp | `0x0F2D32` |
+| `0x14FBAC` | `$D4:FBAC` | FRONT_MISSION_TILES | 2127 | 4352 | 4bpp | `0x0F2D35` |
+| `0x1503FB` | `$D5:03FB` | FRONT_MISSION_TILES | 2178 | 4352 | 4bpp | `0x0F2D38` |
+| `0x150C7E` | `$D5:0C7E` | FRONT_MISSION_TILES | 2082 | 4352 | 4bpp | `0x0F2D3B` |
+| `0x1514A0` | `$D5:14A0` | FRONT_MISSION_TILES | 2759 | 4352 | 4bpp | `0x0F2D3E` |
+| `0x151F67` | `$D5:1F67` | FRONT_MISSION_TILES | 819 | 4352 | 4bpp | `0x0F2D41` |
+| `0x15229A` | `$D5:229A` | FRONT_MISSION_TILES | 94 | 704 |  | `0x0F2D44` |
+| `0x1522F8` | `$D5:22F8` | FRONT_MISSION_TILES | 86 | 704 |  | `0x0F2D47` |
+| `0x15234F` | `$D5:234F` | FRONT_MISSION_TILES | 83 | 704 |  | `0x0F2D4A` |
+| `0x1523A3` | `$D5:23A3` | FRONT_MISSION_2 | 1433 | 1927 | 4bpp | `0x0F2D4D` |
+| `0x15293C` | `$D5:293C` | FRONT_MISSION_2 | 1517 | 1929 |  | `0x0F2D50` |
+| `0x152F29` | `$D5:2F29` | FRONT_MISSION_2 | 1514 | 2048 | 4bpp | `0x0F2D53` |
+| `0x153513` | `$D5:3513` | FRONT_MISSION_2 | 506 | 512 | 4bpp | `0x0F2D56` |
+| `0x15370D` | `$D5:370D` | FRONT_MISSION_2 | 1346 | 1664 | 4bpp | `0x0F2D59` |
+| `0x153C4F` | `$D5:3C4F` | FRONT_MISSION_2 | 4110 | 4995 | 4bpp | `0x0F2D5C` |
+| `0x154C5D` | `$D5:4C5D` | FRONT_MISSION_2 | 221 | 256 |  | `0x0F2D5F` |
+| `0x154D3A` | `$D5:4D3A` | FRONT_MISSION_2 | 852 | 1024 | 4bpp | `0x0F2D62` |
+| `0x15508E` | `$D5:508E` | FRONT_MISSION_2 | 1408 | 1536 | 4bpp | `0x0F2D65` |
+| `0x15560E` | `$D5:560E` | FRONT_MISSION_2 | 1166 | 1536 | 4bpp | `0x0F2D68` |
+| `0x155A9C` | `$D5:5A9C` | FRONT_MISSION_2 | 1334 | 1536 | 4bpp | `0x0F2D6B` |
+| `0x155FD2` | `$D5:5FD2` | FRONT_MISSION_2 | 835 | 768 | 4bpp | `0x0F2D6E` |
+| `0x156315` | `$D5:6315` | FRONT_MISSION_2 | 949 | 1152 | 4bpp | `0x0F2D71` |
+| `0x1566CA` | `$D5:66CA` | FRONT_MISSION_2 | 1779 | 2176 | 4bpp | `0x0F2D74` |
+| `0x156DBD` | `$D5:6DBD` | FRONT_MISSION_2 | 532 | 1536 | 4bpp | `0x0F2D77` |
+| `0x156FD1` | `$D5:6FD1` | FRONT_MISSION_2 | 950 | 1411 | 4bpp | `0x0F2D7A` |
+| `0x157387` | `$D5:7387` | FRONT_MISSION_2 | 658 | 768 | 4bpp | `0x0F2D7D` |
+| `0x157619` | `$D5:7619` | FRONT_MISSION_2 | 121 | 128 |  | `0x0F2D80` |
+| `0x157692` | `$D5:7692` | FRONT_MISSION_2 | 670 | 704 | 4bpp | `0x0F2D83` |
+| `0x157930` | `$D5:7930` | FRONT_MISSION_2 | 952 | 1600 | 4bpp | `0x0F2D86` |
+| `0x157CE8` | `$D5:7CE8` | FRONT_MISSION_2 | 1458 | 3008 | 4bpp | `0x0F2D89` |
+| `0x15829A` | `$D5:829A` | FRONT_MISSION_2 | 604 | 672 | 4bpp | `0x0F2D8C` |
+| `0x1584F6` | `$D5:84F6` | FRONT_MISSION_2 | 5172 | 8195 | 4bpp | `0x0F2D8F` |
+| `0x15992A` | `$D5:992A` | FRONT_MISSION_2 | 695 | 1184 | 4bpp | `0x0F2D92` |
+| `0x159BE1` | `$D5:9BE1` | FRONT_MISSION_2 | 5935 | 8194 | 4bpp | `0x0F2D95` |
+| `0x15B310` | `$D5:B310` | FRONT_MISSION_2 | 2421 | 2944 | 4bpp | `0x0F2D98` |
+| `0x15BC85` | `$D5:BC85` | FRONT_MISSION_2 | 6488 | 8207 | 4bpp | `0x0F2D9B` |
+| `0x15D5DD` | `$D5:D5DD` | FRONT_MISSION_2 | 6092 | 8206 | 4bpp | `0x0F2D9E` |
+| `0x15EDA9` | `$D5:EDA9` | FRONT_MISSION_2 | 146 | 160 |  | `0x0F2DA1` |
+| `0x15EE3B` | `$D5:EE3B` | FRONT_MISSION_2 | 4044 | 4864 | 4bpp | `0x0F2DA4` |
+| `0x15FE07` | `$D5:FE07` | FRONT_MISSION_2 | 3692 | 4896 | 4bpp | `0x0F2DA7` |
+| `0x160C73` | `$D6:0C73` | FRONT_MISSION_2 | 4654 | 4896 | 4bpp | `0x0F2DAA` |
+| `0x161EA1` | `$D6:1EA1` | FRONT_MISSION_2 | 6695 | 8208 | 4bpp | `0x0F2DAD` |
+| `0x1638C8` | `$D6:38C8` | FRONT_MISSION_2 | 4942 | 5984 | 4bpp | `0x0F2DB0` |
+| `0x164C16` | `$D6:4C16` | FRONT_MISSION_2 | 6218 | 6400 | 4bpp | `0x0F2DB3` |
+| `0x166460` | `$D6:6460` | FRONT_MISSION_2 | 7659 | 8207 | 4bpp | `0x0F2DB6` |
+| `0x16824B` | `$D6:824B` | FRONT_MISSION_2 | 3979 | 4163 | 4bpp | `0x0F2DB9` |
+| `0x1691D6` | `$D6:91D6` | FRONT_MISSION_2 | 6959 | 8196 | 4bpp | `0x0F2DBC` |
+| `0x16AD05` | `$D6:AD05` | FRONT_MISSION_2 | 6001 | 8207 | 4bpp | `0x0F2DBF` |
+| `0x16C476` | `$D6:C476` | FRONT_MISSION_2 | 3671 | 5088 | 4bpp | `0x0F2DC2` |
+| `0x16D2CD` | `$D6:D2CD` | FRONT_MISSION_2 | 7150 | 8200 | 4bpp | `0x0F2DC5` |
+| `0x16EEBB` | `$D6:EEBB` | FRONT_MISSION_2 | 5367 | 5632 | 4bpp | `0x0F2DC8` |
+| `0x1703B2` | `$D7:03B2` | FRONT_MISSION_2 | 7155 | 7552 | 4bpp | `0x0F2DCB` |
+| `0x171FA5` | `$D7:1FA5` | FRONT_MISSION_2 | 7355 | 7556 | 4bpp | `0x0F2DCE` |
+| `0x173C60` | `$D7:3C60` | FRONT_MISSION_2 | 1774 | 2048 | 4bpp | `0x0F2DD1` |
+| `0x17434E` | `$D7:434E` | FRONT_MISSION_2 | 1426 | 1536 | 4bpp | `0x0F2DD4` |
+| `0x1748E0` | `$D7:48E0` | FRONT_MISSION_2 | 5155 | 8195 | 4bpp | `0x0F2DD7` |
+| `0x175D03` | `$D7:5D03` | FRONT_MISSION_2 | 731 | 1040 | 4bpp | `0x0F2DDA` |
+| `0x175FDE` | `$D7:5FDE` | FRONT_MISSION_2 | 4999 | 8193 | 4bpp | `0x0F2DDD` |
+| `0x177365` | `$D7:7365` | FRONT_MISSION_2 | 5775 | 8196 | 4bpp | `0x0F2DE0` |
+| `0x1789F4` | `$D7:89F4` | FRONT_MISSION_2 | 2710 | 5088 | 4bpp | `0x0F2DE3` |
+| `0x17948A` | `$D7:948A` | FRONT_MISSION_2 | 4548 | 5000 | 4bpp | `0x0F2DE6` |
+| `0x17A64E` | `$D7:A64E` | FRONT_MISSION_2 | 5547 | 7424 | 4bpp | `0x0F2DE9` |
+| `0x17BBF9` | `$D7:BBF9` | FRONT_MISSION_2 | 2922 | 2944 | 4bpp | `0x0F2DEC` |
+| `0x17C763` | `$D7:C763` | FRONT_MISSION_2 | 211 | 192 |  | `0x0F2DEF` |
+| `0x17C836` | `$D7:C836` | FRONT_MISSION_2 | 6668 | 6400 | 4bpp | `0x0F2DF2` |
+| `0x17E242` | `$D7:E242` | FRONT_MISSION_2 | 1942 | 1920 | 4bpp | `0x0F2DF5` |
+| `0x17E9D8` | `$D7:E9D8` | FRONT_MISSION_2 | 3316 | 3584 | 4bpp | `0x0F2DF8` |
+| `0x17F6CC` | `$D7:F6CC` | FRONT_MISSION_2 | 743 | 1152 | 4bpp | `0x0F2DFB` |
+| `0x17F9B3` | `$D7:F9B3` | FRONT_MISSION_2 | 740 | 768 | 4bpp | `0x0F2DFE` |
+| `0x17FC97` | `$D7:FC97` | FRONT_MISSION_2 | 290 | 256 |  | `0x0F2E01` |
+| `0x17FDB9` | `$D7:FDB9` | FRONT_MISSION_2 | 7099 | 8192 | 4bpp | `0x0F2E04` |
+| `0x181974` | `$D8:1974` | FRONT_MISSION_2 | 6988 | 8201 | 4bpp | `0x0F2E07` |
+| `0x1834C0` | `$D8:34C0` | FRONT_MISSION_2 | 3315 | 4480 | 4bpp | `0x0F2E0A` |
+| `0x1841B3` | `$D8:41B3` | FRONT_MISSION_2 | 8151 | 8192 | 4bpp | `0x0F2E0D` |
+| `0x18618A` | `$D8:618A` | FRONT_MISSION_2 | 1940 | 1984 | 4bpp | `0x0F2E10` |
+| `0x18691E` | `$D8:691E` | FRONT_MISSION_2 | 6414 | 8192 | 4bpp | `0x0F2E13` |
+| `0x18822C` | `$D8:822C` | FRONT_MISSION_2 | 5995 | 8192 | 4bpp | `0x0F2E16` |
+| `0x189997` | `$D8:9997` | FRONT_MISSION_2 | 2500 | 3264 | 4bpp | `0x0F2E19` |
+| `0x18A35B` | `$D8:A35B` | FRONT_MISSION_2 | 4290 | 5056 | 4bpp | `0x0F2E1C` |
+| `0x18B41D` | `$D8:B41D` | FRONT_MISSION_2 | 8143 | 8192 | 4bpp | `0x0F2E1F` |
+| `0x18D3EC` | `$D8:D3EC` | FRONT_MISSION_2 | 5518 | 5760 | 4bpp | `0x0F2E22` |
+| `0x18E97A` | `$D8:E97A` | FRONT_MISSION_2 | 7589 | 8203 | 4bpp | `0x0F2E25` |
+| `0x19071F` | `$D9:071F` | FRONT_MISSION_2 | 3743 | 4160 | 4bpp | `0x0F2E28` |
+| `0x1915BE` | `$D9:15BE` | FRONT_MISSION_2 | 4235 | 5120 | 4bpp | `0x0F2E2B` |
+| `0x192649` | `$D9:2649` | FRONT_MISSION_2 | 5050 | 8205 | 4bpp | `0x0F2E2E` |
+| `0x193A03` | `$D9:3A03` | FRONT_MISSION_2 | 5163 | 8192 | 4bpp | `0x0F2E31` |
+| `0x194E2E` | `$D9:4E2E` | FRONT_MISSION_2 | 3665 | 5088 | 4bpp | `0x0F2E34` |
+| `0x195C7F` | `$D9:5C7F` | FRONT_MISSION_2 | 5076 | 8206 | 4bpp | `0x0F2E37` |
+| `0x197053` | `$D9:7053` | FRONT_MISSION_2 | 5368 | 8209 | 4bpp | `0x0F2E3A` |
+| `0x19854B` | `$D9:854B` | FRONT_MISSION_2 | 1629 | 2368 | 4bpp | `0x0F2E3D` |
+| `0x198BA8` | `$D9:8BA8` | FRONT_MISSION_2 | 1693 | 2112 | 4bpp | `0x0F2E40` |
+| `0x199245` | `$D9:9245` | FRONT_MISSION_2 | 1598 | 6076 |  | `0x0F2E43` |
+| `0x199883` | `$D9:9883` | FRONT_MISSION_2 | 1768 | 6082 |  | `0x0F2E46` |
+| `0x199F6B` | `$D9:9F6B` | FRONT_MISSION_2 | 1491 | 6076 |  | `0x0F2E49` |
+| `0x19A53E` | `$D9:A53E` | FRONT_MISSION_2 | 1699 | 6085 |  | `0x0F2E4C` |
+| `0x19ABE1` | `$D9:ABE1` | FRONT_MISSION_2 | 2238 | 7252 |  | `0x0F2E4F` |
+| `0x19B49F` | `$D9:B49F` | FRONT_MISSION_2 | 2047 | 7252 |  | `0x0F2E52` |
+| `0x19BC9E` | `$D9:BC9E` | FRONT_MISSION_2 | 43 | 36 |  | `0x0F2E55` |
+| `0x19BCC9` | `$D9:BCC9` | FRONT_MISSION_2 | 1621 | 6860 |  | `0x0F2E58` |
+| `0x19C31E` | `$D9:C31E` | FRONT_MISSION_2 | 1530 | 6860 |  | `0x0F2E5B` |
+| `0x19C918` | `$D9:C918` | FRONT_MISSION_2 | 1703 | 8069 |  | `0x0F2E5E` |
+| `0x19CFBF` | `$D9:CFBF` | FRONT_MISSION_2 | 3316 | 8069 |  | `0x0F2E61` |
+| `0x19DCB3` | `$D9:DCB3` | FRONT_MISSION_2 | 2197 | 8580 |  | `0x0F2E64` |
+| `0x19E548` | `$D9:E548` | FRONT_MISSION_2 | 1862 | 8580 |  | `0x0F2E67` |
+| `0x19EC8E` | `$D9:EC8E` | FRONT_MISSION_2 | 1919 | 6724 |  | `0x0F2E6A` |
+| `0x19F40D` | `$D9:F40D` | FRONT_MISSION_2 | 1988 | 6724 |  | `0x0F2E6D` |
+| `0x19FBD1` | `$D9:FBD1` | FRONT_MISSION_2 | 1848 | 7980 |  | `0x0F2E70` |
+| `0x1A0309` | `$DA:0309` | FRONT_MISSION_2 | 3061 | 7980 |  | `0x0F2E73` |
+| `0x1A0EFE` | `$DA:0EFE` | FRONT_MISSION_2 | 2181 | 6572 |  | `0x0F2E76` |
+| `0x1A1783` | `$DA:1783` | FRONT_MISSION_2 | 1485 | 6572 |  | `0x0F2E79` |
+| `0x1A1D50` | `$DA:1D50` | FRONT_MISSION_2 | 2085 | 8580 |  | `0x0F2E7C` |
+| `0x1A2575` | `$DA:2575` | FRONT_MISSION_2 | 1827 | 8580 |  | `0x0F2E7F` |
+| `0x1A2C98` | `$DA:2C98` | FRONT_MISSION_2 | 2555 | 8580 |  | `0x0F2E82` |
+| `0x1A3693` | `$DA:3693` | FRONT_MISSION_2 | 1307 | 8580 |  | `0x0F2E85` |
+| `0x1A3BAE` | `$DA:3BAE` | FRONT_MISSION_2 | 3175 | 9212 |  | `0x0F2E88` |
+| `0x1A4815` | `$DA:4815` | FRONT_MISSION_2 | 1356 | 9212 |  | `0x0F2E8B` |
+| `0x1A4D61` | `$DA:4D61` | FRONT_MISSION_2 | 232 | 400 |  | `0x0F2E8E` |
+| `0x1A4E49` | `$DA:4E49` | FRONT_MISSION_2 | 291 | 400 |  | `0x0F2E91` |
+| `0x1A4F6C` | `$DA:4F6C` | FRONT_MISSION_2 | 278 | 564 | 4bpp | `0x0F2E94` |
+| `0x1A5082` | `$DA:5082` | FRONT_MISSION_2 | 426 | 564 |  | `0x0F2E97` |
+| `0x1A522C` | `$DA:522C` | FRONT_MISSION_2 | 387 | 760 |  | `0x0F2E9A` |
+| `0x1A53AF` | `$DA:53AF` | FRONT_MISSION_2 | 322 | 760 |  | `0x0F2E9D` |
+| `0x1A54F1` | `$DA:54F1` | FRONT_MISSION_2 | 239 | 268 |  | `0x0F2EA0` |
+| `0x1A55E0` | `$DA:55E0` | FRONT_MISSION_2 | 190 | 268 |  | `0x0F2EA3` |
+| `0x1A569E` | `$DA:569E` | FRONT_MISSION_2 | 244 | 290 |  | `0x0F2EA6` |
+| `0x1A5792` | `$DA:5792` | FRONT_MISSION_2 | 188 | 290 |  | `0x0F2EA9` |
+| `0x1A584E` | `$DA:584E` | FRONT_MISSION_2 | 65 | 68 |  | `0x0F2EAC` |
+| `0x1A588F` | `$DA:588F` | FRONT_MISSION_2 | 1928 | 4860 |  | `0x0F2EAF` |
+| `0x1A6017` | `$DA:6017` | FRONT_MISSION_2 | 992 | 4860 |  | `0x0F2EB2` |
+| `0x1A63F7` | `$DA:63F7` | FRONT_MISSION_2 | 1132 | 5412 |  | `0x0F2EB5` |
+| `0x1A6863` | `$DA:6863` | FRONT_MISSION_2 | 1010 | 5412 |  | `0x0F2EB8` |
+| `0x1A6C55` | `$DA:6C55` | FRONT_MISSION_2 | 2887 | 9620 |  | `0x0F2EBB` |
+| `0x1A779C` | `$DA:779C` | FRONT_MISSION_2 | 2391 | 9620 |  | `0x0F2EBE` |
+| `0x1A80F3` | `$DA:80F3` | FRONT_MISSION_2 | 1539 | 7565 |  | `0x0F2EC1` |
+| `0x1A86F6` | `$DA:86F6` | FRONT_MISSION_2 | 3193 | 7564 |  | `0x0F2EC4` |
+| `0x1A936F` | `$DA:936F` | FRONT_MISSION_2 | 2072 | 11700 |  | `0x0F2EC7` |
+| `0x1A9B87` | `$DA:9B87` | FRONT_MISSION_2 | 2415 | 11700 |  | `0x0F2ECA` |
+| `0x1AA4F6` | `$DA:A4F6` | FRONT_MISSION_2 | 1652 | 6076 |  | `0x0F2ECD` |
+| `0x1AAB6A` | `$DA:AB6A` | FRONT_MISSION_2 | 1765 | 6076 |  | `0x0F2ED0` |
+| `0x1AB24F` | `$DA:B24F` | FRONT_MISSION_2 | 1332 | 6468 |  | `0x0F2ED3` |
+| `0x1AB783` | `$DA:B783` | FRONT_MISSION_2 | 1554 | 6468 |  | `0x0F2ED6` |
+| `0x1ABD95` | `$DA:BD95` | FRONT_MISSION_2 | 1634 | 5684 |  | `0x0F2ED9` |
+| `0x1AC3F7` | `$DA:C3F7` | FRONT_MISSION_2 | 1959 | 5684 |  | `0x0F2EDC` |
+| `0x1ACB9E` | `$DA:CB9E` | FRONT_MISSION_2 | 1701 | 6996 |  | `0x0F2EDF` |
+| `0x1AD243` | `$DA:D243` | FRONT_MISSION_2 | 2128 | 6996 |  | `0x0F2EE2` |
+| `0x1ADA93` | `$DA:DA93` | FRONT_MISSION_2 | 2113 | 9636 |  | `0x0F2EE5` |
+| `0x1AE2D4` | `$DA:E2D4` | FRONT_MISSION_2 | 2564 | 9636 |  | `0x0F2EE8` |
+| `0x1AECD8` | `$DA:ECD8` | FRONT_MISSION_2 | 1945 | 6148 |  | `0x0F2EEB` |
+| `0x1AF471` | `$DA:F471` | FRONT_MISSION_2 | 1532 | 6154 |  | `0x0F2EEE` |
+| `0x1AFA6D` | `$DA:FA6D` | FRONT_MISSION_2 | 55 | 67 |  | `0x0F2EF1` |
+| `0x1AFAA4` | `$DA:FAA4` | FRONT_MISSION_2 | 1655 | 6076 |  | `0x0F2EF4` |
+| `0x1B011B` | `$DB:011B` | FRONT_MISSION_2 | 1757 | 6078 |  | `0x0F2EF7` |
+| `0x1B07F8` | `$DB:07F8` | FRONT_MISSION_2 | 1434 | 6572 |  | `0x0F2EFA` |
+| `0x1B0D92` | `$DB:0D92` | FRONT_MISSION_2 | 1447 | 6572 |  | `0x0F2EFD` |
+| `0x1B1339` | `$DB:1339` | FRONT_MISSION_2 | 1090 | 7068 |  | `0x0F2F00` |
+| `0x1B177B` | `$DB:177B` | FRONT_MISSION_2 | 2149 | 7073 |  | `0x0F2F03` |
+| `0x1B1FE0` | `$DB:1FE0` | FRONT_MISSION_2 | 1841 | 11972 |  | `0x0F2F06` |
+| `0x1B2711` | `$DB:2711` | FRONT_MISSION_2 | 3058 | 11972 |  | `0x0F2F09` |
+| `0x1B3303` | `$DB:3303` | FRONT_MISSION_2 | 926 | 5300 |  | `0x0F2F0C` |
+| `0x1B36A1` | `$DB:36A1` | FRONT_MISSION_2 | 1740 | 5300 |  | `0x0F2F0F` |
+| `0x1B3D6D` | `$DB:3D6D` | FRONT_MISSION_2 | 2179 | 8580 |  | `0x0F2F12` |
+| `0x1B45F0` | `$DB:45F0` | FRONT_MISSION_2 | 970 | 8580 |  | `0x0F2F15` |
+| `0x1B49BA` | `$DB:49BA` | FRONT_MISSION_2 | 2147 | 9620 |  | `0x0F2F18` |
+| `0x1B521D` | `$DB:521D` | FRONT_MISSION_2 | 1768 | 9620 |  | `0x0F2F1B` |
+| `0x1B5905` | `$DB:5905` | FRONT_MISSION_2 | 251 | 342 |  | `0x0F2F1E` |
+| `0x1B5A00` | `$DB:5A00` | FRONT_MISSION_2 | 117 | 342 |  | `0x0F2F21` |
+| `0x1B5A75` | `$DB:5A75` | FRONT_MISSION_2 | 234 | 720 |  | `0x0F2F24` |
+| `0x1B5B5F` | `$DB:5B5F` | FRONT_MISSION_2 | 175 | 720 |  | `0x0F2F27` |
+| `0x1B5C0E` | `$DB:5C0E` | FRONT_MISSION_2 | 309 | 720 |  | `0x0F2F2A` |
+| `0x1B5D43` | `$DB:5D43` | FRONT_MISSION_2 | 280 | 720 |  | `0x0F2F2D` |
+| `0x1B5E5B` | `$DB:5E5B` | FRONT_MISSION_2 | 166 | 864 |  | `0x0F2F30` |
+| `0x1B5F01` | `$DB:5F01` | FRONT_MISSION_2 | 306 | 864 |  | `0x0F2F33` |
+| `0x1B6033` | `$DB:6033` | FRONT_MISSION_2 | 367 | 816 |  | `0x0F2F36` |
+| `0x1B61A2` | `$DB:61A2` | FRONT_MISSION_2 | 223 | 816 |  | `0x0F2F39` |
+| `0x1B6281` | `$DB:6281` | FRONT_MISSION_2 | 150 | 960 |  | `0x0F2F3C` |
+| `0x1B6317` | `$DB:6317` | FRONT_MISSION_2 | 108 | 960 |  | `0x0F2F3F` |
+| `0x1B6383` | `$DB:6383` | FRONT_MISSION_2 | 374 | 1024 |  | `0x0F2F42` |
+| `0x1B64F9` | `$DB:64F9` | FRONT_MISSION_2 | 210 | 1024 |  | `0x0F2F45` |
+| `0x1B65CB` | `$DB:65CB` | FRONT_MISSION_2 | 336 | 800 |  | `0x0F2F48` |
+| `0x1B671B` | `$DB:671B` | FRONT_MISSION_2 | 282 | 800 |  | `0x0F2F4B` |
+| `0x1B6835` | `$DB:6835` | FRONT_MISSION_2 | 145 | 952 |  | `0x0F2F4E` |
+| `0x1B68C6` | `$DB:68C6` | FRONT_MISSION_2 | 13 | 952 |  | `0x0F2F51` |
+| `0x1B68D3` | `$DB:68D3` | FRONT_MISSION_2 | 229 | 780 | 4bpp | `0x0F2F54` |
+| `0x1B69B8` | `$DB:69B8` | FRONT_MISSION_2 | 85 | 780 |  | `0x0F2F57` |
+| `0x1B6A0D` | `$DB:6A0D` | FRONT_MISSION_2 | 438 | 1024 |  | `0x0F2F5A` |
+| `0x1B6BC3` | `$DB:6BC3` | FRONT_MISSION_2 | 238 | 1024 |  | `0x0F2F5D` |
+| `0x1B6CB1` | `$DB:6CB1` | FRONT_MISSION_2 | 295 | 1024 |  | `0x0F2F60` |
+| `0x1B6DD8` | `$DB:6DD8` | FRONT_MISSION_2 | 188 | 1024 |  | `0x0F2F63` |
+| `0x1B6E94` | `$DB:6E94` | FRONT_MISSION_2 | 275 | 1104 |  | `0x0F2F66` |
+| `0x1B6FA7` | `$DB:6FA7` | FRONT_MISSION_2 | 245 | 1104 |  | `0x0F2F69` |
+| `0x1B709C` | `$DB:709C` | FRONT_MISSION_2 | 132 | 572 |  | `0x0F2F6C` |
+| `0x1B7120` | `$DB:7120` | FRONT_MISSION_2 | 97 | 572 |  | `0x0F2F6F` |
+| `0x1B7181` | `$DB:7181` | FRONT_MISSION_2 | 246 | 640 |  | `0x0F2F72` |
+| `0x1B7277` | `$DB:7277` | FRONT_MISSION_2 | 274 | 640 |  | `0x0F2F75` |
+| `0x1B7389` | `$DB:7389` | FRONT_MISSION_2 | 353 | 1152 |  | `0x0F2F78` |
+| `0x1B74EA` | `$DB:74EA` | FRONT_MISSION_2 | 301 | 1152 |  | `0x0F2F7B` |
+| `0x1B7617` | `$DB:7617` | FRONT_MISSION_2 | 157 | 900 |  | `0x0F2F7E` |
+| `0x1B76B4` | `$DB:76B4` | FRONT_MISSION_2 | 97 | 900 |  | `0x0F2F81` |
+| `0x1B7715` | `$DB:7715` | FRONT_MISSION_2 | 476 | 1408 |  | `0x0F2F84` |
+| `0x1B78F1` | `$DB:78F1` | FRONT_MISSION_2 | 375 | 1408 |  | `0x0F2F87` |
+| `0x1B7A68` | `$DB:7A68` | FRONT_MISSION_2 | 321 | 720 |  | `0x0F2F8A` |
+| `0x1B7BA9` | `$DB:7BA9` | FRONT_MISSION_2 | 303 | 720 |  | `0x0F2F8D` |
+| `0x1B7CD8` | `$DB:7CD8` | FRONT_MISSION_2 | 283 | 768 |  | `0x0F2F90` |
+| `0x1B7DF3` | `$DB:7DF3` | FRONT_MISSION_2 | 194 | 768 |  | `0x0F2F93` |
+| `0x1B7EB5` | `$DB:7EB5` | FRONT_MISSION_2 | 320 | 672 |  | `0x0F2F96` |
+| `0x1B7FF5` | `$DB:7FF5` | FRONT_MISSION_2 | 290 | 680 |  | `0x0F2F99` |
+| `0x1B8117` | `$DB:8117` | FRONT_MISSION_2 | 260 | 832 |  | `0x0F2F9C` |
+| `0x1B821B` | `$DB:821B` | FRONT_MISSION_2 | 242 | 832 |  | `0x0F2F9F` |
+| `0x1B830D` | `$DB:830D` | FRONT_MISSION_2 | 359 | 1152 |  | `0x0F2FA2` |
+| `0x1B8474` | `$DB:8474` | FRONT_MISSION_2 | 261 | 1163 |  | `0x0F2FA5` |
+| `0x1B8579` | `$DB:8579` | FRONT_MISSION_2 | 117 | 728 |  | `0x0F2FA8` |
+| `0x1B85EE` | `$DB:85EE` | FRONT_MISSION_2 | 115 | 732 |  | `0x0F2FAB` |
+| `0x1B8661` | `$DB:8661` | FRONT_MISSION_2 | 232 | 720 |  | `0x0F2FAE` |
+| `0x1B8749` | `$DB:8749` | FRONT_MISSION_2 | 175 | 720 |  | `0x0F2FB1` |
+| `0x1B87F8` | `$DB:87F8` | FRONT_MISSION_2 | 326 | 780 |  | `0x0F2FB4` |
+| `0x1B893E` | `$DB:893E` | FRONT_MISSION_2 | 226 | 780 | 3bpp | `0x0F2FB7` |
+| `0x1B8A20` | `$DB:8A20` | FRONT_MISSION_2 | 163 | 840 |  | `0x0F2FBA` |
+| `0x1B8AC3` | `$DB:8AC3` | FRONT_MISSION_2 | 153 | 840 |  | `0x0F2FBD` |
+| `0x1B8B5C` | `$DB:8B5C` | FRONT_MISSION_2 | 230 | 1440 |  | `0x0F2FC0` |
+| `0x1B8C42` | `$DB:8C42` | FRONT_MISSION_2 | 121 | 1440 |  | `0x0F2FC3` |
+| `0x1B8CBB` | `$DB:8CBB` | FRONT_MISSION_2 | 129 | 624 |  | `0x0F2FC6` |
+| `0x1B8D3C` | `$DB:8D3C` | FRONT_MISSION_2 | 9 | 624 |  | `0x0F2FC9` |
+| `0x1B8D45` | `$DB:8D45` | FRONT_MISSION_2 | 128 | 1024 |  | `0x0F2FCC` |
+| `0x1B8DC5` | `$DB:8DC5` | FRONT_MISSION_2 | 147 | 1024 |  | `0x0F2FCF` |
+| `0x1B8E58` | `$DB:8E58` | FRONT_MISSION_2 | 154 | 1152 |  | `0x0F2FD2` |
+| `0x1B8EF2` | `$DB:8EF2` | FRONT_MISSION_2 | 14 | 1152 |  | `0x0F2FD5` |
+| `0x1B8F00` | `$DB:8F00` | FRONT_MISSION_2 | 917 | 4900 |  | `0x0F2FD8` |
+| `0x1B9295` | `$DB:9295` | FRONT_MISSION_2 | 1225 | 4917 |  | `0x0F2FDB` |
+| `0x1B975E` | `$DB:975E` | FRONT_MISSION_2 | 1514 | 7564 |  | `0x0F2FDE` |
+| `0x1B9D48` | `$DB:9D48` | FRONT_MISSION_2 | 1549 | 7566 |  | `0x0F2FE1` |
+| `0x1BA355` | `$DB:A355` | FRONT_MISSION_2 | 1051 | 4884 |  | `0x0F2FE4` |
+| `0x1BA770` | `$DB:A770` | FRONT_MISSION_2 | 1090 | 4884 |  | `0x0F2FE7` |
+| `0x1BABB2` | `$DB:ABB2` | FRONT_MISSION_2 | 1069 | 3724 |  | `0x0F2FEA` |
+| `0x1BAFDF` | `$DB:AFDF` | FRONT_MISSION_2 | 996 | 3727 |  | `0x0F2FED` |
+| `0x1BB3C3` | `$DB:B3C3` | FRONT_MISSION_2 | 2110 | 6148 |  | `0x0F2FF0` |
+| `0x1BBC01` | `$DB:BC01` | FRONT_MISSION_2 | 1600 | 6156 |  | `0x0F2FF3` |
+| `0x1BC241` | `$DB:C241` | FRONT_MISSION_2 | 1254 | 3200 |  | `0x0F2FF6` |
+| `0x1BC727` | `$DB:C727` | FRONT_MISSION_2 | 531 | 2059 |  | `0x0F2FF9` |
+| `0x1BC93A` | `$DB:C93A` | FRONT_MISSION_2 | 707 | 2048 |  | `0x0F2FFC` |
+| `0x1BCBFD` | `$DB:CBFD` | FRONT_MISSION_2 | 476 | 2048 |  | `0x0F2FFF` |
+| `0x1BCDD9` | `$DB:CDD9` | FRONT_MISSION_2 | 745 | 2048 |  | `0x0F3002` |
+| `0x1BD0C2` | `$DB:D0C2` | FRONT_MISSION_2 | 656 | 2051 |  | `0x0F3005` |
+| `0x1BD352` | `$DB:D352` | FRONT_MISSION_TILES | 4264 | 8192 | 4bpp | `0x0F3008` |
+| `0x1BE3FB` | `$DB:E3FB` | FRONT_MISSION_TILES | 1426 | 4096 |  | `0x0F300B` |
+| `0x1BE98D` | `$DB:E98D` | FRONT_MISSION_2 | 538 | 2048 |  | `0x0F300E` |
+| `0x1BEBA7` | `$DB:EBA7` | FRONT_MISSION_TILES | 1481 | 4096 |  | `0x0F3011` |
+| `0x1BF171` | `$DB:F171` | FRONT_MISSION_2 | 538 | 2048 |  | `0x0F3014` |
+| `0x1BF38B` | `$DB:F38B` | FRONT_MISSION_TILES | 1493 | 4096 |  | `0x0F3017` |
+| `0x1BF961` | `$DB:F961` | FRONT_MISSION_2 | 545 | 2048 |  | `0x0F301A` |
+| `0x1BFB82` | `$DB:FB82` | FRONT_MISSION_TILES | 1814 | 4096 | 4bpp | `0x0F301D` |
+| `0x1C0299` | `$DC:0299` | FRONT_MISSION_2 | 681 | 2048 |  | `0x0F3020` |
+| `0x1C0542` | `$DC:0542` | FRONT_MISSION_TILES | 7339 | 8192 | 4bpp | `0x0F3023` |
+| `0x1C21ED` | `$DC:21ED` | FRONT_MISSION_TILES | 5911 | 8192 | 4bpp | `0x0F3026` |
+| `0x1C3904` | `$DC:3904` | FRONT_MISSION_TILES | 3885 | 8192 | 4bpp | `0x0F3029` |
+| `0x1C4831` | `$DC:4831` | FRONT_MISSION_2 | 740 | 2048 |  | `0x0F302C` |
+| `0x1C4B15` | `$DC:4B15` | FRONT_MISSION_2 | 186 | 3584 | 4bpp | `0x0F302F` |
+| `0x1C4BCF` | `$DC:4BCF` | FRONT_MISSION_2 | 2030 | 3584 | 4bpp | `0x0F3032` |
+| `0x1C53BD` | `$DC:53BD` | FRONT_MISSION_2 | 1828 | 3584 | 4bpp | `0x0F3035` |
+| `0x1C5AE1` | `$DC:5AE1` | FRONT_MISSION_2 | 2196 | 3584 | 4bpp | `0x0F3038` |
+| `0x1C6375` | `$DC:6375` | FRONT_MISSION_2 | 2079 | 3584 | 4bpp | `0x0F303B` |
+| `0x1C6B94` | `$DC:6B94` | FRONT_MISSION_2 | 2446 | 3584 | 4bpp | `0x0F303E` |
+| `0x1C7522` | `$DC:7522` | FRONT_MISSION_2 | 2403 | 3585 | 4bpp | `0x0F3041` |
+| `0x1C7E85` | `$DC:7E85` | FRONT_MISSION_2 | 2410 | 3584 | 4bpp | `0x0F3044` |
+| `0x1C87EF` | `$DC:87EF` | FRONT_MISSION_2 | 2256 | 3586 | 4bpp | `0x0F3047` |
+| `0x1C90BF` | `$DC:90BF` | FRONT_MISSION_2 | 2002 | 3584 | 4bpp | `0x0F304A` |
+| `0x1C9891` | `$DC:9891` | FRONT_MISSION_2 | 2256 | 3585 | 4bpp | `0x0F304D` |
+| `0x1CA161` | `$DC:A161` | FRONT_MISSION_2 | 1958 | 3584 | 4bpp | `0x0F3050` |
+| `0x1CA907` | `$DC:A907` | FRONT_MISSION_2 | 1877 | 3585 | 4bpp | `0x0F3053` |
+| `0x1CB05C` | `$DC:B05C` | FRONT_MISSION_2 | 2002 | 3584 | 4bpp | `0x0F3056` |
+| `0x1CB82E` | `$DC:B82E` | FRONT_MISSION_2 | 2145 | 3586 | 4bpp | `0x0F3059` |
+| `0x1CC08F` | `$DC:C08F` | FRONT_MISSION_2 | 2320 | 3584 | 4bpp | `0x0F305C` |
+| `0x1CC99F` | `$DC:C99F` | FRONT_MISSION_2 | 2121 | 3584 | 4bpp | `0x0F305F` |
+| `0x1CD1E8` | `$DC:D1E8` | FRONT_MISSION_2 | 2196 | 3584 | 4bpp | `0x0F3062` |
+| `0x1CDA7C` | `$DC:DA7C` | FRONT_MISSION_2 | 2112 | 3586 | 4bpp | `0x0F3065` |
+| `0x1CE2BC` | `$DC:E2BC` | FRONT_MISSION_2 | 1949 | 3586 | 4bpp | `0x0F3068` |
+| `0x1CEA59` | `$DC:EA59` | FRONT_MISSION_2 | 2031 | 3586 | 4bpp | `0x0F306B` |
+| `0x1CF248` | `$DC:F248` | FRONT_MISSION_2 | 1890 | 3584 | 4bpp | `0x0F306E` |
+| `0x1CF9AA` | `$DC:F9AA` | FRONT_MISSION_2 | 1643 | 3584 | 4bpp | `0x0F3071` |
+| `0x1D0015` | `$DD:0015` | FRONT_MISSION_2 | 1890 | 3584 | 4bpp | `0x0F3074` |
+| `0x1D0777` | `$DD:0777` | FRONT_MISSION_2 | 1888 | 3584 | 4bpp | `0x0F3077` |
+| `0x1D0ED7` | `$DD:0ED7` | FRONT_MISSION_2 | 1894 | 3584 | 4bpp | `0x0F307A` |
+| `0x1D163D` | `$DD:163D` | FRONT_MISSION_2 | 1905 | 3584 | 4bpp | `0x0F307D` |
+| `0x1D1DAE` | `$DD:1DAE` | FRONT_MISSION_TILES | 1382 | 3584 | 4bpp | `0x0F3080` |
+| `0x1D2314` | `$DD:2314` | FRONT_MISSION_2 | 2312 | 3584 | 4bpp | `0x0F3083` |
+| `0x1D2C1C` | `$DD:2C1C` | FRONT_MISSION_2 | 2102 | 3584 | 4bpp | `0x0F3086` |
+| `0x1D3452` | `$DD:3452` | FRONT_MISSION_2 | 2156 | 3584 | 4bpp | `0x0F3089` |
+| `0x1D3CBE` | `$DD:3CBE` | FRONT_MISSION_2 | 1973 | 3584 | 4bpp | `0x0F308C` |
+| `0x1D4473` | `$DD:4473` | FRONT_MISSION_2 | 2339 | 3584 | 4bpp | `0x0F308F` |
+| `0x1D4D96` | `$DD:4D96` | FRONT_MISSION_2 | 2055 | 3584 | 4bpp | `0x0F3092` |
+| `0x1D559D` | `$DD:559D` | FRONT_MISSION_2 | 1918 | 3584 | 4bpp | `0x0F3095` |
+| `0x1D5D1B` | `$DD:5D1B` | FRONT_MISSION_2 | 2273 | 3584 | 4bpp | `0x0F3098` |
+| `0x1D65FC` | `$DD:65FC` | FRONT_MISSION_TILES | 1690 | 3584 | 4bpp | `0x0F309B` |
+| `0x1D6C96` | `$DD:6C96` | FRONT_MISSION_2 | 2177 | 3584 | 4bpp | `0x0F309E` |
+| `0x1D7517` | `$DD:7517` | FRONT_MISSION_TILES | 1603 | 3584 | 4bpp | `0x0F30A1` |
+| `0x1D7B5A` | `$DD:7B5A` | FRONT_MISSION_TILES | 1811 | 3584 | 4bpp | `0x0F30A4` |
+| `0x1D826D` | `$DD:826D` | FRONT_MISSION_TILES | 1519 | 3584 | 4bpp | `0x0F30A7` |
+| `0x1D885C` | `$DD:885C` | FRONT_MISSION_TILES | 1816 | 3584 | 4bpp | `0x0F30AA` |
+| `0x1D8F75` | `$DD:8F75` | FRONT_MISSION_TILES | 1758 | 3584 | 4bpp | `0x0F30AD` |
+| `0x1D9654` | `$DD:9654` | FRONT_MISSION_TILES | 1470 | 3584 | 4bpp | `0x0F30B0` |
+| `0x1D9C13` | `$DD:9C13` | FRONT_MISSION_2 | 2045 | 3584 | 4bpp | `0x0F30B3` |
+| `0x1DA410` | `$DD:A410` | FRONT_MISSION_2 | 1994 | 3584 | 4bpp | `0x0F30B6` |
+| `0x1DABDA` | `$DD:ABDA` | FRONT_MISSION_2 | 2286 | 3584 | 4bpp | `0x0F30B9` |
+| `0x1DB4C8` | `$DD:B4C8` | FRONT_MISSION_2 | 1762 | 3584 | 4bpp | `0x0F30BC` |
+| `0x1DBBAA` | `$DD:BBAA` | FRONT_MISSION_2 | 1802 | 3584 | 4bpp | `0x0F30BF` |
+| `0x1DC2B4` | `$DD:C2B4` | FRONT_MISSION_2 | 1847 | 3584 | 4bpp | `0x0F30C2` |
+| `0x1DC9EB` | `$DD:C9EB` | FRONT_MISSION_2 | 1924 | 3584 | 4bpp | `0x0F30C5` |
+| `0x1DD16F` | `$DD:D16F` | FRONT_MISSION_2 | 1967 | 3584 | 4bpp | `0x0F30C8` |
+| `0x1DD91E` | `$DD:D91E` | FRONT_MISSION_2 | 2219 | 3584 | 4bpp | `0x0F30CB` |
+| `0x1DE1C9` | `$DD:E1C9` | FRONT_MISSION_2 | 2034 | 3584 | 4bpp | `0x0F30CE` |
+| `0x1DE9BB` | `$DD:E9BB` | FRONT_MISSION_2 | 2135 | 3584 | 4bpp | `0x0F30D1` |
+| `0x1DF212` | `$DD:F212` | FRONT_MISSION_2 | 1885 | 3584 | 4bpp | `0x0F30D4` |
+| `0x1DF96F` | `$DD:F96F` | FRONT_MISSION_2 | 1890 | 3584 | 4bpp | `0x0F30D7` |
+| `0x1E00D1` | `$DE:00D1` | FRONT_MISSION_TILES | 1871 | 3584 | 4bpp | `0x0F30DA` |
+| `0x1E0821` | `$DE:0821` | FRONT_MISSION_2 | 1680 | 3584 | 4bpp | `0x0F30DD` |
+| `0x1E0EB1` | `$DE:0EB1` | FRONT_MISSION_2 | 1997 | 3584 | 4bpp | `0x0F30E0` |
+| `0x1E167E` | `$DE:167E` | FRONT_MISSION_TILES | 2091 | 3584 | 4bpp | `0x0F30E3` |
+| `0x1E1EA9` | `$DE:1EA9` | FRONT_MISSION_2 | 7810 | 8192 | 4bpp | `0x0F30E6` |
+| `0x1E3D2B` | `$DE:3D2B` | FRONT_MISSION_2 | 7970 | 8064 | 4bpp | `0x0F30E9` |
+| `0x1E5C4D` | `$DE:5C4D` | FRONT_MISSION_2 | 7146 | 8192 | 4bpp | `0x0F30EC` |
+| `0x1E7837` | `$DE:7837` | FRONT_MISSION_2 | 7932 | 8192 | 4bpp | `0x0F30EF` |
+| `0x1E9733` | `$DE:9733` | FRONT_MISSION_2 | 8067 | 8192 | 4bpp | `0x0F30F2` |
+| `0x1EB6B6` | `$DE:B6B6` | FRONT_MISSION_2 | 3772 | 5408 | 4bpp | `0x0F30F5` |
+| `0x1EC572` | `$DE:C572` | FRONT_MISSION_2 | 8809 | 8192 | 4bpp | `0x0F30F8` |
+| `0x1EE7DB` | `$DE:E7DB` | FRONT_MISSION_2 | 8563 | 7936 |  | `0x0F30FB` |
+| `0x1F094E` | `$DF:094E` | FRONT_MISSION_2 | 8897 | 8192 | 4bpp | `0x0F30FE` |
+| `0x1F2C0F` | `$DF:2C0F` | FRONT_MISSION_2 | 8542 | 8192 | 4bpp | `0x0F3101` |
+| `0x1F4D6D` | `$DF:4D6D` | FRONT_MISSION_2 | 6770 | 8192 | 4bpp | `0x0F3104` |
+| `0x1F67DF` | `$DF:67DF` | FRONT_MISSION_2 | 4431 | 7753 | 4bpp | `0x0F3107` |
+| `0x1F792E` | `$DF:792E` | FRONT_MISSION_2 | 7493 | 8192 | 4bpp | `0x0F310A` |
+| `0x1F9673` | `$DF:9673` | FRONT_MISSION_2 | 6424 | 7680 | 4bpp | `0x0F310D` |
+| `0x1FAF8B` | `$DF:AF8B` | FRONT_MISSION_2 | 6427 | 8192 | 4bpp | `0x0F3110` |
+| `0x1FC8A6` | `$DF:C8A6` | FRONT_MISSION_2 | 6280 | 7872 | 4bpp | `0x0F3113` |
+| `0x1FE12E` | `$DF:E12E` | FRONT_MISSION_2 | 7043 | 8192 | 4bpp | `0x0F3116` |
+| `0x1FFCB1` | `$DF:FCB1` | FRONT_MISSION_2 | 6392 | 8192 | 4bpp | `0x0F3119` |
+| `0x2015A9` | `$E0:15A9` | FRONT_MISSION_2 | 8651 | 8192 | 4bpp | `0x0F311C` |
+| `0x203774` | `$E0:3774` | FRONT_MISSION_2 | 7475 | 8192 | 4bpp | `0x0F311F` |
+| `0x2054A7` | `$E0:54A7` | FRONT_MISSION_2 | 8458 | 8192 | 4bpp | `0x0F3122` |
+| `0x2075B1` | `$E0:75B1` | FRONT_MISSION_2 | 7763 | 8192 | 4bpp | `0x0F3125` |
+| `0x209404` | `$E0:9404` | FRONT_MISSION_2 | 7346 | 8192 | 4bpp | `0x0F3128` |
+| `0x20B0B6` | `$E0:B0B6` | FRONT_MISSION_2 | 6921 | 7936 | 4bpp | `0x0F312B` |
+| `0x20CBBF` | `$E0:CBBF` | FRONT_MISSION_2 | 7562 | 8192 | 4bpp | `0x0F312E` |
+| `0x20E949` | `$E0:E949` | FRONT_MISSION_2 | 7349 | 8192 | 4bpp | `0x0F3131` |
+| `0x2105FE` | `$E1:05FE` | FRONT_MISSION_2 | 5913 | 8192 | 4bpp | `0x0F3134` |
+| `0x211D17` | `$E1:1D17` | FRONT_MISSION_2 | 4980 | 6144 | 4bpp | `0x0F3137` |
+| `0x21308B` | `$E1:308B` | FRONT_MISSION_2 | 6024 | 8192 | 4bpp | `0x0F313A` |
+| `0x214813` | `$E1:4813` | FRONT_MISSION_2 | 5386 | 6240 | 4bpp | `0x0F313D` |
+| `0x215D1D` | `$E1:5D1D` | FRONT_MISSION_2 | 7217 | 8192 | 4bpp | `0x0F3140` |
+| `0x21794E` | `$E1:794E` | FRONT_MISSION_2 | 5912 | 7936 | 4bpp | `0x0F3143` |
+| `0x219066` | `$E1:9066` | FRONT_MISSION_2 | 7681 | 8192 | 4bpp | `0x0F3146` |
+| `0x21AE67` | `$E1:AE67` | FRONT_MISSION_2 | 8078 | 7936 | 4bpp | `0x0F3149` |
+| `0x21CDF5` | `$E1:CDF5` | FRONT_MISSION_2 | 6346 | 8192 | 4bpp | `0x0F314C` |
+| `0x21E6BF` | `$E1:E6BF` | FRONT_MISSION_2 | 1711 | 2048 | 4bpp | `0x0F314F` |
+| `0x21ED6E` | `$E1:ED6E` | FRONT_MISSION_2 | 7552 | 8192 | 4bpp | `0x0F3152` |
+| `0x220AEE` | `$E2:0AEE` | FRONT_MISSION_2 | 6934 | 8128 | 4bpp | `0x0F3155` |
+| `0x222604` | `$E2:2604` | FRONT_MISSION_2 | 6030 | 8192 | 4bpp | `0x0F3158` |
+| `0x223D92` | `$E2:3D92` | FRONT_MISSION_2 | 1410 | 1696 | 4bpp | `0x0F315B` |
+| `0x224314` | `$E2:4314` | FRONT_MISSION_2 | 4712 | 8192 | 4bpp | `0x0F315E` |
+| `0x22557C` | `$E2:557C` | FRONT_MISSION_2 | 4740 | 8192 |  | `0x0F3161` |
+| `0x226800` | `$E2:6800` | FRONT_MISSION_2 | 6948 | 8192 | 4bpp | `0x0F3164` |
+| `0x228324` | `$E2:8324` | FRONT_MISSION_2 | 6469 | 8192 | 4bpp | `0x0F3167` |
+| `0x229C69` | `$E2:9C69` | FRONT_MISSION_2 | 3851 | 4106 | 4bpp | `0x0F316A` |
+| `0x22AB74` | `$E2:AB74` | FRONT_MISSION_2 | 7882 | 8192 | 4bpp | `0x0F316D` |
+| `0x22CA3E` | `$E2:CA3E` | FRONT_MISSION_2 | 7911 | 8192 | 4bpp | `0x0F3170` |
+| `0x22E925` | `$E2:E925` | FRONT_MISSION_2 | 3905 | 4096 | 4bpp | `0x0F3173` |
+| `0x22F866` | `$E2:F866` | FRONT_MISSION_2 | 8244 | 8192 | 4bpp | `0x0F3176` |
+| `0x23189A` | `$E3:189A` | FRONT_MISSION_2 | 8791 | 8192 | 4bpp | `0x0F3179` |
+| `0x233AF1` | `$E3:3AF1` | FRONT_MISSION_2 | 4077 | 4096 | 4bpp | `0x0F317C` |
+| `0x234ADE` | `$E3:4ADE` | FRONT_MISSION_2 | 6691 | 8192 | 4bpp | `0x0F317F` |
+| `0x236501` | `$E3:6501` | FRONT_MISSION_2 | 5934 | 8192 | 4bpp | `0x0F3182` |
+| `0x237C2F` | `$E3:7C2F` | FRONT_MISSION_2 | 2889 | 4096 | 4bpp | `0x0F3185` |
+| `0x238778` | `$E3:8778` | FRONT_MISSION_2 | 6725 | 8192 | 4bpp | `0x0F3188` |
+| `0x23A1BD` | `$E3:A1BD` | FRONT_MISSION_2 | 7361 | 8192 | 4bpp | `0x0F318B` |
+| `0x23BE7E` | `$E3:BE7E` | FRONT_MISSION_2 | 3324 | 4096 | 4bpp | `0x0F318E` |
+| `0x23CB7A` | `$E3:CB7A` | FRONT_MISSION_2 | 7408 | 8192 | 4bpp | `0x0F3191` |
+| `0x23E86A` | `$E3:E86A` | FRONT_MISSION_2 | 7205 | 8192 | 4bpp | `0x0F3194` |
+| `0x24048F` | `$E4:048F` | FRONT_MISSION_2 | 3315 | 4096 | 4bpp | `0x0F3197` |
+| `0x241182` | `$E4:1182` | FRONT_MISSION_2 | 7680 | 8192 | 4bpp | `0x0F319A` |
+| `0x242F82` | `$E4:2F82` | FRONT_MISSION_2 | 7201 | 8192 | 4bpp | `0x0F319D` |
+| `0x244BA3` | `$E4:4BA3` | FRONT_MISSION_2 | 4019 | 4096 | 4bpp | `0x0F31A0` |
+| `0x245B56` | `$E4:5B56` | FRONT_MISSION_2 | 7718 | 8192 | 4bpp | `0x0F31A3` |
+| `0x24797C` | `$E4:797C` | FRONT_MISSION_2 | 6452 | 8192 | 4bpp | `0x0F31A6` |
+| `0x2492B0` | `$E4:92B0` | FRONT_MISSION_2 | 3567 | 4096 | 4bpp | `0x0F31A9` |
+| `0x24A09F` | `$E4:A09F` | FRONT_MISSION_TILES | 698 | 2048 |  | `0x0F31AC` |
+| `0x24A35A` | `$E4:A35A` | FRONT_MISSION_2 | 2596 | 4096 | 4bpp | `0x0F31AF` |
+| `0x24AD7E` | `$E4:AD7E` | FRONT_MISSION_2 | 691 | 1024 | 4bpp | `0x0F31B2` |
+| `0x24B031` | `$E4:B031` | FRONT_MISSION_2 | 4825 | 8192 | 4bpp | `0x0F31B5` |
+| `0x24C30A` | `$E4:C30A` | FRONT_MISSION_2 | 4179 | 6144 | 4bpp | `0x0F31B8` |
+| `0x24D35D` | `$E4:D35D` | FRONT_MISSION_2 | 243 | 1024 | 4bpp | `0x0F31BB` |
+| `0x24D450` | `$E4:D450` | FRONT_MISSION_2 | 1344 | 2048 | 4bpp | `0x0F31BE` |
+| `0x24D990` | `$E4:D990` | FRONT_MISSION_2 | 4006 | 8192 | 4bpp | `0x0F31C1` |
+| `0x24E936` | `$E4:E936` | FRONT_MISSION_2 | 487 | 1024 | 4bpp | `0x0F31C4` |
+| `0x24EB1D` | `$E4:EB1D` | FRONT_MISSION_2 | 302 | 2048 |  | `0x0F31C7` |
+| `0x24EC4B` | `$E4:EC4B` | FRONT_MISSION_2 | 260 | 2048 |  | `0x0F31CA` |
+| `0x24ED4F` | `$E4:ED4F` | FRONT_MISSION_2 | 766 | 1024 | 4bpp | `0x0F31CD` |
+| `0x24F04D` | `$E4:F04D` | FRONT_MISSION_2 | 874 | 2048 | 4bpp | `0x0F31D0` |
+| `0x24F3B7` | `$E4:F3B7` | FRONT_MISSION_2 | 6969 | 8192 | 4bpp | `0x0F31D3` |
+| `0x250EF0` | `$E5:0EF0` | FRONT_MISSION_2 | 1082 | 2048 | 4bpp | `0x0F31D6` |
+| `0x25132A` | `$E5:132A` | FRONT_MISSION_2 | 2175 | 4096 | 4bpp | `0x0F31D9` |
+| `0x251BA9` | `$E5:1BA9` | FRONT_MISSION_2 | 2578 | 4096 | 4bpp | `0x0F31DC` |
+| `0x2525BB` | `$E5:25BB` | FRONT_MISSION_2 | 36 | 128 |  | `0x0F31DF` |
+| `0x2525DF` | `$E5:25DF` | FRONT_MISSION_2 | 1152 | 2048 | 4bpp | `0x0F31E2` |
+| `0x252A5F` | `$E5:2A5F` | FRONT_MISSION_2 | 76 | 512 |  | `0x0F31E5` |
+| `0x252AAB` | `$E5:2AAB` | FRONT_MISSION_2 | 5481 | 8192 | 4bpp | `0x0F31E8` |
+| `0x254014` | `$E5:4014` | FRONT_MISSION_2 | 450 | 1024 | 4bpp | `0x0F31EB` |
+| `0x2541D6` | `$E5:41D6` | FRONT_MISSION_2 | 46 | 512 |  | `0x0F31EE` |
+| `0x254204` | `$E5:4204` | FRONT_MISSION_2 | 2036 | 4096 | 4bpp | `0x0F31F1` |
+| `0x2549F8` | `$E5:49F8` | FRONT_MISSION_2 | 2072 | 4096 | 4bpp | `0x0F31F4` |
+| `0x255210` | `$E5:5210` | FRONT_MISSION_2 | 281 | 512 | 4bpp | `0x0F31F7` |
+| `0x255329` | `$E5:5329` | FRONT_MISSION_2 | 6829 | 8192 | 4bpp | `0x0F31FA` |
+| `0x256DD6` | `$E5:6DD6` | FRONT_MISSION_2 | 3816 | 6144 | 4bpp | `0x0F31FD` |
+| `0x257CBE` | `$E5:7CBE` | FRONT_MISSION_TILES | 4771 | 8192 | 4bpp | `0x0F3200` |
+| `0x258F62` | `$E5:8F62` | FRONT_MISSION_TILES | 4444 | 8192 | 4bpp | `0x0F3203` |
+| `0x25A0BF` | `$E5:A0BF` | FRONT_MISSION_2 | 881 | 2048 | 4bpp | `0x0F3206` |
+| `0x25A430` | `$E5:A430` | FRONT_MISSION_2 | 1326 | 2048 | 4bpp | `0x0F3209` |
+| `0x25A95E` | `$E5:A95E` | FRONT_MISSION_2 | 2570 | 4096 | 4bpp | `0x0F320C` |
+| `0x25B368` | `$E5:B368` | FRONT_MISSION_2 | 3069 | 4096 | 4bpp | `0x0F320F` |
+| `0x25BF65` | `$E5:BF65` | FRONT_MISSION_2 | 838 | 4096 | 4bpp | `0x0F3212` |
+| `0x25C2AB` | `$E5:C2AB` | FRONT_MISSION_2 | 1837 | 4096 | 4bpp | `0x0F3215` |
+| `0x25C9D8` | `$E5:C9D8` | FRONT_MISSION_TILES | 2023 | 4096 |  | `0x0F3218` |
+| `0x25D1BF` | `$E5:D1BF` | FRONT_MISSION_TILES | 2014 | 4096 |  | `0x0F321B` |
+| `0x25D99D` | `$E5:D99D` | FRONT_MISSION_TILES | 1357 | 4096 | 4bpp | `0x0F321E` |
+| `0x25DEEB` | `$E5:DEEB` | FRONT_MISSION_TILES | 6100 | 8192 | 4bpp | `0x0F3221` |
+| `0x25F6BF` | `$E5:F6BF` | FRONT_MISSION_TILES | 2061 | 8192 | 4bpp | `0x0F3224` |
+| `0x25FECD` | `$E5:FECD` | FRONT_MISSION_TILES | 171 | 1024 |  | `0x0F3227` |
+| `0x25FF79` | `$E5:FF79` | FRONT_MISSION_TILES | 638 | 2048 |  | `0x0F322A` |
+| `0x2601F8` | `$E6:01F8` | FRONT_MISSION_TILES | 583 | 2048 |  | `0x0F322D` |
+| `0x26043F` | `$E6:043F` | FRONT_MISSION_TILES | 991 | 2048 |  | `0x0F3230` |
+| `0x26081E` | `$E6:081E` | FRONT_MISSION_TILES | 712 | 2048 |  | `0x0F3233` |
+| `0x260AE6` | `$E6:0AE6` | FRONT_MISSION_TILES | 819 | 2048 |  | `0x0F3236` |
+| `0x260E1A` | `$E6:0E1A` | FRONT_MISSION_TILES | 688 | 2048 |  | `0x0F3239` |
+| `0x2610CA` | `$E6:10CA` | FRONT_MISSION_TILES | 926 | 2048 |  | `0x0F323C` |
+| `0x261468` | `$E6:1468` | FRONT_MISSION_TILES | 625 | 2048 |  | `0x0F323F` |
+| `0x2616DA` | `$E6:16DA` | FRONT_MISSION_TILES | 956 | 2048 |  | `0x0F3242` |
+| `0x261A96` | `$E6:1A96` | FRONT_MISSION_TILES | 630 | 2048 |  | `0x0F3245` |
+| `0x261D0C` | `$E6:1D0C` | FRONT_MISSION_TILES | 753 | 2048 |  | `0x0F3248` |
+| `0x261FFE` | `$E6:1FFE` | FRONT_MISSION_TILES | 783 | 2048 |  | `0x0F324B` |
+| `0x26230D` | `$E6:230D` | FRONT_MISSION_TILES | 665 | 2048 |  | `0x0F324E` |
+| `0x2625A7` | `$E6:25A7` | FRONT_MISSION_TILES | 655 | 2048 |  | `0x0F3251` |
+| `0x262837` | `$E6:2837` | FRONT_MISSION_TILES | 730 | 2048 |  | `0x0F3254` |
+| `0x262B12` | `$E6:2B12` | FRONT_MISSION_TILES | 663 | 2048 |  | `0x0F3257` |
+| `0x262DAA` | `$E6:2DAA` | FRONT_MISSION_TILES | 748 | 2048 |  | `0x0F325A` |
+| `0x263096` | `$E6:3096` | FRONT_MISSION_TILES | 611 | 2048 |  | `0x0F325D` |
+| `0x2632FA` | `$E6:32FA` | FRONT_MISSION_TILES | 789 | 2048 |  | `0x0F3260` |
+| `0x263610` | `$E6:3610` | FRONT_MISSION_TILES | 765 | 2048 |  | `0x0F3263` |
+| `0x26390E` | `$E6:390E` | FRONT_MISSION_TILES | 1067 | 3072 | 4bpp | `0x0F3266` |
+| `0x263D3A` | `$E6:3D3A` | FRONT_MISSION_TILES | 1029 | 3072 | 4bpp | `0x0F3269` |
+| `0x264140` | `$E6:4140` | FRONT_MISSION_TILES | 1076 | 3072 | 4bpp | `0x0F326C` |
+| `0x264575` | `$E6:4575` | FRONT_MISSION_TILES | 1014 | 3072 | 4bpp | `0x0F326F` |
+| `0x26496B` | `$E6:496B` | FRONT_MISSION_TILES | 1059 | 3072 | 4bpp | `0x0F3272` |
+| `0x264D8E` | `$E6:4D8E` | FRONT_MISSION_TILES | 1058 | 3072 | 4bpp | `0x0F3275` |
+| `0x2651B1` | `$E6:51B1` | FRONT_MISSION_TILES | 1048 | 3072 | 4bpp | `0x0F3278` |
+| `0x2655C9` | `$E6:55C9` | FRONT_MISSION_TILES | 1025 | 3072 | 4bpp | `0x0F327B` |
+| `0x2659CA` | `$E6:59CA` | FRONT_MISSION_TILES | 1071 | 3072 | 4bpp | `0x0F327E` |
+| `0x265DFA` | `$E6:5DFA` | FRONT_MISSION_TILES | 1058 | 3072 | 4bpp | `0x0F3281` |
+| `0x26621D` | `$E6:621D` | FRONT_MISSION_TILES | 1754 | 6144 | 4bpp | `0x0F3284` |
+| `0x2668F8` | `$E6:68F8` | FRONT_MISSION_TILES | 1675 | 6144 | 4bpp | `0x0F3287` |
+| `0x266F84` | `$E6:6F84` | FRONT_MISSION_TILES | 2493 | 6144 | 4bpp | `0x0F328A` |
+| `0x267942` | `$E6:7942` | FRONT_MISSION_TILES | 1342 | 6144 | 4bpp | `0x0F328D` |
+| `0x267E80` | `$E6:7E80` | FRONT_MISSION_TILES | 1513 | 6144 | 4bpp | `0x0F3290` |
+| `0x26846A` | `$E6:846A` | FRONT_MISSION_TILES | 2101 | 6144 | 4bpp | `0x0F3293` |
+| `0x268C9F` | `$E6:8C9F` | FRONT_MISSION_TILES | 1722 | 6144 | 4bpp | `0x0F3296` |
+| `0x269359` | `$E6:9359` | FRONT_MISSION_TILES | 1524 | 6144 | 4bpp | `0x0F3299` |
+| `0x26994E` | `$E6:994E` | FRONT_MISSION_TILES | 1355 | 6144 | 4bpp | `0x0F329C` |
+| `0x269E9A` | `$E6:9E9A` | FRONT_MISSION_TILES | 2356 | 6144 | 4bpp | `0x0F329F` |
+| `0x26A7CE` | `$E6:A7CE` | FRONT_MISSION_2 | 163 | 526 |  | `0x0F32A2` |
+| `0x26A871` | `$E6:A871` | FRONT_MISSION_2 | 6873 | 8192 | 4bpp | `0x0F32A5` |
+| `0x26C34A` | `$E6:C34A` | FRONT_MISSION_2 | 4248 | 8192 | 4bpp | `0x0F32A8` |
+| `0x26D3E2` | `$E6:D3E2` | FRONT_MISSION_2 | 5630 | 8192 | 4bpp | `0x0F32AB` |
+| `0x26E9E0` | `$E6:E9E0` | FRONT_MISSION_2 | 5588 | 8193 | 4bpp | `0x0F32AE` |
+| `0x26FFB4` | `$E6:FFB4` | FRONT_MISSION_2 | 5165 | 8192 | 4bpp | `0x0F32B1` |
+| `0x2713E1` | `$E7:13E1` | FRONT_MISSION_2 | 369 | 2048 | 4bpp | `0x0F32B4` |
+| `0x271552` | `$E7:1552` | FRONT_MISSION_2 | 1039 | 8192 |  | `0x0F32B7` |
+| `0x271961` | `$E7:1961` | FRONT_MISSION_2 | 1044 | 8192 |  | `0x0F32BA` |
+| `0x271D75` | `$E7:1D75` | FRONT_MISSION_2 | 5557 | 8193 | 4bpp | `0x0F32BD` |
+| `0x27332A` | `$E7:332A` | FRONT_MISSION_2 | 5515 | 8192 | 4bpp | `0x0F32C0` |
+| `0x2748B5` | `$E7:48B5` | FRONT_MISSION_2 | 5611 | 8192 | 4bpp | `0x0F32C3` |
+| `0x275EA0` | `$E7:5EA0` | FRONT_MISSION_2 | 2550 | 4096 | 4bpp | `0x0F32C6` |
+| `0x276896` | `$E7:6896` | FRONT_MISSION_2 | 4730 | 8192 | 4bpp | `0x0F32C9` |
+| `0x277B10` | `$E7:7B10` | FRONT_MISSION_2 | 2245 | 6145 | 4bpp | `0x0F32CC` |
+| `0x2783D5` | `$E7:83D5` | FRONT_MISSION_2 | 1294 | 4617 | 4bpp | `0x0F32CF` |
+| `0x2788E3` | `$E7:88E3` | FRONT_MISSION_2 | 2468 | 8192 |  | `0x0F32D2` |
+| `0x279287` | `$E7:9287` | FRONT_MISSION_2 | 4370 | 8192 | 4bpp | `0x0F32D5` |
+| `0x27A399` | `$E7:A399` | FRONT_MISSION_2 | 4007 | 8192 | 4bpp | `0x0F32D8` |
+| `0x27B340` | `$E7:B340` | FRONT_MISSION_2 | 2825 | 8192 | 4bpp | `0x0F32DB` |
+| `0x27BE49` | `$E7:BE49` | FRONT_MISSION_2 | 2561 | 8192 | 4bpp | `0x0F32DE` |
+| `0x27C84A` | `$E7:C84A` | FRONT_MISSION_2 | 1989 | 8192 | 4bpp | `0x0F32E1` |
+| `0x27D00F` | `$E7:D00F` | FRONT_MISSION_2 | 1167 | 8192 | 4bpp | `0x0F32E4` |
+| `0x27D49E` | `$E7:D49E` | FRONT_MISSION_2 | 6291 | 8192 | 4bpp | `0x0F32E7` |
+| `0x27ED31` | `$E7:ED31` | FRONT_MISSION_2 | 4136 | 8192 | 4bpp | `0x0F32EA` |
+| `0x27FD59` | `$E7:FD59` | FRONT_MISSION_2 | 4947 | 8192 | 4bpp | `0x0F32ED` |
+| `0x2810AC` | `$E8:10AC` | FRONT_MISSION_2 | 5192 | 8192 | 4bpp | `0x0F32F0` |
+| `0x2824F4` | `$E8:24F4` | FRONT_MISSION_2 | 5439 | 8192 | 4bpp | `0x0F32F3` |
+| `0x283A33` | `$E8:3A33` | FRONT_MISSION_2 | 4367 | 8192 | 4bpp | `0x0F32F6` |
+| `0x284B42` | `$E8:4B42` | FRONT_MISSION_2 | 4628 | 8192 | 4bpp | `0x0F32F9` |
+| `0x285D56` | `$E8:5D56` | FRONT_MISSION_2 | 4271 | 8192 | 4bpp | `0x0F32FC` |
+| `0x286E05` | `$E8:6E05` | FRONT_MISSION_2 | 2325 | 8192 |  | `0x0F32FF` |
+| `0x28771A` | `$E8:771A` | FRONT_MISSION_2 | 6470 | 8192 | 4bpp | `0x0F3302` |
+| `0x289060` | `$E8:9060` | FRONT_MISSION_2 | 4317 | 8192 | 4bpp | `0x0F3305` |
+| `0x28A13D` | `$E8:A13D` | FRONT_MISSION_2 | 74 | 64 |  | `0x0F3308` |
+| `0x28A187` | `$E8:A187` | FRONT_MISSION_2 | 2961 | 4096 |  | `0x0F330B` |
+| `0x28AD18` | `$E8:AD18` | FRONT_MISSION_TILES | 6045 | 8192 | 4bpp | `0x0F330E` |
+| `0x28C4B6` | `$E8:C4B6` | FRONT_MISSION_TILES | 5666 | 8192 | 4bpp | `0x0F3311` |
+| `0x28DAD9` | `$E8:DAD9` | FRONT_MISSION_2 | 4318 | 8192 | 4bpp | `0x0F3314` |
+| `0x28EBB7` | `$E8:EBB7` | FRONT_MISSION_2 | 187 | 2048 | 4bpp | `0x0F3317` |
+| `0x28EC72` | `$E8:EC72` | FRONT_MISSION_TILES | 4299 | 8192 | 4bpp | `0x0F331A` |
+| `0x28FD3D` | `$E8:FD3D` | FRONT_MISSION_TILES | 2034 | 8192 | 4bpp | `0x0F331D` |
+| `0x29052F` | `$E9:052F` | FRONT_MISSION_TILES | 5987 | 8192 | 4bpp | `0x0F3320` |
+| `0x291C92` | `$E9:1C92` | FRONT_MISSION_TILES | 3237 | 6144 | 4bpp | `0x0F3323` |
+| `0x292937` | `$E9:2937` | FRONT_MISSION_TILES | 5487 | 8192 | 4bpp | `0x0F3326` |
+| `0x293EA6` | `$E9:3EA6` | FRONT_MISSION_TILES | 3699 | 4608 | 4bpp | `0x0F3329` |
+| `0x294D1A` | `$E9:4D1A` | FRONT_MISSION_2 | 2191 | 8192 | 4bpp | `0x0F332C` |
+| `0x2955A9` | `$E9:55A9` | FRONT_MISSION_2 | 2297 | 3080 | 4bpp | `0x0F332F` |
+| `0x295EA2` | `$E9:5EA2` | FRONT_MISSION_2 | 1129 | 2049 |  | `0x0F3332` |
+| `0x29630B` | `$E9:630B` | FRONT_MISSION_2 | 942 | 2049 |  | `0x0F3335` |
+| `0x2966B9` | `$E9:66B9` | FRONT_MISSION_TILES | 4318 | 8192 | 4bpp | `0x0F3338` |
+| `0x297797` | `$E9:7797` | FRONT_MISSION_TILES | 4347 | 8192 | 4bpp | `0x0F333B` |
+| `0x298892` | `$E9:8892` | FRONT_MISSION_TILES | 3265 | 5632 | 4bpp | `0x0F333E` |
+| `0x299553` | `$E9:9553` | FRONT_MISSION_TILES | 1271 | 2048 |  | `0x0F3341` |
+| `0x299A4A` | `$E9:9A4A` | FRONT_MISSION_TILES | 648 | 1280 |  | `0x0F3344` |
+| `0x299CD2` | `$E9:9CD2` | FRONT_MISSION_2 | 952 | 2048 |  | `0x0F3347` |
+| `0x29A08A` | `$E9:A08A` | FRONT_MISSION_2 | 974 | 2048 |  | `0x0F334A` |
+| `0x29A458` | `$E9:A458` | FRONT_MISSION_2 | 760 | 2048 |  | `0x0F334D` |
+| `0x29A750` | `$E9:A750` | FRONT_MISSION_2 | 928 | 2048 |  | `0x0F3350` |
+| `0x29AAF0` | `$E9:AAF0` | FRONT_MISSION_2 | 75 | 1024 |  | `0x0F3353` |
+| `0x29AB3B` | `$E9:AB3B` | FRONT_MISSION_2 | 215 | 1024 |  | `0x0F3356` |
+| `0x29AC12` | `$E9:AC12` | FRONT_MISSION_2 | 240 | 1024 |  | `0x0F3359` |
+| `0x29AD02` | `$E9:AD02` | FRONT_MISSION_2 | 278 | 1024 |  | `0x0F335C` |
+| `0x29AE18` | `$E9:AE18` | FRONT_MISSION_2 | 340 | 1024 |  | `0x0F335F` |
+| `0x29AF6C` | `$E9:AF6C` | FRONT_MISSION_2 | 273 | 1024 |  | `0x0F3362` |
+| `0x29B07D` | `$E9:B07D` | FRONT_MISSION_2 | 308 | 1024 |  | `0x0F3365` |
+| `0x29B1B1` | `$E9:B1B1` | FRONT_MISSION_2 | 377 | 1024 |  | `0x0F3368` |
+| `0x29B32A` | `$E9:B32A` | FRONT_MISSION_2 | 355 | 1024 |  | `0x0F336B` |
+| `0x29B48D` | `$E9:B48D` | FRONT_MISSION_2 | 385 | 1026 |  | `0x0F336E` |
+| `0x29B60E` | `$E9:B60E` | FRONT_MISSION_2 | 409 | 1024 |  | `0x0F3371` |
+| `0x29B7A7` | `$E9:B7A7` | FRONT_MISSION_2 | 378 | 1024 |  | `0x0F3374` |
+| `0x29B921` | `$E9:B921` | FRONT_MISSION_2 | 309 | 1024 |  | `0x0F3377` |
+| `0x29BA56` | `$E9:BA56` | FRONT_MISSION_2 | 311 | 1024 |  | `0x0F337A` |
+| `0x29BB8D` | `$E9:BB8D` | FRONT_MISSION_2 | 318 | 1024 |  | `0x0F337D` |
+| `0x29BCCB` | `$E9:BCCB` | FRONT_MISSION_2 | 371 | 1024 |  | `0x0F3380` |
+| `0x29BE3E` | `$E9:BE3E` | FRONT_MISSION_2 | 366 | 1024 |  | `0x0F3383` |
+| `0x29BFAC` | `$E9:BFAC` | FRONT_MISSION_2 | 368 | 1024 |  | `0x0F3386` |
+| `0x29C11C` | `$E9:C11C` | FRONT_MISSION_2 | 373 | 1024 |  | `0x0F3389` |
+| `0x29C291` | `$E9:C291` | FRONT_MISSION_2 | 389 | 1024 |  | `0x0F338C` |
+| `0x29C416` | `$E9:C416` | FRONT_MISSION_2 | 323 | 1024 |  | `0x0F338F` |
+| `0x29C559` | `$E9:C559` | FRONT_MISSION_2 | 239 | 1024 |  | `0x0F3392` |
+| `0x29C648` | `$E9:C648` | FRONT_MISSION_2 | 273 | 1024 |  | `0x0F3395` |
+| `0x29C759` | `$E9:C759` | FRONT_MISSION_2 | 307 | 1024 |  | `0x0F3398` |
+| `0x29C88C` | `$E9:C88C` | FRONT_MISSION_2 | 239 | 1024 |  | `0x0F339B` |
+| `0x29C97B` | `$E9:C97B` | FRONT_MISSION_2 | 273 | 1024 |  | `0x0F339E` |
+| `0x29CA8C` | `$E9:CA8C` | FRONT_MISSION_2 | 366 | 1024 | 3bpp | `0x0F33A1` |
+| `0x29CBFA` | `$E9:CBFA` | FRONT_MISSION_2 | 329 | 1024 |  | `0x0F33A4` |
+| `0x29CD43` | `$E9:CD43` | FRONT_MISSION_2 | 340 | 1024 |  | `0x0F33A7` |
+| `0x29CE97` | `$E9:CE97` | FRONT_MISSION_2 | 340 | 1024 |  | `0x0F33AA` |
+| `0x29CFEB` | `$E9:CFEB` | FRONT_MISSION_2 | 347 | 1024 |  | `0x0F33AD` |
+| `0x29D146` | `$E9:D146` | FRONT_MISSION_2 | 241 | 1024 |  | `0x0F33B0` |
+| `0x29D237` | `$E9:D237` | FRONT_MISSION_2 | 233 | 1024 |  | `0x0F33B3` |
+| `0x29D320` | `$E9:D320` | FRONT_MISSION_2 | 241 | 1024 |  | `0x0F33B6` |
+| `0x29D411` | `$E9:D411` | FRONT_MISSION_2 | 234 | 1024 |  | `0x0F33B9` |
+| `0x29D4FB` | `$E9:D4FB` | FRONT_MISSION_2 | 256 | 1024 |  | `0x0F33BC` |
+| `0x29D5FB` | `$E9:D5FB` | FRONT_MISSION_2 | 251 | 1024 |  | `0x0F33BF` |
+| `0x29D6F6` | `$E9:D6F6` | FRONT_MISSION_2 | 273 | 1024 |  | `0x0F33C2` |
+| `0x29D807` | `$E9:D807` | FRONT_MISSION_2 | 275 | 1024 |  | `0x0F33C5` |
+| `0x29D91A` | `$E9:D91A` | FRONT_MISSION_2 | 321 | 1024 |  | `0x0F33C8` |
+| `0x29DA5B` | `$E9:DA5B` | FRONT_MISSION_2 | 325 | 1024 |  | `0x0F33CB` |
+| `0x29DBA0` | `$E9:DBA0` | FRONT_MISSION_2 | 284 | 1024 |  | `0x0F33CE` |
+| `0x29DCBC` | `$E9:DCBC` | FRONT_MISSION_2 | 280 | 1024 |  | `0x0F33D1` |
+| `0x29DDD4` | `$E9:DDD4` | FRONT_MISSION_2 | 298 | 1024 |  | `0x0F33D4` |
+| `0x29DEFE` | `$E9:DEFE` | FRONT_MISSION_2 | 338 | 1024 |  | `0x0F33D7` |
+| `0x29E050` | `$E9:E050` | FRONT_MISSION_2 | 300 | 1024 |  | `0x0F33DA` |
+| `0x29E17C` | `$E9:E17C` | FRONT_MISSION_2 | 311 | 1026 |  | `0x0F33DD` |
+| `0x29E2B3` | `$E9:E2B3` | FRONT_MISSION_2 | 332 | 1024 |  | `0x0F33E0` |
+| `0x29E3FF` | `$E9:E3FF` | FRONT_MISSION_TILES | 1136 | 4096 | 4bpp | `0x0F33E3` |
+| `0x29E86F` | `$E9:E86F` | FRONT_MISSION_2 | 954 | 8192 | 3bpp | `0x0F33E6` |
+| `0x29EC29` | `$E9:EC29` | FRONT_MISSION_2 | 834 | 8192 |  | `0x0F33E9` |
+| `0x29EF6B` | `$E9:EF6B` | FRONT_MISSION_2 | 2126 | 8192 |  | `0x0F33EC` |
+| `0x29F7B9` | `$E9:F7B9` | FRONT_MISSION_2 | 61 | 2048 |  | `0x0F33EF` |
+
+## Sound samples
+
+`SC_SNES_BRR`. These addresses were found by the shape of the data, not from the tables of the game: they are very likely, but
+short samples (less than 30 blocks of 9 bytes) are missing. Offsets are in hexadecimal; sizes in bytes, compressed then
+decompressed.
+
+```text
+offset  comp  dec.   offset  comp  dec.   offset  comp  dec.   offset  comp  dec.
+0A6AC5   324  1152   0A7C5E   288  1024   0A84E5   270   960   0A8E3F   270   960
+2A271F   468  1664   2A51A7 10179 36192   2A796C  1035  3680   2A7D79  4329 15392
+2A8E64  3843 13664   2A9D69  5625 20000   2AB364   495  1760   2AB555  2808  9984
+2AC4B6  3933 13984   2AD415  2250  8000   2ADCE1  2070  7360   2AE4F9   405  1440
+2AE690   558  1984   2AF4D3  7182 25536   2B10E3   378  1344   2B125F   909  3232
+2B1EBA  1224  4352   2B2384   567  2016   2B25BD  2052  7296   2B2DC3  1404  4992
+2B3341   693  2464   2B35F8  2628  9344   2B403E  2754  9792   2B4B02  1296  4608
+2B5014  4212 14976   2B608A   567  2016   2B62C3   972  3456   2B6691  5049 17952
+2B7A4C  3942 14016   2B89B4   459  1632   2B8B81  4959 17632   2B9EE2  5292 18816
+2BC2C2  1143  4064   2BC73B  1044  3712   2BCB51   837  2976   2BCE98  2106  7488
+2BD6D4  2250  8000   2BDFD6   963  3424   2BE39B  1611  5728   2BE9E8   558  1984
+2BEF9E  2250  8000   2BF86A   576  2048   2BFAAC  1161  4128   2BFF37  3897 13856
+2C0E72  8847 31456   2C3103  4248 15104   2C419D  1026  3648   2C45A1  5427 19296
+2C5AD6  4860 17280   2C6DD4 17100 60800   2CB0EA  4059 14432   2CC186   522  1856
+2CC392  2160  7680   2CCC04  3546 12608   2CD9E0  4311 15328   2CEAB9  1404  4992
+2CF037  1377  4896   2CF59A  1962  6976   2CFD46  1377  4896   2D02A9  2313  8224
+2D0BB4  1575  5600   2D11DD  2196  7808   2D1A73  1575  5600   2D2365  1431  5088
+2D28FE  4500 16000   2D3A94  1575  5600   2D40BD  2313  8224   2D4BD2  1053  3744
+2D4FF1  5400 19200   2D650B  1575  5600   2D6B34  5058 17984   2D7EF8 14058 49984
+2DB5E4 16254 57792   2DF564  2367  8416   2DFEA5  2250  8000   2E079E  2772  9856
+2E1274  2817 10016   2E1D77   954  3392   2E2133  2250  8000   2E29FF 15678 55744
+2E673F  1800  6400   2E6E49  1440  5120   2E74FB  1962  6976   2E7CA7  1125  4000
+2E810E  1575  5600
+```

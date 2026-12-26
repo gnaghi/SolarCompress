@@ -1,0 +1,6025 @@
+# The maps of Final Fantasy III (USA), except the three world maps.
+#
+# One picture per layer: maps/055_1.png is the first layer of map 55. Maps that
+# look the same and share all their data have a single picture, with the number
+# of the first one; a comment names the others, here 287_1 for layer 1 of map 287.
+
+[[tileset]]
+name = "set_003"
+tiles = [
+	"0:map_tiles/042", "189:map_tiles/043",
+	"256:map_tiles/017", "376:map_tiles/018",
+	"384:map_tiles/027", "512:map_tiles/000",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_006"
+tiles = [
+	"0:map_tiles/061", "255:map_tiles/062",
+	"256:map_tiles/062", "380:map_tiles/063",
+	"384:map_tiles/079", "501:map_tiles/080",
+	"512:map_tiles/062", "636:map_tiles/063",
+	"640:map_moving_tiles+560", "644:map_moving_tiles+576",
+	"648:map_moving_tiles+592", "652:map_moving_tiles",
+	"656:map_moving_tiles", "660:map_moving_tiles",
+	"664:map_moving_tiles", "668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_007"
+tiles = [
+	"0:map_tiles/061", "255:map_tiles/062",
+	"256:map_tiles/059", "375:map_tiles/060",
+	"384:map_tiles/060", "512:map_tiles/061",
+	"640:map_moving_tiles+624", "644:map_moving_tiles+640",
+	"648:map_moving_tiles+656", "652:map_moving_tiles+672",
+	"656:map_moving_tiles+454", "660:map_moving_tiles",
+	"664:map_moving_tiles", "668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_012"
+tiles = [
+	"0:map_tiles/061", "255:map_tiles/062",
+	"256:map_tiles/059", "375:map_tiles/060",
+	"384:map_tiles/060", "512:map_tiles/062",
+	"636:map_tiles/063", "640:map_moving_tiles+624",
+	"644:map_moving_tiles+640", "648:map_moving_tiles+656",
+	"652:map_moving_tiles+672", "656:map_moving_tiles+454",
+	"660:map_moving_tiles", "664:map_moving_tiles",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_014"
+tiles = [
+	"0:map_tiles/004", "256:map_tiles/005",
+	"384:map_tiles/052", "491:map_tiles/053",
+	"512:map_tiles/007", "640:map_moving_tiles+448",
+	"648:map_moving_tiles+688", "652:map_moving_tiles+696",
+	"656:map_moving_tiles+704", "660:map_moving_tiles+712",
+	"664:map_moving_tiles+720", "668:map_moving_tiles+728",
+]
+
+[[tileset]]
+name = "set_015"
+tiles = [
+	"0:map_tiles/025", "232:map_tiles/026",
+	"256:map_tiles/017", "376:map_tiles/018",
+	"384:map_tiles/027", "512:map_tiles/026",
+	"634:map_tiles/027", "640:map_moving_tiles+464",
+	"652:map_moving_tiles", "656:map_moving_tiles+480",
+	"660:map_moving_tiles", "664:map_moving_tiles+816",
+	"668:map_moving_tiles+824",
+]
+
+[[tileset]]
+name = "set_018"
+tiles = [
+	"0:map_tiles/034", "202:map_tiles/035",
+	"256:map_tiles/000", "384:map_tiles/031",
+	"504:map_tiles/032", "512:map_tiles/032",
+	"638:map_tiles/033", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_019"
+tiles = [
+	"0:map_tiles/010", "255:map_tiles/011",
+	"256:map_tiles/030", "384:map_tiles/031",
+	"504:map_tiles/032", "512:map_tiles/032",
+	"638:map_tiles/033", "640:map_moving_tiles+416",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+432",
+]
+
+[[tileset]]
+name = "set_036"
+tiles = [
+	"0:map_tiles/014", "253:map_tiles/015",
+	"256:map_tiles/049", "360:map_tiles/050",
+	"384:map_tiles/014", "637:map_tiles/015",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_047"
+tiles = [
+	"0:map_tiles/010", "255:map_tiles/011",
+	"256:map_tiles/011", "384:map_tiles/007",
+	"512:map_tiles/008", "635:map_tiles/009",
+	"640:map_moving_tiles+216", "652:map_moving_tiles+240",
+	"656:map_moving_tiles+256", "660:map_moving_tiles+272",
+	"664:map_moving_tiles+288", "668:map_moving_tiles+304",
+]
+
+[[tileset]]
+name = "set_054"
+tiles = [
+	"0:map_tiles/000", "254:map_tiles/001",
+	"256:map_tiles/001", "361:map_tiles/002",
+	"384:map_tiles/002", "496:map_tiles/003",
+	"512:map_tiles/003", "640:map_moving_tiles+832",
+	"644:map_moving_tiles+848", "648:map_moving_tiles+864",
+	"652:map_moving_tiles+880", "656:map_moving_tiles+112",
+	"660:map_moving_tiles", "664:map_moving_tiles",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_056"
+tiles = [
+	"0:map_tiles/000", "254:map_tiles/001",
+	"256:map_tiles/001", "361:map_tiles/002",
+	"384:map_tiles/002", "496:map_tiles/003",
+	"512:map_tiles/003", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_057"
+tiles = [
+	"0:map_tiles/015", "255:map_tiles/016",
+	"256:map_tiles/016", "377:map_tiles/017",
+	"384:map_tiles/017", "504:map_tiles/018",
+	"512:map_tiles/018", "629:map_tiles/019",
+	"640:map_moving_tiles+464", "652:map_moving_tiles",
+	"656:map_moving_tiles+480", "660:map_moving_tiles",
+	"664:map_moving_tiles+816", "668:map_moving_tiles+824",
+]
+
+[[tileset]]
+name = "set_062"
+tiles = [
+	"0:map_tiles/015", "255:map_tiles/016",
+	"256:map_tiles/016", "377:map_tiles/017",
+	"384:map_tiles/017", "504:map_tiles/018",
+	"512:map_tiles/018", "629:map_tiles/019",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_067"
+tiles = [
+	"0:map_tiles/000", "254:map_tiles/001",
+	"256:map_tiles/001", "361:map_tiles/002",
+	"384:map_tiles/053", "499:map_tiles/054",
+	"512:map_tiles/064", "632:map_tiles/065",
+	"640:map_moving_tiles+832", "644:map_moving_tiles+848",
+	"648:map_moving_tiles+864", "652:map_moving_tiles+880",
+	"656:map_moving_tiles+112", "660:map_moving_tiles",
+	"664:map_moving_tiles", "668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_071"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/029", "380:map_tiles/030",
+	"384:map_tiles/047", "512:map_tiles/050",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_088"
+tiles = [
+	"0:map_tiles/025", "232:map_tiles/026",
+	"256:map_tiles/017", "376:map_tiles/018",
+	"384:map_tiles/027", "512:map_tiles/026",
+	"634:map_tiles/027", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_091"
+tiles = [
+	"0:map_tiles/012", "239:map_tiles/013",
+	"256:map_tiles/013", "364:map_tiles/014",
+	"384:map_tiles/008", "507:map_tiles/009",
+	"512:map_tiles/019", "544:map_tiles/020",
+	"640:map_moving_tiles+688", "644:map_moving_tiles+696",
+	"648:map_moving_tiles+704", "652:map_moving_tiles+712",
+	"656:map_moving_tiles+720", "660:map_moving_tiles+728",
+	"664:map_moving_tiles+736", "668:map_moving_tiles+744",
+]
+
+[[tileset]]
+name = "set_095"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/029", "380:map_tiles/030",
+	"384:map_tiles/047", "512:map_tiles/050",
+	"640:map_moving_tiles+496",
+]
+
+[[tileset]]
+name = "set_098"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/029", "380:map_tiles/030",
+	"384:map_tiles/053", "499:map_tiles/054",
+	"512:map_tiles/050", "640:map_moving_tiles+496",
+]
+
+[[tileset]]
+name = "set_100"
+tiles = [
+	"0:map_tiles/023", "256:map_tiles/024",
+	"369:map_tiles/025", "384:map_tiles/000",
+	"512:map_tiles/017", "632:map_tiles/018",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_109"
+tiles = [
+	"0:map_tiles/014", "253:map_tiles/015",
+	"256:map_tiles/017", "376:map_tiles/018",
+	"384:map_tiles/018", "501:map_tiles/019",
+	"512:map_tiles/005", "640:map_moving_tiles+464",
+	"652:map_moving_tiles", "656:map_moving_tiles+480",
+	"660:map_moving_tiles", "664:map_moving_tiles+816",
+	"668:map_moving_tiles+824",
+]
+
+[[tileset]]
+name = "set_112"
+tiles = [
+	"0:map_tiles/014", "253:map_tiles/015",
+	"256:map_tiles/017", "376:map_tiles/018",
+	"384:map_tiles/018", "501:map_tiles/019",
+	"512:map_tiles/005", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_113"
+tiles = [
+	"0:map_tiles/020", "246:map_tiles/021",
+	"256:map_tiles/005", "384:map_tiles/005",
+	"512:map_tiles/006", "513:map_tiles/007",
+	"640:map_moving_tiles+32", "644:map_moving_tiles+48",
+	"648:map_moving_tiles+64", "652:map_moving_tiles+80",
+	"656:map_moving_tiles+96", "660:map_moving_tiles",
+	"664:map_moving_tiles", "668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_114"
+tiles = [
+	"0:map_tiles/014", "253:map_tiles/015",
+	"256:map_tiles/049", "360:map_tiles/050",
+	"384:map_tiles/014", "637:map_tiles/015",
+	"640:map_moving_tiles+32", "644:map_moving_tiles+48",
+	"648:map_moving_tiles+64", "652:map_moving_tiles+80",
+	"656:map_moving_tiles+96", "660:map_moving_tiles",
+	"664:map_moving_tiles", "668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_117"
+tiles = [
+	"0:map_tiles/021", "222:map_tiles/022",
+	"256:map_tiles/022", "354:map_tiles/023",
+	"384:map_tiles/017", "504:map_tiles/018",
+	"512:map_tiles/000", "640:map_moving_tiles+128",
+	"644:map_moving_tiles", "648:map_moving_tiles",
+	"652:map_moving_tiles", "656:map_moving_tiles",
+	"660:map_moving_tiles", "664:map_moving_tiles",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_120"
+tiles = [
+	"0:map_tiles/000", "254:map_tiles/001",
+	"256:map_tiles/051", "384:map_tiles/009",
+	"504:map_tiles/010", "512:map_tiles/001",
+	"617:map_tiles/002", "640:map_moving_tiles+832",
+	"644:map_moving_tiles+848", "648:map_moving_tiles+864",
+	"652:map_moving_tiles+880", "656:map_moving_tiles+112",
+	"660:map_moving_tiles", "664:map_moving_tiles",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_130"
+tiles = [
+	"0:map_tiles/065", "256:map_tiles/041",
+	"351:map_tiles/042", "384:map_tiles/066",
+	"474:map_tiles/067", "512:map_tiles/018",
+	"629:map_tiles/019", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_136"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/029", "380:map_tiles/030",
+	"384:map_tiles/053", "499:map_tiles/054",
+	"512:map_tiles/064", "632:map_tiles/065",
+	"640:map_moving_tiles+496",
+]
+
+[[tileset]]
+name = "set_137"
+tiles = [
+	"0:map_tiles/038", "254:map_tiles/039",
+	"256:map_tiles/039", "374:map_tiles/040",
+	"384:map_tiles/040", "498:map_tiles/041",
+	"512:map_tiles/074", "640:map_moving_tiles+752",
+	"644:map_moving_tiles+760", "648:map_moving_tiles+768",
+	"652:map_moving_tiles+776", "656:map_moving_tiles+784",
+	"660:map_moving_tiles+792", "664:map_moving_tiles+800",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_150"
+tiles = [
+	"0:map_tiles/014", "253:map_tiles/015",
+	"256:map_tiles/017", "376:map_tiles/018",
+	"384:map_tiles/018", "501:map_tiles/019",
+	"512:map_tiles/005", "640:map_moving_tiles+464",
+	"652:map_moving_tiles", "656:map_moving_tiles+480",
+	"660:map_moving_tiles", "664:map_moving_tiles+816",
+	"668:map_moving_tiles+824",
+]
+
+[[tileset]]
+name = "set_155"
+tiles = [
+	"0:map_tiles/023", "256:map_tiles/024",
+	"369:map_tiles/025", "384:map_tiles/000",
+	"638:map_tiles/001", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_159"
+tiles = [
+	"0:map_tiles/004", "256:map_tiles/005",
+	"384:map_tiles/006", "385:map_tiles/007",
+	"512:map_tiles/007", "640:map_moving_tiles+448",
+	"648:map_moving_tiles+688", "652:map_moving_tiles+696",
+	"656:map_moving_tiles+704", "660:map_moving_tiles+712",
+	"664:map_moving_tiles+720", "668:map_moving_tiles+728",
+]
+
+[[tileset]]
+name = "set_166"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/029", "380:map_tiles/030",
+	"384:map_tiles/053", "499:map_tiles/054",
+	"512:map_tiles/050", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_182"
+tiles = [
+	"0:map_tiles/004", "256:map_tiles/005",
+	"384:map_tiles/052", "491:map_tiles/053",
+	"512:map_tiles/007", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_198"
+tiles = [
+	"0:map_tiles/010", "255:map_tiles/011",
+	"256:map_tiles/011", "384:map_tiles/007",
+	"512:map_tiles/008", "635:map_tiles/009",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_219"
+tiles = [
+	"0:map_tiles/014", "253:map_tiles/015",
+	"256:map_tiles/017", "376:map_tiles/018",
+	"384:map_tiles/018", "501:map_tiles/019",
+	"512:map_tiles/004", "640:map_moving_tiles+464",
+	"652:map_moving_tiles", "656:map_moving_tiles+480",
+	"660:map_moving_tiles", "664:map_moving_tiles+816",
+	"668:map_moving_tiles+824",
+]
+
+[[tileset]]
+name = "set_221"
+tiles = [
+	"0:map_tiles/043", "252:map_tiles/044",
+	"256:map_tiles/044", "354:map_tiles/045",
+	"384:map_tiles/006", "385:map_tiles/007",
+	"512:map_tiles/007", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_231"
+tiles = [
+	"0:map_tiles/073", "256:map_tiles/003",
+	"384:map_tiles/015", "639:map_tiles/016",
+	"640:map_moving_tiles+896", "644:map_moving_tiles+904",
+	"648:map_moving_tiles+912", "652:map_moving_tiles+920",
+	"656:map_moving_tiles+996", "660:map_moving_tiles",
+	"664:map_moving_tiles", "668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_234"
+tiles = [
+	"0:map_tiles/073", "256:map_tiles/003",
+	"384:map_tiles/075", "627:map_tiles/076",
+	"640:map_moving_tiles+896", "644:map_moving_tiles+904",
+	"648:map_moving_tiles+912", "652:map_moving_tiles+920",
+	"656:map_moving_tiles+996", "660:map_moving_tiles",
+	"664:map_moving_tiles", "668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_236"
+tiles = [
+	"0:map_tiles/000", "254:map_tiles/001",
+	"256:map_tiles/001", "361:map_tiles/002",
+	"384:map_tiles/053", "499:map_tiles/054",
+	"512:map_tiles/064", "632:map_tiles/065",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_240"
+tiles = [
+	"0:map_tiles/045", "245:map_tiles/046",
+	"256:map_tiles/011", "384:map_tiles/057",
+	"508:map_tiles/058", "512:map_tiles/008",
+	"635:map_tiles/009", "640:map_moving_tiles+928",
+]
+
+[[tileset]]
+name = "set_241"
+tiles = [
+	"0:map_tiles/067", "241:map_tiles/068",
+	"256:map_tiles/055", "383:map_tiles/056",
+	"384:map_tiles/069", "508:map_tiles/070",
+	"512:map_tiles/070", "617:map_tiles/071",
+	"640:map_moving_tiles+928",
+]
+
+[[tileset]]
+name = "set_243"
+tiles = [
+	"0:map_tiles/067", "241:map_tiles/068",
+	"256:map_tiles/055", "383:map_tiles/056",
+	"384:map_tiles/068", "485:map_tiles/069",
+	"512:map_tiles/057", "636:map_tiles/058",
+	"640:map_moving_tiles+928",
+]
+
+[[tileset]]
+name = "set_250"
+tiles = [
+	"0:map_tiles/072", "256:map_tiles/017",
+	"376:map_tiles/018", "384:map_tiles/027",
+	"512:map_tiles/018", "629:map_tiles/019",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_254"
+tiles = [
+	"0:map_tiles/054", "203:map_tiles/055",
+	"256:map_tiles/055", "383:map_tiles/056",
+	"384:map_tiles/056", "512:map_tiles/058",
+	"636:map_tiles/059", "640:map_moving_tiles+144",
+	"644:map_moving_tiles+160", "648:map_moving_tiles+972",
+	"656:map_moving_tiles+176", "660:map_moving_tiles+192",
+	"664:map_moving_tiles+210", "668:map_moving_tiles+992",
+]
+
+[[tileset]]
+name = "set_255"
+tiles = [
+	"0:map_tiles/072", "256:map_tiles/017",
+	"376:map_tiles/018", "384:map_tiles/027",
+	"512:map_tiles/018", "629:map_tiles/019",
+	"640:map_moving_tiles+144", "644:map_moving_tiles+160",
+	"648:map_moving_tiles+972", "656:map_moving_tiles+176",
+	"660:map_moving_tiles+192", "664:map_moving_tiles+210",
+	"668:map_moving_tiles+992",
+]
+
+[[tileset]]
+name = "set_256"
+tiles = [
+	"0:map_tiles/035", "256:map_tiles/036",
+	"377:map_tiles/037", "384:map_tiles/066",
+	"474:map_tiles/067", "512:map_tiles/079",
+	"629:map_tiles/080", "640:map_moving_tiles+1008",
+	"644:map_moving_tiles+608", "648:map_moving_tiles+1020",
+	"652:map_moving_tiles+620", "656:map_moving_tiles",
+	"660:map_moving_tiles", "664:map_moving_tiles",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_259"
+tiles = [
+	"0:map_tiles/035", "256:map_tiles/036",
+	"377:map_tiles/037", "384:map_tiles/066",
+	"474:map_tiles/067", "512:map_tiles/000",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_261"
+tiles = [
+	"0:map_tiles/035", "256:map_tiles/036",
+	"377:map_tiles/037", "384:map_tiles/066",
+	"474:map_tiles/067", "512:map_tiles/062",
+	"636:map_tiles/063", "640:map_moving_tiles+1008",
+	"644:map_moving_tiles+608", "648:map_moving_tiles+1020",
+	"652:map_moving_tiles+620", "656:map_moving_tiles",
+	"660:map_moving_tiles", "664:map_moving_tiles",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_262"
+tiles = [
+	"0:map_tiles/054", "203:map_tiles/055",
+	"256:map_tiles/055", "383:map_tiles/056",
+	"384:map_tiles/056", "512:map_tiles/057",
+	"636:map_tiles/058", "640:map_moving_tiles+144",
+	"644:map_moving_tiles+160", "648:map_moving_tiles+972",
+	"656:map_moving_tiles+176", "660:map_moving_tiles+192",
+	"664:map_moving_tiles+210", "668:map_moving_tiles+992",
+]
+
+[[tileset]]
+name = "set_264"
+tiles = [
+	"0:map_tiles/054", "203:map_tiles/055",
+	"256:map_tiles/055", "383:map_tiles/056",
+	"384:map_tiles/056", "512:map_tiles/078",
+	"532:map_tiles/079", "640:map_moving_tiles+144",
+	"644:map_moving_tiles+160", "648:map_moving_tiles+972",
+	"656:map_moving_tiles+176", "660:map_moving_tiles+192",
+	"664:map_moving_tiles+210", "668:map_moving_tiles+992",
+]
+
+[[tileset]]
+name = "set_284"
+tiles = [
+	"0:map_tiles/010", "255:map_tiles/011",
+	"256:map_tiles/011", "384:map_tiles/033",
+	"512:map_tiles/008", "635:map_tiles/009",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_298"
+tiles = [
+	"0:map_tiles/025", "232:map_tiles/026",
+	"256:map_tiles/046", "379:map_tiles/047",
+	"384:map_tiles/081", "512:map_tiles/017",
+	"632:map_tiles/018", "640:map_moving_tiles+464",
+	"652:map_moving_tiles", "656:map_moving_tiles+480",
+	"660:map_moving_tiles", "664:map_moving_tiles+816",
+	"668:map_moving_tiles+824",
+]
+
+[[tileset]]
+name = "set_317"
+tiles = [
+	"0:map_tiles/063", "38:map_tiles/064",
+	"158:map_tiles/065", "256:map_tiles/049",
+	"360:map_tiles/050", "384:map_tiles/000",
+	"638:map_tiles/001", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_336"
+tiles = [
+	"0:map_tiles/035", "256:map_tiles/036",
+	"377:map_tiles/037", "384:map_tiles/066",
+	"474:map_tiles/067", "512:map_tiles/053",
+	"627:map_tiles/054", "640:map_moving_tiles+1008",
+	"644:map_moving_tiles+608", "648:map_moving_tiles+1020",
+	"652:map_moving_tiles+620", "656:map_moving_tiles",
+	"660:map_moving_tiles", "664:map_moving_tiles",
+	"668:map_moving_tiles",
+]
+
+[[tileset]]
+name = "set_337"
+tiles = [
+	"0:map_tiles/067", "241:map_tiles/068",
+	"256:map_tiles/055", "383:map_tiles/056",
+	"384:map_tiles/068", "485:map_tiles/069",
+	"512:map_tiles/057", "636:map_tiles/058",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_351"
+tiles = [
+	"0:map_tiles/037", "256:map_tiles/005",
+	"384:map_tiles/006", "385:map_tiles/007",
+	"512:map_tiles/007", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_355"
+tiles = [
+	"0:map_tiles/054", "203:map_tiles/055",
+	"256:map_tiles/055", "383:map_tiles/056",
+	"384:map_tiles/056", "512:map_tiles/058",
+	"636:map_tiles/059", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_356"
+tiles = [
+	"0:map_tiles/035", "256:map_tiles/036",
+	"377:map_tiles/037", "384:map_tiles/066",
+	"474:map_tiles/067", "512:map_tiles/064",
+	"632:map_tiles/065", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_373"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/029", "380:map_tiles/030",
+	"384:map_tiles/053", "499:map_tiles/054",
+	"512:map_tiles/064", "632:map_tiles/065",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_376"
+tiles = [
+	"0:map_tiles/048", "253:map_tiles/049",
+	"256:map_tiles/049", "360:map_tiles/050",
+	"384:map_tiles/000", "638:map_tiles/001",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_389"
+tiles = [
+	"0:map_tiles/004", "256:map_tiles/005",
+	"384:map_tiles/006", "385:map_tiles/007",
+	"512:map_tiles/007", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_391"
+tiles = [
+	"0:map_tiles/075", "243:map_tiles/076",
+	"256:map_tiles/076", "374:map_tiles/077",
+	"384:map_tiles/014", "512:map_tiles/077",
+	"591:map_tiles/078", "611:map_tiles/079",
+	"640:map_moving_tiles", "644:map_moving_tiles+320",
+	"648:map_moving_tiles+336", "652:map_moving_tiles+352",
+	"656:map_moving_tiles+368", "660:map_moving_tiles+384",
+	"664:map_moving_tiles+400", "668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_398"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/071", "384:map_tiles/000",
+	"638:map_tiles/001", "640:map_moving_tiles",
+	"644:map_moving_tiles+320", "648:map_moving_tiles+336",
+	"652:map_moving_tiles+352", "656:map_moving_tiles+368",
+	"660:map_moving_tiles+384", "664:map_moving_tiles+400",
+	"668:map_moving_tiles+16",
+]
+
+[[tileset]]
+name = "set_399"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"256:map_tiles/029", "380:map_tiles/030",
+	"384:map_tiles/080", "429:map_tiles/081",
+	"512:map_tiles/000", "640:map_moving_tiles+496",
+]
+
+# Also: 4_1, 5_1, 9_1
+[[map]]
+name = "maps/003_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/259"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:15"
+
+# Also: 10_1, 13_1
+[[map]]
+name = "maps/006_1"
+tileset = "set_006"
+blocks = "map_blocks/050"
+cells = "map_layers/185"
+attributes = "map_attributes/022"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:25"
+
+# Also: 10_2, 215_2
+[[map]]
+name = "maps/006_2"
+tileset = "set_006"
+blocks = "map_blocks/051"
+cells = "map_layers/186"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:25"
+
+[[map]]
+name = "maps/007_1"
+tileset = "set_007"
+blocks = "map_blocks/052"
+cells = "map_layers/183"
+attributes = "map_attributes/023"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:26"
+
+[[map]]
+name = "maps/007_2"
+tileset = "set_007"
+blocks = "map_blocks/052"
+cells = "map_layers/184"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:26"
+
+[[map]]
+name = "maps/008_1"
+tileset = "set_007"
+blocks = "map_blocks/052"
+cells = "map_layers/111"
+attributes = "map_attributes/023"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:26"
+
+[[map]]
+name = "maps/008_2"
+tileset = "set_007"
+blocks = "map_blocks/052"
+cells = "map_layers/112"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:26"
+
+# Also: 17_1
+[[map]]
+name = "maps/011_1"
+tileset = "set_006"
+blocks = "map_blocks/050"
+cells = "map_layers/187"
+attributes = "map_attributes/022"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:45"
+
+# Also: 17_2
+[[map]]
+name = "maps/011_2"
+tileset = "set_006"
+blocks = "map_blocks/051"
+cells = "map_layers/186"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:45"
+
+[[map]]
+name = "maps/012_1"
+tileset = "set_012"
+blocks = "map_blocks/052"
+cells = "map_layers/183"
+attributes = "map_attributes/023"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:26"
+
+[[map]]
+name = "maps/012_2"
+tileset = "set_012"
+blocks = "map_blocks/052"
+cells = "map_layers/184"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:26"
+
+[[map]]
+name = "maps/014_1"
+tileset = "set_014"
+blocks = "map_blocks/039"
+cells = "map_layers/293"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:38"
+
+[[map]]
+name = "maps/014_2"
+tileset = "set_014"
+blocks = "map_blocks/040"
+cells = "map_layers/294"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:38"
+
+[[map]]
+name = "maps/015_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/032"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/015_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/033"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/016_1"
+tileset = "set_014"
+blocks = "map_blocks/039"
+cells = "map_layers/293"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/016_2"
+tileset = "set_014"
+blocks = "map_blocks/040"
+cells = "map_layers/294"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/018_1"
+tileset = "set_018"
+blocks = "map_blocks/023"
+cells = "map_layers/109"
+attributes = "map_attributes/025"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:13"
+
+# Also: 23_2, 35_2, 211_2
+[[map]]
+name = "maps/018_2"
+tileset = "set_018"
+blocks = "map_blocks/049"
+cells = "map_layers/108"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:13"
+
+[[map]]
+name = "maps/019_1"
+tileset = "set_019"
+blocks = "map_blocks/053"
+cells = "map_layers/054"
+attributes = "map_attributes/018"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:12"
+
+# Also: 20_2, 32_2
+[[map]]
+name = "maps/019_2"
+tileset = "set_019"
+blocks = "map_blocks/020"
+cells = "map_layers/055"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:12"
+
+# Also: 32_1
+[[map]]
+name = "maps/020_1"
+tileset = "set_019"
+blocks = "map_blocks/019"
+cells = "map_layers/054"
+attributes = "map_attributes/008"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:12"
+
+# Also: 33_1
+[[map]]
+name = "maps/021_1"
+tileset = "set_019"
+blocks = "map_blocks/019"
+cells = "map_layers/113"
+attributes = "map_attributes/008"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:12"
+
+# Also: 33_2, 39_2
+[[map]]
+name = "maps/021_2"
+tileset = "set_019"
+blocks = "map_blocks/020"
+cells = "map_layers/114"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:12"
+
+# Also: 34_1
+[[map]]
+name = "maps/022_1"
+tileset = "set_018"
+blocks = "map_blocks/023"
+cells = "map_layers/062"
+attributes = "map_attributes/025"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:13"
+
+# Also: 34_2
+[[map]]
+name = "maps/022_2"
+tileset = "set_018"
+blocks = "map_blocks/023"
+cells = "map_layers/063"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:13"
+
+# Also: 35_1, 211_1
+[[map]]
+name = "maps/023_1"
+tileset = "set_018"
+blocks = "map_blocks/023"
+cells = "map_layers/107"
+attributes = "map_attributes/025"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:13"
+
+# Also: 25_1, 26_1, 27_1, 28_1, 29_1, 30_1
+[[map]]
+name = "maps/024_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/111"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:37"
+
+# Also: 25_2, 26_2, 27_2, 28_2, 29_2, 30_2
+[[map]]
+name = "maps/024_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/112"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:37"
+
+[[map]]
+name = "maps/031_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/032"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:37"
+
+[[map]]
+name = "maps/031_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/033"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:37"
+
+# Also: 40_1, 41_1, 42_1, 43_1
+[[map]]
+name = "maps/036_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/125"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:21"
+
+# Also: 40_2, 41_2, 42_2, 43_2
+[[map]]
+name = "maps/036_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/126"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:21"
+
+# Also: 44_1, 51_1, 52_1
+[[map]]
+name = "maps/037_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/153"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:5"
+
+# Also: 44_2, 51_2, 52_2
+[[map]]
+name = "maps/037_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/154"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:5"
+
+# Also: 48_1, 49_1, 50_1
+[[map]]
+name = "maps/038_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/153"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:21"
+
+# Also: 48_2, 49_2, 50_2
+[[map]]
+name = "maps/038_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/154"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:21"
+
+[[map]]
+name = "maps/039_1"
+tileset = "set_019"
+blocks = "map_blocks/053"
+cells = "map_layers/113"
+attributes = "map_attributes/018"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:12"
+
+# Also: 75_1
+[[map]]
+name = "maps/047_1"
+tileset = "set_047"
+blocks = "map_blocks/005"
+cells = "map_layers/007"
+attributes = "map_attributes/004"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:3"
+
+# Also: 75_2
+[[map]]
+name = "maps/047_2"
+tileset = "set_047"
+blocks = "map_blocks/006"
+cells = "map_layers/008"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:3"
+
+[[map]]
+name = "maps/053_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/228"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/053_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/229"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/054_1"
+tileset = "set_054"
+blocks = "map_blocks/000"
+cells = "map_layers/105"
+attributes = "map_attributes/001"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:0"
+
+[[map]]
+name = "maps/054_2"
+tileset = "set_054"
+blocks = "map_blocks/000"
+cells = "map_layers/106"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:0"
+
+[[map]]
+name = "maps/055_1"
+tileset = "set_054"
+blocks = "map_blocks/000"
+cells = "map_layers/011"
+attributes = "map_attributes/001"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:0"
+
+[[map]]
+name = "maps/055_2"
+tileset = "set_054"
+blocks = "map_blocks/000"
+cells = "map_layers/012"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:0"
+
+[[map]]
+name = "maps/056_1"
+tileset = "set_056"
+blocks = "map_blocks/000"
+cells = "map_layers/159"
+attributes = "map_attributes/001"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:0"
+
+# Also: 58_1, 59_1, 60_1
+[[map]]
+name = "maps/057_1"
+tileset = "set_057"
+blocks = "map_blocks/010"
+cells = "map_layers/019"
+attributes = "map_attributes/005"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+# Also: 58_2, 59_2, 60_2
+[[map]]
+name = "maps/057_2"
+tileset = "set_057"
+blocks = "map_blocks/011"
+cells = "map_layers/020"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+[[map]]
+name = "maps/061_1"
+tileset = "set_057"
+blocks = "map_blocks/031"
+cells = "map_layers/087"
+attributes = "map_attributes/010"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+[[map]]
+name = "maps/061_2"
+tileset = "set_057"
+blocks = "map_blocks/032"
+cells = "map_layers/088"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+# Also: 63_1, 64_1, 65_1, 66_1, 89_1
+[[map]]
+name = "maps/062_1"
+tileset = "set_062"
+blocks = "map_blocks/031"
+cells = "map_layers/087"
+attributes = "map_attributes/010"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+# Also: 63_2, 64_2, 65_2, 66_2, 89_2
+[[map]]
+name = "maps/062_2"
+tileset = "set_062"
+blocks = "map_blocks/032"
+cells = "map_layers/088"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+[[map]]
+name = "maps/067_1"
+tileset = "set_067"
+blocks = "map_blocks/000"
+cells = "map_layers/105"
+attributes = "map_attributes/000"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:0"
+
+[[map]]
+name = "maps/067_2"
+tileset = "set_067"
+blocks = "map_blocks/042"
+cells = "map_layers/349"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:0"
+
+# Also: 69_1, 70_1, 72_1, 73_1, 90_1
+[[map]]
+name = "maps/068_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/023"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+# Also: 69_2, 70_2, 72_2, 73_2, 90_2
+[[map]]
+name = "maps/068_2"
+tileset = "set_036"
+blocks = "map_blocks/046"
+cells = "map_layers/024"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+# Also: 108_1
+[[map]]
+name = "maps/071_1"
+tileset = "set_071"
+blocks = "map_blocks/018"
+cells = "map_layers/042"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+# Also: 108_2
+[[map]]
+name = "maps/071_2"
+tileset = "set_071"
+blocks = "map_blocks/037"
+cells = "map_layers/043"
+layout = "planes"
+width = 64
+height = 16
+palette = "maps:23"
+
+[[map]]
+name = "maps/074_1"
+tileset = "set_047"
+blocks = "map_blocks/005"
+cells = "map_layers/007"
+attributes = "map_attributes/004"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:41"
+
+[[map]]
+name = "maps/074_2"
+tileset = "set_047"
+blocks = "map_blocks/006"
+cells = "map_layers/008"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:41"
+
+# Also: 77_1, 78_1, 79_1, 80_1, 85_1, 86_1, 173_1, 205_1
+[[map]]
+name = "maps/076_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/032"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 77_2, 78_2, 79_2, 80_2, 85_2, 86_2, 173_2, 205_2
+[[map]]
+name = "maps/076_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/033"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 82_1, 171_1, 172_1, 288_1
+[[map]]
+name = "maps/081_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/052"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+# Also: 82_2, 171_2, 172_2, 288_2
+[[map]]
+name = "maps/081_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/053"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+# Also: 84_1, 87_1
+[[map]]
+name = "maps/083_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/069"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+# Also: 84_2, 87_2
+[[map]]
+name = "maps/083_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/070"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/088_1"
+tileset = "set_088"
+blocks = "map_blocks/016"
+cells = "map_layers/052"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/088_2"
+tileset = "set_088"
+blocks = "map_blocks/017"
+cells = "map_layers/053"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+# Also: 220_1
+[[map]]
+name = "maps/091_1"
+tileset = "set_091"
+blocks = "map_blocks/007"
+cells = "map_layers/060"
+attributes = "map_attributes/017"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:4"
+
+# Also: 220_2
+[[map]]
+name = "maps/091_2"
+tileset = "set_091"
+blocks = "map_blocks/008"
+cells = "map_layers/061"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:4"
+
+[[map]]
+name = "maps/092_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/050"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/092_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/051"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/093_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/021"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+[[map]]
+name = "maps/093_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/022"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+# Also: 116_1, 128_1
+[[map]]
+name = "maps/094_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/050"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+# Also: 116_2, 128_2
+[[map]]
+name = "maps/094_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/051"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+# Also: 96_1, 97_1, 99_1, 101_1, 102_1, 381_1
+[[map]]
+name = "maps/095_1"
+tileset = "set_095"
+blocks = "map_blocks/018"
+cells = "map_layers/042"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+# Also: 96_2, 97_2, 99_2, 101_2, 102_2, 129_2, 176_2, 181_2
+[[map]]
+name = "maps/095_2"
+tileset = "set_095"
+blocks = "map_blocks/037"
+cells = "map_layers/043"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+[[map]]
+name = "maps/098_1"
+tileset = "set_098"
+blocks = "map_blocks/018"
+cells = "map_layers/147"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+[[map]]
+name = "maps/098_2"
+tileset = "set_098"
+blocks = "map_blocks/044"
+cells = "map_layers/148"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+[[map]]
+name = "maps/100_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/045"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/100_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/046"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+# Also: 218_1
+[[map]]
+name = "maps/103_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/113"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+# Also: 218_2
+[[map]]
+name = "maps/103_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/114"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/104_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/237"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:37"
+
+[[map]]
+name = "maps/104_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/238"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:37"
+
+# Also: 106_1, 107_1
+[[map]]
+name = "maps/105_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/017"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:37"
+
+# Also: 106_2, 107_2
+[[map]]
+name = "maps/105_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/018"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:37"
+
+# Also: 110_1
+[[map]]
+name = "maps/109_1"
+tileset = "set_109"
+blocks = "map_blocks/033"
+cells = "map_layers/089"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+# Also: 110_2
+[[map]]
+name = "maps/109_2"
+tileset = "set_109"
+blocks = "map_blocks/033"
+cells = "map_layers/090"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/111_1"
+tileset = "set_109"
+blocks = "map_blocks/033"
+cells = "map_layers/153"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/111_2"
+tileset = "set_109"
+blocks = "map_blocks/033"
+cells = "map_layers/154"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/112_1"
+tileset = "set_112"
+blocks = "map_blocks/033"
+cells = "map_layers/089"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/112_2"
+tileset = "set_112"
+blocks = "map_blocks/033"
+cells = "map_layers/090"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+# Also: 190_1
+[[map]]
+name = "maps/113_1"
+tileset = "set_113"
+blocks = "map_blocks/012"
+cells = "map_layers/025"
+attributes = "map_attributes/028"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:7"
+
+# Also: 190_2
+[[map]]
+name = "maps/113_2"
+tileset = "set_113"
+blocks = "map_blocks/012"
+cells = "map_layers/026"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:7"
+
+[[map]]
+name = "maps/114_1"
+tileset = "set_114"
+blocks = "map_blocks/009"
+cells = "map_layers/306"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:5"
+
+[[map]]
+name = "maps/114_2"
+tileset = "set_114"
+blocks = "map_blocks/046"
+cells = "map_layers/307"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:5"
+
+[[map]]
+name = "maps/115_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/166"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+[[map]]
+name = "maps/115_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/167"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+[[map]]
+name = "maps/117_1"
+tileset = "set_117"
+blocks = "map_blocks/013"
+cells = "map_layers/028"
+attributes = "map_attributes/020"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:8"
+
+[[map]]
+name = "maps/117_2"
+tileset = "set_117"
+blocks = "map_blocks/014"
+cells = "map_layers/029"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:8"
+
+[[map]]
+name = "maps/118_1"
+tileset = "set_117"
+blocks = "map_blocks/013"
+cells = "map_layers/058"
+attributes = "map_attributes/000"
+layout = "planes"
+width = 128
+height = 32
+palette = "maps:8"
+
+[[map]]
+name = "maps/118_2"
+tileset = "set_117"
+blocks = "map_blocks/014"
+cells = "map_layers/059"
+layout = "planes"
+width = 128
+height = 32
+palette = "maps:8"
+
+[[map]]
+name = "maps/119_1"
+tileset = "set_117"
+blocks = "map_blocks/013"
+cells = "map_layers/219"
+attributes = "map_attributes/020"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:8"
+
+[[map]]
+name = "maps/119_2"
+tileset = "set_117"
+blocks = "map_blocks/014"
+cells = "map_layers/220"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:8"
+
+# Also: 121_1, 125_1, 210_1, 285_1
+[[map]]
+name = "maps/120_1"
+tileset = "set_120"
+blocks = "map_blocks/003"
+cells = "map_layers/009"
+attributes = "map_attributes/002"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:2"
+
+# Also: 121_2, 125_2, 210_2, 285_2
+[[map]]
+name = "maps/120_2"
+tileset = "set_120"
+blocks = "map_blocks/004"
+cells = "map_layers/010"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:2"
+
+[[map]]
+name = "maps/122_1"
+tileset = "set_091"
+blocks = "map_blocks/007"
+cells = "map_layers/181"
+attributes = "map_attributes/017"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:4"
+
+[[map]]
+name = "maps/122_2"
+tileset = "set_091"
+blocks = "map_blocks/008"
+cells = "map_layers/182"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:4"
+
+# Also: 124_1, 126_1
+[[map]]
+name = "maps/123_1"
+tileset = "set_057"
+blocks = "map_blocks/010"
+cells = "map_layers/119"
+attributes = "map_attributes/005"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:6"
+
+# Also: 124_2, 126_2
+[[map]]
+name = "maps/123_2"
+tileset = "set_057"
+blocks = "map_blocks/011"
+cells = "map_layers/120"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:6"
+
+[[map]]
+name = "maps/127_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/021"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/127_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/022"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+# Also: 181_1
+[[map]]
+name = "maps/129_1"
+tileset = "set_095"
+blocks = "map_blocks/018"
+cells = "map_layers/172"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+# Also: 133_1
+[[map]]
+name = "maps/130_1"
+tileset = "set_130"
+blocks = "map_blocks/055"
+cells = "map_layers/225"
+attributes = "map_attributes/026"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:28"
+
+# Also: 132_2, 133_2, 134_2, 135_2, 174_2, 216_2
+[[map]]
+name = "maps/130_2"
+tileset = "set_130"
+blocks = "map_blocks/056"
+cells = "map_layers/199"
+layout = "planes"
+width = 64
+height = 16
+palette = "maps:28"
+
+[[map]]
+name = "maps/131_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/166"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/131_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/167"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/132_1"
+tileset = "set_130"
+blocks = "map_blocks/055"
+cells = "map_layers/198"
+attributes = "map_attributes/026"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:28"
+
+[[map]]
+name = "maps/134_1"
+tileset = "set_130"
+blocks = "map_blocks/055"
+cells = "map_layers/226"
+attributes = "map_attributes/026"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:28"
+
+# Also: 174_1
+[[map]]
+name = "maps/135_1"
+tileset = "set_130"
+blocks = "map_blocks/055"
+cells = "map_layers/227"
+attributes = "map_attributes/026"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:28"
+
+[[map]]
+name = "maps/136_1"
+tileset = "set_136"
+blocks = "map_blocks/018"
+cells = "map_layers/042"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+# Also: 156_2
+[[map]]
+name = "maps/136_2"
+tileset = "set_136"
+blocks = "map_blocks/042"
+cells = "map_layers/173"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+# Also: 138_2, 139_2, 140_2
+[[map]]
+name = "maps/137_2"
+tileset = "set_137"
+blocks = "map_blocks/045"
+cells = "map_layers/156"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:14"
+
+# Also: 139_1, 141_1, 143_1
+[[map]]
+name = "maps/138_1"
+tileset = "set_137"
+blocks = "map_blocks/024"
+cells = "map_layers/064"
+attributes = "map_attributes/013"
+layout = "planes"
+width = 128
+height = 16
+palette = "maps:14"
+
+# Also: 142_1
+[[map]]
+name = "maps/140_1"
+tileset = "set_137"
+blocks = "map_blocks/024"
+cells = "map_layers/073"
+attributes = "map_attributes/013"
+layout = "planes"
+width = 128
+height = 16
+palette = "maps:14"
+
+# Also: 142_2
+[[map]]
+name = "maps/141_2"
+tileset = "set_137"
+blocks = "map_blocks/045"
+cells = "map_layers/212"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:14"
+
+[[map]]
+name = "maps/143_2"
+tileset = "set_137"
+blocks = "map_blocks/045"
+cells = "map_layers/155"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:14"
+
+[[map]]
+name = "maps/144_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/188"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/144_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/189"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+# Also: 322_1
+[[map]]
+name = "maps/145_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/065"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+# Also: 322_2
+[[map]]
+name = "maps/145_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/066"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/146_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/067"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/146_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/068"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/147_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/071"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/147_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/072"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/148_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/003"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:38"
+
+[[map]]
+name = "maps/148_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/004"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:38"
+
+[[map]]
+name = "maps/149_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/075"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/149_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/076"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/150_1"
+tileset = "set_150"
+blocks = "map_blocks/033"
+cells = "map_layers/023"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/150_2"
+tileset = "set_150"
+blocks = "map_blocks/033"
+cells = "map_layers/024"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/151_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/079"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/151_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/080"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/152_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/081"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/152_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/082"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/153_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/091"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:15"
+
+[[map]]
+name = "maps/153_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/092"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:15"
+
+# Also: 183_1
+[[map]]
+name = "maps/154_1"
+tileset = "set_150"
+blocks = "map_blocks/033"
+cells = "map_layers/125"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:18"
+
+# Also: 183_2
+[[map]]
+name = "maps/154_2"
+tileset = "set_150"
+blocks = "map_blocks/033"
+cells = "map_layers/126"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/155_1"
+tileset = "set_155"
+blocks = "map_blocks/015"
+cells = "map_layers/170"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:9"
+
+[[map]]
+name = "maps/155_2"
+tileset = "set_155"
+blocks = "map_blocks/015"
+cells = "map_layers/171"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:9"
+
+[[map]]
+name = "maps/156_1"
+tileset = "set_136"
+blocks = "map_blocks/018"
+cells = "map_layers/172"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+[[map]]
+name = "maps/157_1"
+tileset = "set_014"
+blocks = "map_blocks/039"
+cells = "map_layers/003"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:38"
+
+[[map]]
+name = "maps/157_2"
+tileset = "set_014"
+blocks = "map_blocks/040"
+cells = "map_layers/004"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:38"
+
+# Also: 184_1
+[[map]]
+name = "maps/158_1"
+tileset = "set_014"
+blocks = "map_blocks/039"
+cells = "map_layers/129"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:22"
+
+# Also: 184_2
+[[map]]
+name = "maps/158_2"
+tileset = "set_014"
+blocks = "map_blocks/040"
+cells = "map_layers/130"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:22"
+
+# Also: 170_1
+[[map]]
+name = "maps/159_1"
+tileset = "set_159"
+blocks = "map_blocks/001"
+cells = "map_layers/179"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+# Also: 170_2
+[[map]]
+name = "maps/159_2"
+tileset = "set_159"
+blocks = "map_blocks/002"
+cells = "map_layers/180"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+# Also: 161_1, 348_1
+[[map]]
+name = "maps/160_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/095"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+# Also: 161_2, 348_2
+[[map]]
+name = "maps/160_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/096"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+# Also: 163_1, 164_1, 165_1
+[[map]]
+name = "maps/162_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/093"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:36"
+
+# Also: 163_2, 164_2, 165_2
+[[map]]
+name = "maps/162_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/094"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/166_1"
+tileset = "set_166"
+blocks = "map_blocks/018"
+cells = "map_layers/196"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:23"
+
+[[map]]
+name = "maps/166_2"
+tileset = "set_166"
+blocks = "map_blocks/044"
+cells = "map_layers/197"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:23"
+
+# Also: 213_1
+[[map]]
+name = "maps/167_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/194"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:9"
+
+# Also: 213_2
+[[map]]
+name = "maps/167_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/195"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:9"
+
+[[map]]
+name = "maps/168_1"
+tileset = "set_113"
+blocks = "map_blocks/012"
+cells = "map_layers/163"
+attributes = "map_attributes/028"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:7"
+
+[[map]]
+name = "maps/168_2"
+tileset = "set_113"
+blocks = "map_blocks/012"
+cells = "map_layers/164"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:7"
+
+[[map]]
+name = "maps/169_1"
+tileset = "set_047"
+blocks = "map_blocks/005"
+cells = "map_layers/034"
+attributes = "map_attributes/004"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:3"
+
+[[map]]
+name = "maps/169_2"
+tileset = "set_047"
+blocks = "map_blocks/006"
+cells = "map_layers/035"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:3"
+
+[[map]]
+name = "maps/175_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/228"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:21"
+
+[[map]]
+name = "maps/175_2"
+tileset = "set_036"
+blocks = "map_blocks/046"
+cells = "map_layers/229"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:21"
+
+[[map]]
+name = "maps/176_1"
+tileset = "set_095"
+blocks = "map_blocks/018"
+cells = "map_layers/141"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:23"
+
+# Also: 318_1
+[[map]]
+name = "maps/177_1"
+tileset = "set_166"
+blocks = "map_blocks/018"
+cells = "map_layers/151"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:23"
+
+# Also: 318_2
+[[map]]
+name = "maps/177_2"
+tileset = "set_166"
+blocks = "map_blocks/044"
+cells = "map_layers/152"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:23"
+
+[[map]]
+name = "maps/178_1"
+tileset = "set_071"
+blocks = "map_blocks/018"
+cells = "map_layers/145"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:23"
+
+# Also: 374_2
+[[map]]
+name = "maps/178_2"
+tileset = "set_071"
+blocks = "map_blocks/037"
+cells = "map_layers/043"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+# Also: 180_1
+[[map]]
+name = "maps/179_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/263"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+# Also: 180_2
+[[map]]
+name = "maps/179_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/264"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+# Also: 302_1, 340_1, 341_1, 342_1
+[[map]]
+name = "maps/182_1"
+tileset = "set_182"
+blocks = "map_blocks/039"
+cells = "map_layers/005"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:1"
+
+# Also: 302_2, 340_2, 341_2, 342_2
+[[map]]
+name = "maps/182_2"
+tileset = "set_182"
+blocks = "map_blocks/040"
+cells = "map_layers/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:1"
+
+[[map]]
+name = "maps/185_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/213"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+[[map]]
+name = "maps/185_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/214"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:1"
+
+# Also: 397_1
+[[map]]
+name = "maps/186_1"
+tileset = "set_088"
+blocks = "map_blocks/016"
+cells = "map_layers/050"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+# Also: 397_2
+[[map]]
+name = "maps/186_2"
+tileset = "set_088"
+blocks = "map_blocks/017"
+cells = "map_layers/051"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/187_1"
+tileset = "set_091"
+blocks = "map_blocks/007"
+cells = "map_layers/192"
+attributes = "map_attributes/017"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:4"
+
+[[map]]
+name = "maps/187_2"
+tileset = "set_091"
+blocks = "map_blocks/008"
+cells = "map_layers/193"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:4"
+
+[[map]]
+name = "maps/188_1"
+tileset = "set_014"
+blocks = "map_blocks/039"
+cells = "map_layers/001"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:38"
+
+[[map]]
+name = "maps/188_2"
+tileset = "set_014"
+blocks = "map_blocks/040"
+cells = "map_layers/002"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:38"
+
+[[map]]
+name = "maps/189_1"
+tileset = "set_014"
+blocks = "map_blocks/039"
+cells = "map_layers/001"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:22"
+
+[[map]]
+name = "maps/189_2"
+tileset = "set_014"
+blocks = "map_blocks/040"
+cells = "map_layers/002"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:22"
+
+# Also: 192_1, 193_1, 194_1, 195_1, 196_1, 197_1
+[[map]]
+name = "maps/191_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/017"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:36"
+
+# Also: 192_2, 193_2, 194_2, 195_2, 196_2, 197_2
+[[map]]
+name = "maps/191_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/018"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/198_1"
+tileset = "set_198"
+blocks = "map_blocks/005"
+cells = "map_layers/121"
+attributes = "map_attributes/004"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:3"
+
+[[map]]
+name = "maps/198_2"
+tileset = "set_198"
+blocks = "map_blocks/006"
+cells = "map_layers/122"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:3"
+
+# Also: 201_1, 202_1, 203_1, 204_1, 206_1, 207_1, 208_1, 209_1, 289_1
+[[map]]
+name = "maps/200_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/123"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 201_2, 202_2, 203_2, 204_2, 206_2, 207_2, 208_2, 209_2, 289_2
+[[map]]
+name = "maps/200_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/124"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 276_1, 279_1, 280_1
+[[map]]
+name = "maps/212_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/243"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+# Also: 276_2, 279_2, 280_2
+[[map]]
+name = "maps/212_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/244"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/214_1"
+tileset = "set_095"
+blocks = "map_blocks/018"
+cells = "map_layers/141"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:47"
+
+[[map]]
+name = "maps/214_2"
+tileset = "set_095"
+blocks = "map_blocks/037"
+cells = "map_layers/043"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:47"
+
+[[map]]
+name = "maps/216_1"
+tileset = "set_130"
+blocks = "map_blocks/055"
+cells = "map_layers/249"
+attributes = "map_attributes/000"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:28"
+
+[[map]]
+name = "maps/217_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/137"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:22"
+
+[[map]]
+name = "maps/217_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/138"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:22"
+
+[[map]]
+name = "maps/219_1"
+tileset = "set_219"
+blocks = "map_blocks/033"
+cells = "map_layers/175"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/219_2"
+tileset = "set_219"
+blocks = "map_blocks/033"
+cells = "map_layers/176"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:18"
+
+[[map]]
+name = "maps/221_1"
+tileset = "set_221"
+blocks = "map_blocks/027"
+cells = "map_layers/083"
+attributes = "map_attributes/014"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:16"
+
+[[map]]
+name = "maps/221_2"
+tileset = "set_221"
+blocks = "map_blocks/028"
+cells = "map_layers/084"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:16"
+
+# Also: 226_1
+[[map]]
+name = "maps/225_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/117"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:20"
+
+# Also: 226_2
+[[map]]
+name = "maps/225_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/118"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:20"
+
+# Also: 233_1, 235_1, 239_1
+[[map]]
+name = "maps/231_1"
+tileset = "set_231"
+blocks = "map_blocks/071"
+cells = "map_layers/103"
+attributes = "map_attributes/029"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:11"
+
+# Also: 233_2, 235_2, 239_2
+[[map]]
+name = "maps/231_2"
+tileset = "set_231"
+blocks = "map_blocks/072"
+cells = "map_layers/104"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:11"
+
+# Also: 237_1, 238_1
+[[map]]
+name = "maps/232_1"
+tileset = "set_062"
+blocks = "map_blocks/010"
+cells = "map_layers/087"
+attributes = "map_attributes/005"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+# Also: 237_2, 238_2
+[[map]]
+name = "maps/232_2"
+tileset = "set_062"
+blocks = "map_blocks/011"
+cells = "map_layers/088"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:6"
+
+[[map]]
+name = "maps/234_1"
+tileset = "set_234"
+blocks = "map_blocks/071"
+cells = "map_layers/103"
+attributes = "map_attributes/029"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:39"
+
+[[map]]
+name = "maps/234_2"
+tileset = "set_234"
+blocks = "map_blocks/072"
+cells = "map_layers/104"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:39"
+
+[[map]]
+name = "maps/236_1"
+tileset = "set_236"
+blocks = "map_blocks/000"
+cells = "map_layers/232"
+attributes = "map_attributes/033"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:0"
+
+[[map]]
+name = "maps/236_2"
+tileset = "set_236"
+blocks = "map_blocks/042"
+cells = "map_layers/231"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:0"
+
+# Also: 242_1
+[[map]]
+name = "maps/240_1"
+tileset = "set_240"
+blocks = "map_blocks/029"
+cells = "map_layers/085"
+attributes = "map_attributes/027"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:17"
+
+# Also: 242_2
+[[map]]
+name = "maps/240_2"
+tileset = "set_240"
+blocks = "map_blocks/030"
+cells = "map_layers/086"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:17"
+
+# Also: 244_1
+[[map]]
+name = "maps/241_1"
+tileset = "set_241"
+blocks = "map_blocks/057"
+cells = "map_layers/203"
+attributes = "map_attributes/021"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:29"
+
+# Also: 244_2
+[[map]]
+name = "maps/241_2"
+tileset = "set_241"
+blocks = "map_blocks/059"
+cells = "map_layers/204"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:29"
+
+[[map]]
+name = "maps/243_1"
+tileset = "set_243"
+blocks = "map_blocks/057"
+cells = "map_layers/201"
+attributes = "map_attributes/021"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:29"
+
+[[map]]
+name = "maps/243_2"
+tileset = "set_243"
+blocks = "map_blocks/058"
+cells = "map_layers/202"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:29"
+
+# Also: 246_1, 247_1, 248_1, 249_1, 378_1, 379_1
+[[map]]
+name = "maps/245_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/133"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+# Also: 246_2, 247_2, 248_2, 249_2, 378_2, 379_2
+[[map]]
+name = "maps/245_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/134"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:10"
+
+# Also: 251_1, 252_1, 331_1
+[[map]]
+name = "maps/250_1"
+tileset = "set_250"
+blocks = "map_blocks/061"
+cells = "map_layers/030"
+attributes = "map_attributes/024"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:31"
+
+# Also: 251_2, 252_2, 331_2
+[[map]]
+name = "maps/250_2"
+tileset = "set_250"
+blocks = "map_blocks/062"
+cells = "map_layers/031"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:31"
+
+[[map]]
+name = "maps/253_1"
+tileset = "set_240"
+blocks = "map_blocks/029"
+cells = "map_layers/101"
+attributes = "map_attributes/027"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:17"
+
+[[map]]
+name = "maps/253_2"
+tileset = "set_240"
+blocks = "map_blocks/030"
+cells = "map_layers/102"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:17"
+
+# Also: 292_1
+[[map]]
+name = "maps/254_1"
+tileset = "set_254"
+blocks = "map_blocks/034"
+cells = "map_layers/315"
+attributes = "map_attributes/036"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:24"
+
+# Also: 292_2
+[[map]]
+name = "maps/254_2"
+tileset = "set_254"
+blocks = "map_blocks/067"
+cells = "map_layers/316"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:24"
+
+# Also: 291_1, 304_1, 335_1, 354_1
+[[map]]
+name = "maps/255_1"
+tileset = "set_255"
+blocks = "map_blocks/061"
+cells = "map_layers/315"
+attributes = "map_attributes/024"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:31"
+
+# Also: 291_2, 304_2, 335_2, 354_2
+[[map]]
+name = "maps/255_2"
+tileset = "set_255"
+blocks = "map_blocks/062"
+cells = "map_layers/316"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:31"
+
+# Also: 287_1, 293_1, 294_1, 295_1, 303_1, 338_1, 339_1
+[[map]]
+name = "maps/256_1"
+tileset = "set_256"
+blocks = "map_blocks/043"
+cells = "map_layers/310"
+attributes = "map_attributes/040"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:34"
+
+# Also: 287_2, 293_2, 294_2, 295_2, 303_2, 338_2, 339_2
+[[map]]
+name = "maps/256_2"
+tileset = "set_256"
+blocks = "map_blocks/041"
+cells = "map_layers/314"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:34"
+
+# Also: 329_1
+[[map]]
+name = "maps/257_1"
+tileset = "set_243"
+blocks = "map_blocks/057"
+cells = "map_layers/315"
+attributes = "map_attributes/021"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:29"
+
+# Also: 329_2
+[[map]]
+name = "maps/257_2"
+tileset = "set_243"
+blocks = "map_blocks/058"
+cells = "map_layers/316"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:29"
+
+[[map]]
+name = "maps/258_1"
+tileset = "set_243"
+blocks = "map_blocks/057"
+cells = "map_layers/340"
+attributes = "map_attributes/021"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:29"
+
+[[map]]
+name = "maps/258_2"
+tileset = "set_243"
+blocks = "map_blocks/058"
+cells = "map_layers/341"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:29"
+
+[[map]]
+name = "maps/259_1"
+tileset = "set_259"
+blocks = "map_blocks/041"
+cells = "map_layers/342"
+attributes = "map_attributes/041"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:34"
+
+[[map]]
+name = "maps/259_2"
+tileset = "set_259"
+blocks = "map_blocks/043"
+cells = "map_layers/343"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:34"
+
+[[map]]
+name = "maps/260_1"
+tileset = "set_243"
+blocks = "map_blocks/057"
+cells = "map_layers/344"
+attributes = "map_attributes/021"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:29"
+
+[[map]]
+name = "maps/260_2"
+tileset = "set_243"
+blocks = "map_blocks/058"
+cells = "map_layers/345"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:29"
+
+# Also: 334_1
+[[map]]
+name = "maps/261_1"
+tileset = "set_261"
+blocks = "map_blocks/043"
+cells = "map_layers/280"
+attributes = "map_attributes/040"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:34"
+
+# Also: 334_2
+[[map]]
+name = "maps/261_2"
+tileset = "set_261"
+blocks = "map_blocks/041"
+cells = "map_layers/297"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:34"
+
+[[map]]
+name = "maps/262_1"
+tileset = "set_262"
+blocks = "map_blocks/047"
+cells = "map_layers/161"
+attributes = "map_attributes/031"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/262_2"
+tileset = "set_262"
+blocks = "map_blocks/048"
+cells = "map_layers/162"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/263_1"
+tileset = "set_262"
+blocks = "map_blocks/047"
+cells = "map_layers/215"
+attributes = "map_attributes/031"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/263_2"
+tileset = "set_262"
+blocks = "map_blocks/048"
+cells = "map_layers/216"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/264_1"
+tileset = "set_264"
+blocks = "map_blocks/063"
+cells = "map_layers/115"
+attributes = "map_attributes/037"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/264_2"
+tileset = "set_264"
+blocks = "map_blocks/067"
+cells = "map_layers/116"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/265_1"
+tileset = "set_254"
+blocks = "map_blocks/047"
+cells = "map_layers/115"
+attributes = "map_attributes/031"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/265_2"
+tileset = "set_254"
+blocks = "map_blocks/048"
+cells = "map_layers/116"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/266_1"
+tileset = "set_262"
+blocks = "map_blocks/047"
+cells = "map_layers/256"
+attributes = "map_attributes/031"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:24"
+
+[[map]]
+name = "maps/266_2"
+tileset = "set_262"
+blocks = "map_blocks/048"
+cells = "map_layers/257"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:24"
+
+# Also: 268_1, 269_1, 270_1, 271_1, 272_1, 273_1, 352_1
+[[map]]
+name = "maps/267_1"
+tileset = "set_254"
+blocks = "map_blocks/034"
+cells = "map_layers/115"
+attributes = "map_attributes/036"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+# Also: 268_2, 269_2, 270_2, 271_2, 272_2, 273_2, 352_2
+[[map]]
+name = "maps/267_2"
+tileset = "set_254"
+blocks = "map_blocks/067"
+cells = "map_layers/116"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/274_1"
+tileset = "set_254"
+blocks = "map_blocks/034"
+cells = "map_layers/210"
+attributes = "map_attributes/036"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:24"
+
+[[map]]
+name = "maps/274_2"
+tileset = "set_254"
+blocks = "map_blocks/067"
+cells = "map_layers/211"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:24"
+
+[[map]]
+name = "maps/275_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/278"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:32"
+
+[[map]]
+name = "maps/275_2"
+tileset = "set_036"
+blocks = "map_blocks/064"
+cells = "map_layers/279"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:32"
+
+[[map]]
+name = "maps/277_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/069"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/277_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/070"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/278_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/142"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:9"
+
+[[map]]
+name = "maps/278_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/146"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:9"
+
+# Also: 282_1, 283_1
+[[map]]
+name = "maps/281_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/040"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:21"
+
+# Also: 282_2, 283_2
+[[map]]
+name = "maps/281_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/041"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:21"
+
+[[map]]
+name = "maps/284_1"
+tileset = "set_284"
+blocks = "map_blocks/021"
+cells = "map_layers/056"
+attributes = "map_attributes/030"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:3"
+
+[[map]]
+name = "maps/284_2"
+tileset = "set_284"
+blocks = "map_blocks/022"
+cells = "map_layers/057"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:3"
+
+[[map]]
+name = "maps/290_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/111"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/290_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/112"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 410_1
+[[map]]
+name = "maps/296_1"
+tileset = "set_262"
+blocks = "map_blocks/047"
+cells = "map_layers/334"
+attributes = "map_attributes/031"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+# Also: 410_2
+[[map]]
+name = "maps/296_2"
+tileset = "set_262"
+blocks = "map_blocks/048"
+cells = "map_layers/335"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/297_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/181"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/297_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/182"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+# Also: 299_1, 300_1
+[[map]]
+name = "maps/298_1"
+tileset = "set_298"
+blocks = "map_blocks/073"
+cells = "map_layers/237"
+attributes = "map_attributes/032"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:40"
+
+# Also: 299_2, 300_2
+[[map]]
+name = "maps/298_2"
+tileset = "set_298"
+blocks = "map_blocks/074"
+cells = "map_layers/238"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:40"
+
+[[map]]
+name = "maps/301_1"
+tileset = "set_298"
+blocks = "map_blocks/073"
+cells = "map_layers/276"
+attributes = "map_attributes/032"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:46"
+
+[[map]]
+name = "maps/301_2"
+tileset = "set_298"
+blocks = "map_blocks/074"
+cells = "map_layers/281"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:46"
+
+[[map]]
+name = "maps/305_1"
+tileset = "set_284"
+blocks = "map_blocks/021"
+cells = "map_layers/233"
+attributes = "map_attributes/030"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:41"
+
+[[map]]
+name = "maps/305_2"
+tileset = "set_284"
+blocks = "map_blocks/022"
+cells = "map_layers/234"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:41"
+
+[[map]]
+name = "maps/306_1"
+tileset = "set_284"
+blocks = "map_blocks/021"
+cells = "map_layers/233"
+attributes = "map_attributes/030"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:3"
+
+[[map]]
+name = "maps/306_2"
+tileset = "set_284"
+blocks = "map_blocks/022"
+cells = "map_layers/234"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:3"
+
+# Also: 308_1, 309_1, 310_1
+[[map]]
+name = "maps/307_1"
+tileset = "set_088"
+blocks = "map_blocks/016"
+cells = "map_layers/123"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 308_2, 309_2, 310_2
+[[map]]
+name = "maps/307_2"
+tileset = "set_088"
+blocks = "map_blocks/017"
+cells = "map_layers/124"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/311_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/095"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/311_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/096"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/312_1"
+tileset = "set_088"
+blocks = "map_blocks/016"
+cells = "map_layers/095"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/312_2"
+tileset = "set_088"
+blocks = "map_blocks/017"
+cells = "map_layers/096"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 314_1
+[[map]]
+name = "maps/313_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/283"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:32"
+
+# Also: 314_2
+[[map]]
+name = "maps/313_2"
+tileset = "set_036"
+blocks = "map_blocks/064"
+cells = "map_layers/284"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:32"
+
+# Also: 316_1
+[[map]]
+name = "maps/315_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/058"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+# Also: 316_2
+[[map]]
+name = "maps/315_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/059"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/317_1"
+tileset = "set_317"
+blocks = "map_blocks/054"
+cells = "map_layers/191"
+attributes = "map_attributes/039"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:27"
+
+[[map]]
+name = "maps/317_2"
+tileset = "set_317"
+blocks = "map_blocks/054"
+cells = "map_layers/326"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:27"
+
+[[map]]
+name = "maps/319_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/127"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:21"
+
+[[map]]
+name = "maps/319_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/128"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:21"
+
+[[map]]
+name = "maps/320_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/144"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:21"
+
+[[map]]
+name = "maps/320_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/110"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:21"
+
+[[map]]
+name = "maps/321_1"
+tileset = "set_003"
+blocks = "map_blocks/025"
+cells = "map_layers/132"
+attributes = "map_attributes/019"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/321_2"
+tileset = "set_003"
+blocks = "map_blocks/026"
+cells = "map_layers/261"
+layout = "planes"
+width = 32
+height = 16
+palette = "maps:15"
+
+[[map]]
+name = "maps/323_1"
+tileset = "set_284"
+blocks = "map_blocks/021"
+cells = "map_layers/013"
+attributes = "map_attributes/030"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:3"
+
+[[map]]
+name = "maps/323_2"
+tileset = "set_284"
+blocks = "map_blocks/022"
+cells = "map_layers/014"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:3"
+
+[[map]]
+name = "maps/324_1"
+tileset = "set_284"
+blocks = "map_blocks/021"
+cells = "map_layers/013"
+attributes = "map_attributes/030"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:41"
+
+[[map]]
+name = "maps/324_2"
+tileset = "set_284"
+blocks = "map_blocks/022"
+cells = "map_layers/014"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:41"
+
+# Also: 326_1, 327_1, 328_1, 330_1
+[[map]]
+name = "maps/325_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/050"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+# Also: 326_2, 327_2, 328_2, 330_2
+[[map]]
+name = "maps/325_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/051"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:10"
+
+[[map]]
+name = "maps/332_1"
+tileset = "set_091"
+blocks = "map_blocks/007"
+cells = "map_layers/015"
+attributes = "map_attributes/017"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:4"
+
+[[map]]
+name = "maps/332_2"
+tileset = "set_091"
+blocks = "map_blocks/008"
+cells = "map_layers/016"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:4"
+
+[[map]]
+name = "maps/333_1"
+tileset = "set_262"
+blocks = "map_blocks/047"
+cells = "map_layers/322"
+attributes = "map_attributes/031"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:24"
+
+[[map]]
+name = "maps/333_2"
+tileset = "set_262"
+blocks = "map_blocks/048"
+cells = "map_layers/323"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:24"
+
+[[map]]
+name = "maps/336_1"
+tileset = "set_336"
+blocks = "map_blocks/041"
+cells = "map_layers/299"
+attributes = "map_attributes/040"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:34"
+
+[[map]]
+name = "maps/336_2"
+tileset = "set_336"
+blocks = "map_blocks/068"
+cells = "map_layers/321"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:34"
+
+[[map]]
+name = "maps/337_1"
+tileset = "set_337"
+blocks = "map_blocks/057"
+cells = "map_layers/303"
+attributes = "map_attributes/021"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:29"
+
+[[map]]
+name = "maps/337_2"
+tileset = "set_337"
+blocks = "map_blocks/058"
+cells = "map_layers/304"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:29"
+
+[[map]]
+name = "maps/343_1"
+tileset = "set_014"
+blocks = "map_blocks/039"
+cells = "map_layers/005"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:38"
+
+[[map]]
+name = "maps/343_2"
+tileset = "set_014"
+blocks = "map_blocks/040"
+cells = "map_layers/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:38"
+
+[[map]]
+name = "maps/344_1"
+tileset = "set_182"
+blocks = "map_blocks/039"
+cells = "map_layers/005"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:22"
+
+[[map]]
+name = "maps/344_2"
+tileset = "set_182"
+blocks = "map_blocks/040"
+cells = "map_layers/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:22"
+
+# Also: 346_1, 347_1, 349_1
+[[map]]
+name = "maps/345_1"
+tileset = "set_088"
+blocks = "map_blocks/016"
+cells = "map_layers/095"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+# Also: 346_2, 347_2, 349_2
+[[map]]
+name = "maps/345_2"
+tileset = "set_088"
+blocks = "map_blocks/017"
+cells = "map_layers/096"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/350_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/111"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/350_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/112"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:36"
+
+[[map]]
+name = "maps/351_1"
+tileset = "set_351"
+blocks = "map_blocks/070"
+cells = "map_layers/078"
+attributes = "map_attributes/034"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:35"
+
+[[map]]
+name = "maps/351_2"
+tileset = "set_351"
+blocks = "map_blocks/070"
+cells = "map_layers/178"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:35"
+
+[[map]]
+name = "maps/353_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/278"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/353_2"
+tileset = "set_036"
+blocks = "map_blocks/046"
+cells = "map_layers/279"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/355_1"
+tileset = "set_355"
+blocks = "map_blocks/034"
+cells = "map_layers/315"
+attributes = "map_attributes/036"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/355_2"
+tileset = "set_355"
+blocks = "map_blocks/067"
+cells = "map_layers/316"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:24"
+
+[[map]]
+name = "maps/356_1"
+tileset = "set_356"
+blocks = "map_blocks/041"
+cells = "map_layers/299"
+attributes = "map_attributes/041"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:43"
+
+[[map]]
+name = "maps/356_2"
+tileset = "set_356"
+blocks = "map_blocks/068"
+cells = "map_layers/300"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:43"
+
+[[map]]
+name = "maps/357_1"
+tileset = "set_259"
+blocks = "map_blocks/041"
+cells = "map_layers/299"
+attributes = "map_attributes/041"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:34"
+
+[[map]]
+name = "maps/357_2"
+tileset = "set_259"
+blocks = "map_blocks/043"
+cells = "map_layers/325"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:34"
+
+[[map]]
+name = "maps/358_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/311"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:5"
+
+[[map]]
+name = "maps/358_2"
+tileset = "set_036"
+blocks = "map_blocks/046"
+cells = "map_layers/312"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:5"
+
+# Also: 360_1, 361_1, 363_1
+[[map]]
+name = "maps/359_1"
+tileset = "set_221"
+blocks = "map_blocks/027"
+cells = "map_layers/251"
+attributes = "map_attributes/014"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:42"
+
+# Also: 360_2, 361_2, 363_2
+[[map]]
+name = "maps/359_2"
+tileset = "set_221"
+blocks = "map_blocks/028"
+cells = "map_layers/252"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:42"
+
+[[map]]
+name = "maps/362_1"
+tileset = "set_221"
+blocks = "map_blocks/027"
+cells = "map_layers/074"
+attributes = "map_attributes/014"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:42"
+
+[[map]]
+name = "maps/362_2"
+tileset = "set_221"
+blocks = "map_blocks/028"
+cells = "map_layers/077"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:42"
+
+[[map]]
+name = "maps/364_1"
+tileset = "set_221"
+blocks = "map_blocks/027"
+cells = "map_layers/253"
+attributes = "map_attributes/014"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:42"
+
+[[map]]
+name = "maps/364_2"
+tileset = "set_221"
+blocks = "map_blocks/028"
+cells = "map_layers/272"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:42"
+
+# Also: 367_1, 368_1, 369_1, 370_1
+[[map]]
+name = "maps/365_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/273"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:20"
+
+# Also: 367_2, 368_2, 369_2, 370_2
+[[map]]
+name = "maps/365_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/286"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:20"
+
+[[map]]
+name = "maps/366_1"
+tileset = "set_015"
+blocks = "map_blocks/016"
+cells = "map_layers/287"
+attributes = "map_attributes/007"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:20"
+
+[[map]]
+name = "maps/366_2"
+tileset = "set_015"
+blocks = "map_blocks/017"
+cells = "map_layers/288"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:20"
+
+[[map]]
+name = "maps/371_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/149"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/371_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/150"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/372_1"
+tileset = "set_098"
+blocks = "map_blocks/018"
+cells = "map_layers/149"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+[[map]]
+name = "maps/372_2"
+tileset = "set_098"
+blocks = "map_blocks/044"
+cells = "map_layers/150"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+[[map]]
+name = "maps/373_1"
+tileset = "set_373"
+blocks = "map_blocks/018"
+cells = "map_layers/139"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+[[map]]
+name = "maps/373_2"
+tileset = "set_373"
+blocks = "map_blocks/042"
+cells = "map_layers/173"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+[[map]]
+name = "maps/374_1"
+tileset = "set_071"
+blocks = "map_blocks/018"
+cells = "map_layers/143"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:23"
+
+[[map]]
+name = "maps/375_1"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/240"
+attributes = "map_attributes/016"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+[[map]]
+name = "maps/375_2"
+tileset = "set_100"
+blocks = "map_blocks/015"
+cells = "map_layers/241"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:9"
+
+# Also: 393_1, 394_1
+[[map]]
+name = "maps/376_1"
+tileset = "set_376"
+blocks = "map_blocks/035"
+cells = "map_layers/099"
+attributes = "map_attributes/015"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:19"
+
+# Also: 380_2, 394_2
+[[map]]
+name = "maps/376_2"
+tileset = "set_376"
+blocks = "map_blocks/036"
+cells = "map_layers/100"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:19"
+
+[[map]]
+name = "maps/377_1"
+tileset = "set_240"
+blocks = "map_blocks/029"
+cells = "map_layers/135"
+attributes = "map_attributes/027"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:17"
+
+[[map]]
+name = "maps/377_2"
+tileset = "set_240"
+blocks = "map_blocks/030"
+cells = "map_layers/136"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:17"
+
+[[map]]
+name = "maps/381_2"
+tileset = "set_095"
+blocks = "map_blocks/018"
+cells = "map_layers/042"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:23"
+
+# Also: 383_1
+[[map]]
+name = "maps/382_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/038"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:5"
+
+# Also: 383_2
+[[map]]
+name = "maps/382_2"
+tileset = "set_036"
+blocks = "map_blocks/064"
+cells = "map_layers/039"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:5"
+
+# Also: 385_1, 386_1, 387_1, 388_1
+[[map]]
+name = "maps/384_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/038"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:32"
+
+# Also: 385_2, 386_2, 387_2, 388_2
+[[map]]
+name = "maps/384_2"
+tileset = "set_036"
+blocks = "map_blocks/064"
+cells = "map_layers/039"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:32"
+
+[[map]]
+name = "maps/389_1"
+tileset = "set_389"
+blocks = "map_blocks/001"
+cells = "map_layers/254"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:1"
+
+[[map]]
+name = "maps/389_2"
+tileset = "set_389"
+blocks = "map_blocks/002"
+cells = "map_layers/255"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:1"
+
+[[map]]
+name = "maps/390_1"
+tileset = "set_113"
+blocks = "map_blocks/012"
+cells = "map_layers/036"
+attributes = "map_attributes/028"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:7"
+
+[[map]]
+name = "maps/390_2"
+tileset = "set_113"
+blocks = "map_blocks/012"
+cells = "map_layers/037"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:7"
+
+[[map]]
+name = "maps/391_1"
+tileset = "set_391"
+blocks = "map_blocks/065"
+cells = "map_layers/217"
+attributes = "map_attributes/035"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:33"
+
+[[map]]
+name = "maps/391_2"
+tileset = "set_391"
+blocks = "map_blocks/066"
+cells = "map_layers/218"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:33"
+
+[[map]]
+name = "maps/392_1"
+tileset = "set_047"
+blocks = "map_blocks/005"
+cells = "map_layers/121"
+attributes = "map_attributes/004"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:3"
+
+[[map]]
+name = "maps/392_2"
+tileset = "set_047"
+blocks = "map_blocks/006"
+cells = "map_layers/122"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:3"
+
+[[map]]
+name = "maps/395_1"
+tileset = "set_182"
+blocks = "map_blocks/001"
+cells = "map_layers/254"
+attributes = "map_attributes/009"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:38"
+
+[[map]]
+name = "maps/395_2"
+tileset = "set_182"
+blocks = "map_blocks/002"
+cells = "map_layers/255"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:38"
+
+[[map]]
+name = "maps/396_1"
+tileset = "set_182"
+blocks = "map_blocks/039"
+cells = "map_layers/208"
+attributes = "map_attributes/011"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/396_2"
+tileset = "set_182"
+blocks = "map_blocks/040"
+cells = "map_layers/209"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+# Also: 400_1, 403_1
+[[map]]
+name = "maps/398_1"
+tileset = "set_398"
+blocks = "map_blocks/060"
+cells = "map_layers/205"
+attributes = "map_attributes/038"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:30"
+
+# Also: 400_2, 403_2
+[[map]]
+name = "maps/398_2"
+tileset = "set_398"
+blocks = "map_blocks/060"
+cells = "map_layers/206"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:30"
+
+[[map]]
+name = "maps/399_1"
+tileset = "set_399"
+blocks = "map_blocks/044"
+cells = "map_layers/048"
+attributes = "map_attributes/012"
+layout = "planes"
+width = 16
+height = 32
+palette = "maps:44"
+
+[[map]]
+name = "maps/399_2"
+tileset = "set_399"
+blocks = "map_blocks/044"
+cells = "map_layers/049"
+layout = "planes"
+width = 16
+height = 64
+palette = "maps:44"
+
+# Also: 402_1
+[[map]]
+name = "maps/401_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/266"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+# Also: 402_2
+[[map]]
+name = "maps/401_2"
+tileset = "set_036"
+blocks = "map_blocks/064"
+cells = "map_layers/267"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:5"
+
+[[map]]
+name = "maps/404_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/289"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:5"
+
+[[map]]
+name = "maps/404_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/290"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:5"
+
+[[map]]
+name = "maps/405_1"
+tileset = "set_036"
+blocks = "map_blocks/009"
+cells = "map_layers/291"
+attributes = "map_attributes/006"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:5"
+
+[[map]]
+name = "maps/405_2"
+tileset = "set_036"
+blocks = "map_blocks/038"
+cells = "map_layers/292"
+layout = "planes"
+width = 32
+height = 32
+palette = "maps:5"
+
+# Also: 408_1
+[[map]]
+name = "maps/406_1"
+tileset = "set_062"
+blocks = "map_blocks/031"
+cells = "map_layers/268"
+attributes = "map_attributes/010"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:6"
+
+# Also: 408_2
+[[map]]
+name = "maps/406_2"
+tileset = "set_062"
+blocks = "map_blocks/032"
+cells = "map_layers/269"
+layout = "planes"
+width = 64
+height = 64
+palette = "maps:6"
+
+[[map]]
+name = "maps/407_1"
+tileset = "set_120"
+blocks = "map_blocks/003"
+cells = "map_layers/270"
+attributes = "map_attributes/002"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:2"
+
+[[map]]
+name = "maps/407_2"
+tileset = "set_120"
+blocks = "map_blocks/004"
+cells = "map_layers/271"
+layout = "planes"
+width = 32
+height = 64
+palette = "maps:2"
+
+[[map]]
+name = "maps/409_1"
+tileset = "set_262"
+blocks = "map_blocks/047"
+cells = "map_layers/332"
+attributes = "map_attributes/031"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:24"
+
+[[map]]
+name = "maps/409_2"
+tileset = "set_262"
+blocks = "map_blocks/048"
+cells = "map_layers/333"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:24"
+
+[[map]]
+name = "maps/411_1"
+tileset = "set_256"
+blocks = "map_blocks/043"
+cells = "map_layers/315"
+attributes = "map_attributes/040"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:34"
+
+[[map]]
+name = "maps/411_2"
+tileset = "set_256"
+blocks = "map_blocks/041"
+cells = "map_layers/316"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:34"
+
+[[map]]
+name = "maps/412_1"
+tileset = "set_255"
+blocks = "map_blocks/061"
+cells = "map_layers/095"
+attributes = "map_attributes/024"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:31"
+
+[[map]]
+name = "maps/412_2"
+tileset = "set_255"
+blocks = "map_blocks/062"
+cells = "map_layers/096"
+layout = "planes"
+width = 128
+height = 64
+palette = "maps:31"
+
+[[map]]
+name = "maps/413_1"
+tileset = "set_057"
+blocks = "map_blocks/010"
+cells = "map_layers/274"
+attributes = "map_attributes/005"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:6"
+
+[[map]]
+name = "maps/413_2"
+tileset = "set_057"
+blocks = "map_blocks/011"
+cells = "map_layers/275"
+layout = "planes"
+width = 64
+height = 32
+palette = "maps:6"
+
+[[map]]
+name = "maps/414_1"
+tileset = "set_014"
+blocks = "map_blocks/001"
+cells = "map_layers/272"
+attributes = "map_attributes/003"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+[[map]]
+name = "maps/414_2"
+tileset = "set_014"
+blocks = "map_blocks/002"
+cells = "map_layers/273"
+layout = "planes"
+width = 16
+height = 16
+palette = "maps:22"
+
+# ---------------------------- battle scenes ------------------------------
+#
+# maps/battle_05_1.png is the first of the two screens of scene 5.
+
+[[tileset]]
+name = "battle_00"
+tiles = [
+	"0:battle_tiles/018", "128:battle_tiles/019",
+	"896:battle_tiles/020",
+]
+
+[[tileset]]
+name = "battle_01"
+tiles = [
+	"0:map_tiles/065", "896:battle_tiles/025",
+]
+
+[[tileset]]
+name = "battle_02"
+tiles = [
+	"0:battle_tiles/024", "128:battle_tiles/029",
+]
+
+[[tileset]]
+name = "battle_04"
+tiles = [
+	"0:map_tiles/025", "232:map_tiles/026",
+	"896:battle_tiles/047",
+]
+
+[[tileset]]
+name = "battle_05"
+tiles = [
+	"0:battle_tiles/018", "128:battle_tiles/020",
+	"896:battle_tiles/027",
+]
+
+[[tileset]]
+name = "battle_06"
+tiles = [
+	"0:battle_tiles/018", "128:battle_tiles/020",
+	"896:battle_tiles/028",
+]
+
+[[tileset]]
+name = "battle_07"
+tiles = [
+	"0:map_tiles/062", "124:map_tiles/063",
+	"128:map_tiles/079", "245:map_tiles/080",
+]
+
+[[tileset]]
+name = "battle_08"
+tiles = [
+	"896:battle_tiles/001",
+]
+
+[[tileset]]
+name = "battle_09"
+tiles = [
+	"0:map_tiles/014", "253:map_tiles/015",
+	"896:battle_tiles/009",
+]
+
+[[tileset]]
+name = "battle_11"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"896:battle_tiles/003",
+]
+
+[[tileset]]
+name = "battle_12"
+tiles = [
+	"0:map_tiles/023", "896:battle_tiles/004",
+]
+
+[[tileset]]
+name = "battle_13"
+tiles = [
+	"0:map_tiles/020", "246:map_tiles/021",
+	"896:battle_tiles/005",
+]
+
+[[tileset]]
+name = "battle_14"
+tiles = [
+	"0:map_tiles/021", "222:map_tiles/022",
+	"896:battle_tiles/006",
+]
+
+[[tileset]]
+name = "battle_15"
+tiles = [
+	"0:map_tiles/040", "114:map_tiles/041",
+	"128:map_tiles/074", "896:battle_tiles/007",
+]
+
+[[tileset]]
+name = "battle_16"
+tiles = [
+	"0:map_tiles/042", "189:map_tiles/043",
+	"896:battle_tiles/008",
+]
+
+[[tileset]]
+name = "battle_20"
+tiles = [
+	"0:map_tiles/072", "896:battle_tiles/030",
+]
+
+[[tileset]]
+name = "battle_21"
+tiles = [
+	"0:map_tiles/048", "253:map_tiles/049",
+	"896:battle_tiles/031",
+]
+
+[[tileset]]
+name = "battle_22"
+tiles = [
+	"0:map_tiles/035", "896:battle_tiles/032",
+]
+
+[[tileset]]
+name = "battle_23"
+tiles = [
+	"0:map_tiles/073", "896:battle_tiles/033",
+]
+
+[[tileset]]
+name = "battle_24"
+tiles = [
+	"0:map_tiles/073", "896:battle_tiles/034",
+]
+
+[[tileset]]
+name = "battle_25"
+tiles = [
+	"0:map_tiles/037", "896:battle_tiles/035",
+]
+
+[[tileset]]
+name = "battle_26"
+tiles = [
+	"0:battle_tiles/036",
+]
+
+[[tileset]]
+name = "battle_27"
+tiles = [
+	"0:map_tiles/054", "203:map_tiles/055",
+	"896:battle_tiles/037",
+]
+
+[[tileset]]
+name = "battle_28"
+tiles = [
+	"0:battle_tiles/020", "128:battle_tiles/022",
+]
+
+[[tileset]]
+name = "battle_31"
+tiles = [
+	"0:battle_tiles/060", "128:battle_tiles/000",
+	"896:battle_tiles/000",
+]
+
+[[tileset]]
+name = "battle_34"
+tiles = [
+	"0:map_tiles/075", "243:map_tiles/076",
+	"896:battle_tiles/052",
+]
+
+[[tileset]]
+name = "battle_35"
+tiles = [
+	"0:map_tiles/028", "252:map_tiles/029",
+	"896:battle_tiles/050",
+]
+
+[[tileset]]
+name = "battle_36"
+tiles = [
+	"0:map_tiles/043", "252:map_tiles/044",
+	"896:battle_tiles/054",
+]
+
+[[tileset]]
+name = "battle_37"
+tiles = [
+	"0:map_tiles/062", "124:map_tiles/063",
+	"128:map_tiles/079", "245:map_tiles/080",
+	"896:battle_tiles/057",
+]
+
+[[tileset]]
+name = "battle_38"
+tiles = [
+	"0:map_tiles/046", "123:map_tiles/047",
+	"128:map_tiles/081", "896:battle_tiles/059",
+]
+
+[[tileset]]
+name = "battle_39"
+tiles = [
+	"0:map_tiles/000", "254:map_tiles/001",
+	"896:battle_tiles/038",
+]
+
+[[tileset]]
+name = "battle_44"
+tiles = [
+	"0:map_tiles/057", "124:map_tiles/058",
+	"128:battle_tiles/070", "896:battle_tiles/000",
+]
+
+[[tileset]]
+name = "battle_45"
+tiles = [
+	"0:map_tiles/043", "252:map_tiles/044",
+	"896:battle_tiles/069",
+]
+
+[[tileset]]
+name = "battle_46"
+tiles = [
+	"0:map_tiles/049", "104:map_tiles/050",
+	"128:battle_tiles/074", "896:battle_tiles/000",
+]
+
+[[tileset]]
+name = "battle_49"
+tiles = [
+	"0:battle_tiles/000", "128:battle_tiles/001",
+	"896:battle_tiles/002",
+]
+
+[[tileset]]
+name = "battle_50"
+tiles = [
+	"0:map_tiles/038", "254:map_tiles/039",
+	"896:map_tiles/039", "1014:map_tiles/040",
+]
+
+[[tileset]]
+name = "battle_51"
+tiles = [
+	"0:battle_tiles/061", "128:battle_tiles/062",
+]
+
+[[tileset]]
+name = "battle_52"
+tiles = [
+	"0:battle_tiles/063", "128:battle_tiles/064",
+]
+
+[[tileset]]
+name = "battle_53"
+tiles = [
+	"0:battle_tiles/065", "128:battle_tiles/066",
+]
+
+[[tileset]]
+name = "battle_54"
+tiles = [
+	"0:battle_tiles/067", "128:battle_tiles/068",
+]
+
+[[tileset]]
+name = "battle_55"
+tiles = [
+	"0:battle_tiles/045", "128:battle_tiles/036",
+]
+
+# Also: 0_2
+[[map]]
+name = "maps/battle_00_1"
+tileset = "battle_00"
+cells = "battle_maps/000"
+width = 32
+height = 32
+palette = "battle:0"
+first_row = 5
+
+# Also: 1_2
+[[map]]
+name = "maps/battle_01_1"
+tileset = "battle_01"
+cells = "battle_maps/012"
+width = 32
+height = 32
+palette = "battle:49"
+first_row = 5
+
+# Also: 2_2
+[[map]]
+name = "maps/battle_02_1"
+tileset = "battle_02"
+cells = "battle_maps/011"
+width = 32
+height = 32
+palette = "battle:11"
+first_row = 5
+
+# Also: 3_2
+[[map]]
+name = "maps/battle_03_1"
+tileset = "battle_01"
+cells = "battle_maps/012"
+width = 32
+height = 32
+palette = "battle:12"
+first_row = 5
+
+# Also: 4_2
+[[map]]
+name = "maps/battle_04_1"
+tileset = "battle_04"
+cells = "battle_maps/033"
+width = 32
+height = 32
+palette = "battle:35"
+first_row = 5
+
+# Also: 5_2
+[[map]]
+name = "maps/battle_05_1"
+tileset = "battle_05"
+cells = "battle_maps/013"
+width = 32
+height = 32
+palette = "battle:13"
+first_row = 5
+
+# Also: 6_2
+[[map]]
+name = "maps/battle_06_1"
+tileset = "battle_06"
+cells = "battle_maps/014"
+width = 32
+height = 32
+palette = "battle:14"
+first_row = 5
+
+# Also: 7_2
+[[map]]
+name = "maps/battle_07_1"
+tileset = "battle_07"
+cells = "battle_maps/031"
+width = 32
+height = 32
+palette = "battle:38"
+first_row = 5
+
+# Also: 8_2
+[[map]]
+name = "maps/battle_08_1"
+tileset = "battle_08"
+cells = "battle_maps/001"
+width = 32
+height = 32
+palette = "battle:1"
+first_row = 5
+
+# Also: 9_2
+[[map]]
+name = "maps/battle_09_1"
+tileset = "battle_09"
+cells = "battle_maps/002"
+width = 32
+height = 32
+palette = "battle:2"
+first_row = 5
+
+# Also: 10_2
+[[map]]
+name = "maps/battle_10_1"
+tileset = "battle_09"
+cells = "battle_maps/003"
+width = 32
+height = 32
+palette = "battle:3"
+first_row = 5
+
+# Also: 11_2
+[[map]]
+name = "maps/battle_11_1"
+tileset = "battle_11"
+cells = "battle_maps/004"
+width = 32
+height = 32
+palette = "battle:4"
+first_row = 5
+
+# Also: 12_2
+[[map]]
+name = "maps/battle_12_1"
+tileset = "battle_12"
+cells = "battle_maps/005"
+width = 32
+height = 32
+palette = "battle:5"
+first_row = 5
+
+# Also: 13_2
+[[map]]
+name = "maps/battle_13_1"
+tileset = "battle_13"
+cells = "battle_maps/006"
+width = 32
+height = 32
+palette = "battle:6"
+first_row = 5
+
+# Also: 14_2
+[[map]]
+name = "maps/battle_14_1"
+tileset = "battle_14"
+cells = "battle_maps/007"
+width = 32
+height = 32
+palette = "battle:7"
+first_row = 5
+
+# Also: 15_2
+[[map]]
+name = "maps/battle_15_1"
+tileset = "battle_15"
+cells = "battle_maps/008"
+width = 32
+height = 32
+palette = "battle:8"
+first_row = 5
+
+# Also: 16_2
+[[map]]
+name = "maps/battle_16_1"
+tileset = "battle_16"
+cells = "battle_maps/009"
+width = 32
+height = 32
+palette = "battle:9"
+first_row = 5
+
+# Also: 17_2
+[[map]]
+name = "maps/battle_17_1"
+tileset = "battle_09"
+cells = "battle_maps/003"
+width = 32
+height = 32
+palette = "battle:2"
+first_row = 5
+
+# Also: 18_2
+[[map]]
+name = "maps/battle_18_1"
+tileset = "battle_00"
+cells = "battle_maps/015"
+width = 32
+height = 32
+palette = "battle:15"
+first_row = 5
+
+# Also: 19_2
+[[map]]
+name = "maps/battle_19_1"
+tileset = "battle_08"
+cells = "battle_maps/016"
+width = 32
+height = 32
+palette = "battle:16"
+first_row = 5
+
+# Also: 20_2
+[[map]]
+name = "maps/battle_20_1"
+tileset = "battle_20"
+cells = "battle_maps/017"
+width = 32
+height = 32
+palette = "battle:17"
+first_row = 5
+
+# Also: 21_2
+[[map]]
+name = "maps/battle_21_1"
+tileset = "battle_21"
+cells = "battle_maps/018"
+width = 32
+height = 32
+palette = "battle:18"
+first_row = 5
+
+# Also: 22_2
+[[map]]
+name = "maps/battle_22_1"
+tileset = "battle_22"
+cells = "battle_maps/019"
+width = 32
+height = 32
+palette = "battle:19"
+first_row = 5
+
+# Also: 23_2
+[[map]]
+name = "maps/battle_23_1"
+tileset = "battle_23"
+cells = "battle_maps/020"
+width = 32
+height = 32
+palette = "battle:20"
+first_row = 5
+
+# Also: 24_2
+[[map]]
+name = "maps/battle_24_1"
+tileset = "battle_24"
+cells = "battle_maps/021"
+width = 32
+height = 32
+palette = "battle:21"
+first_row = 5
+
+# Also: 25_2
+[[map]]
+name = "maps/battle_25_1"
+tileset = "battle_25"
+cells = "battle_maps/022"
+width = 32
+height = 32
+palette = "battle:22"
+first_row = 5
+
+# Also: 26_2
+[[map]]
+name = "maps/battle_26_1"
+tileset = "battle_26"
+cells = "battle_maps/023"
+width = 32
+height = 32
+palette = "battle:23"
+first_row = 5
+
+# Also: 27_2
+[[map]]
+name = "maps/battle_27_1"
+tileset = "battle_27"
+cells = "battle_maps/024"
+width = 32
+height = 32
+palette = "battle:24"
+first_row = 5
+
+# Also: 28_2
+[[map]]
+name = "maps/battle_28_1"
+tileset = "battle_28"
+cells = "battle_maps/025"
+width = 32
+height = 32
+palette = "battle:25"
+first_row = 5
+
+# Also: 29_2
+[[map]]
+name = "maps/battle_29_1"
+tileset = "battle_27"
+cells = "battle_maps/036"
+width = 32
+height = 32
+palette = "battle:24"
+first_row = 5
+
+# Also: 30_2
+[[map]]
+name = "maps/battle_30_1"
+tileset = "battle_08"
+cells = "battle_maps/027"
+width = 32
+height = 32
+palette = "battle:27"
+first_row = 5
+
+# Also: 31_2
+[[map]]
+name = "maps/battle_31_1"
+tileset = "battle_31"
+cells = "battle_maps/028"
+width = 32
+height = 32
+palette = "battle:28"
+first_row = 5
+
+# Also: 32_2
+[[map]]
+name = "maps/battle_32_1"
+tileset = "battle_04"
+cells = "battle_maps/029"
+width = 32
+height = 32
+palette = "battle:43"
+first_row = 5
+
+# Also: 33_2
+[[map]]
+name = "maps/battle_33_1"
+tileset = "battle_01"
+cells = "battle_maps/030"
+width = 32
+height = 32
+palette = "battle:30"
+first_row = 5
+
+# Also: 34_2
+[[map]]
+name = "maps/battle_34_1"
+tileset = "battle_34"
+cells = "battle_maps/026"
+width = 32
+height = 32
+palette = "battle:26"
+first_row = 5
+
+# Also: 35_2
+[[map]]
+name = "maps/battle_35_1"
+tileset = "battle_35"
+cells = "battle_maps/035"
+width = 32
+height = 32
+palette = "battle:36"
+first_row = 5
+
+# Also: 36_2
+[[map]]
+name = "maps/battle_36_1"
+tileset = "battle_36"
+cells = "battle_maps/037"
+width = 32
+height = 32
+palette = "battle:37"
+first_row = 5
+
+# Also: 37_2
+[[map]]
+name = "maps/battle_37_1"
+tileset = "battle_37"
+cells = "battle_maps/038"
+width = 32
+height = 32
+palette = "battle:38"
+first_row = 5
+
+# Also: 38_2
+[[map]]
+name = "maps/battle_38_1"
+tileset = "battle_38"
+cells = "battle_maps/039"
+width = 32
+height = 32
+palette = "battle:39"
+first_row = 5
+
+# Also: 39_2
+[[map]]
+name = "maps/battle_39_1"
+tileset = "battle_39"
+cells = "battle_maps/040"
+width = 32
+height = 32
+palette = "battle:40"
+first_row = 5
+
+# Also: 40_2
+[[map]]
+name = "maps/battle_40_1"
+tileset = "battle_22"
+cells = "battle_maps/041"
+width = 32
+height = 32
+palette = "battle:41"
+first_row = 5
+
+# Also: 41_2
+[[map]]
+name = "maps/battle_41_1"
+tileset = "battle_37"
+cells = "battle_maps/048"
+width = 32
+height = 32
+palette = "battle:51"
+first_row = 5
+
+# Also: 42_2
+[[map]]
+name = "maps/battle_42_1"
+tileset = "battle_09"
+cells = "battle_maps/003"
+width = 32
+height = 32
+palette = "battle:33"
+first_row = 5
+
+# Also: 43_2
+[[map]]
+name = "maps/battle_43_1"
+tileset = "battle_04"
+cells = "battle_maps/033"
+width = 32
+height = 32
+palette = "battle:34"
+first_row = 5
+
+# Also: 44_2
+[[map]]
+name = "maps/battle_44_1"
+tileset = "battle_44"
+cells = "battle_maps/045"
+width = 32
+height = 32
+palette = "battle:47"
+first_row = 5
+
+# Also: 45_2
+[[map]]
+name = "maps/battle_45_1"
+tileset = "battle_45"
+cells = "battle_maps/010"
+width = 32
+height = 32
+palette = "battle:10"
+first_row = 5
+
+# Also: 46_2
+[[map]]
+name = "maps/battle_46_1"
+tileset = "battle_46"
+cells = "battle_maps/047"
+width = 32
+height = 32
+palette = "battle:50"
+first_row = 5
+
+# Also: 47_2
+[[map]]
+name = "maps/battle_47_1"
+tileset = "battle_02"
+cells = "battle_maps/011"
+width = 32
+height = 32
+palette = "battle:52"
+first_row = 5
+
+# Also: 48_2
+[[map]]
+name = "maps/battle_48_1"
+tileset = "battle_37"
+cells = "battle_maps/048"
+width = 32
+height = 32
+palette = "battle:38"
+first_row = 5
+
+# Also: 49_2
+[[map]]
+name = "maps/battle_49_1"
+tileset = "battle_49"
+cells = "battle_maps/000"
+width = 32
+height = 32
+palette = "battle:0"
+first_row = 5
+
+# Also: 50_2
+[[map]]
+name = "maps/battle_50_1"
+tileset = "battle_50"
+cells = "battle_maps/034"
+width = 32
+height = 32
+palette = "battle:0"
+first_row = 5
+
+# Also: 51_2
+[[map]]
+name = "maps/battle_51_1"
+tileset = "battle_51"
+cells = "battle_maps/042"
+width = 32
+height = 32
+palette = "battle:44"
+first_row = 5
+
+# Also: 52_2
+[[map]]
+name = "maps/battle_52_1"
+tileset = "battle_52"
+cells = "battle_maps/043"
+width = 32
+height = 32
+palette = "battle:45"
+first_row = 5
+
+# Also: 53_2
+[[map]]
+name = "maps/battle_53_1"
+tileset = "battle_53"
+cells = "battle_maps/044"
+width = 32
+height = 32
+palette = "battle:46"
+first_row = 5
+
+# Also: 54_2
+[[map]]
+name = "maps/battle_54_1"
+tileset = "battle_54"
+cells = "battle_maps/046"
+width = 32
+height = 32
+palette = "battle:48"
+first_row = 5
+
+# Also: 55_2
+[[map]]
+name = "maps/battle_55_1"
+tileset = "battle_55"
+cells = "battle_maps/032"
+width = 32
+height = 32
+palette = "battle:32"
+first_row = 5

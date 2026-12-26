@@ -1,0 +1,2303 @@
+# Super Mario All-Stars + Super Mario World, European version: five games.
+#
+#   solar extract super_mario_all_stars_and_world_europe.toml rom.sfc folder
+#
+# The four games of All-Stars keep their tiles as they are, and build their maps
+# from lists of objects: their graphics are here as sheets. Super Mario World
+# compresses its tiles; its world maps and the backgrounds of its levels are
+# also given as whole pictures.
+#
+# The palette of a sheet is the one that was seen most with its tiles while the
+# game was running: the others are gray, and the game may show the same tiles in
+# several palettes.
+
+[game]
+title = "Super Mario All-Stars + Super Mario World (Europe)"
+size = 0x280000
+crc32 = 0x303205D8
+expand = 0x300000 # where larger blocks go once the free space is full
+
+# After the graphics of Super Mario World.
+[[free]]
+start = 0x26FD9B
+end = 0x270000
+
+# -------------------------------- palettes ---------------------------------
+
+# Found in the video memory while the games were running.
+
+[[palette]]
+name = "smb1_0"
+address = 0x021A23
+
+[[palette]]
+name = "smb1_1"
+address = 0x022F2E
+
+[[palette]]
+name = "smb1_2"
+address = 0x022F6E
+
+[[palette]]
+name = "smb1_3"
+address = 0x022F8E
+
+[[palette]]
+name = "smb1_4"
+address = 0x022FCE
+
+[[palette]]
+name = "smb1_5"
+address = 0x022FEE
+
+[[palette]]
+name = "smb1_6"
+address = 0x02308E
+
+[[palette]]
+name = "smb1_7"
+address = 0x02362E
+
+[[palette]]
+name = "smb2_0"
+address = 0x08BB24
+
+[[palette]]
+name = "smb2_1"
+address = 0x08BBC4
+
+[[palette]]
+name = "smb2_2"
+address = 0x0A005C
+
+[[palette]]
+name = "smb2_3"
+address = 0x0A00BC
+
+[[palette]]
+name = "smb2_4"
+address = 0x0ADA3E
+
+[[palette]]
+name = "smb2_5"
+address = 0x0ADA9E
+
+[[palette]]
+name = "smb2_6"
+address = 0x0AE536
+
+[[palette]]
+name = "smb2_7"
+address = 0x0AE576
+
+[[palette]]
+name = "menu_0"
+address = 0x1E0840
+
+[[palette]]
+name = "smb3_0"
+address = 0x1E0860
+
+[[palette]]
+name = "smb3_1"
+address = 0x1E08A0
+
+[[palette]]
+name = "smb3_2"
+address = 0x1E1E00
+
+[[palette]]
+name = "smb3_3"
+address = 0x1E1E20
+
+[[palette]]
+name = "smb3_4"
+address = 0x1E2100
+
+[[palette]]
+name = "smb3_5"
+address = 0x1E2400
+
+[[palette]]
+name = "smb3_6"
+address = 0x1E2440
+
+[[palette]]
+name = "smb3_7"
+address = 0x1E2480
+
+[[palette]]
+name = "menu_1"
+address = 0x1E24E0
+
+# ----------------------------- title and menu ------------------------------
+
+[[palette]]
+name = "title"
+address = 0x03FA00
+colors = 256
+
+[[palette]]
+name = "menu"
+address = 0x1E3400
+colors = 256
+
+[[block]]
+name = "title_tiles"
+address = 0x008000
+format = "raw"
+size = 0x008000
+type = "tiles"
+bpp = 8
+palette = "title"
+
+[[block]]
+name = "title_tiles_end"
+address = 0x1EC000
+format = "raw"
+size = 0x002000
+type = "tiles"
+bpp = 8
+palette = "title"
+
+[[block]]
+name = "title_cells"
+address = 0x1E0000
+format = "raw"
+size = 0x000800
+type = "binary"
+
+[[block]]
+name = "menu_boxes"
+address = 0x240000
+format = "raw"
+size = 0x00E800
+type = "tiles"
+bpp = 8
+palette = "menu"
+
+[[block]]
+name = "menu_cells"
+address = 0x064000
+format = "raw"
+size = 0x001000
+type = "binary"
+
+[[tileset]]
+name = "title"
+tiles = ["0:title_tiles", "512:title_tiles_end"]
+
+[[tileset]]
+name = "menu"
+tiles = ["0:menu_boxes"]
+
+[[map]]
+name = "screens/title"
+tileset = "title"
+cells = "title_cells"
+width = 32
+height = 32
+palette = "title"
+
+[[map]]
+name = "screens/select_game"
+tileset = "menu"
+cells = "menu_cells"
+width = 64
+height = 32
+screen = [32, 32]
+palette = "menu"
+
+[[table]]
+name = "menu_sprites"
+address = 0x010000
+stride = 0x001000
+count = 8
+format = "raw"
+type = "tiles"
+bpp = 4
+
+# ------------------ Super Mario Bros. and The Lost Levels ------------------
+
+[[table]]
+name = "smb1_logo"
+address = 0x02F000
+stride = 0x001000
+count = 1
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table]]
+name = "smb1_tiles"
+address = 0x030000
+stride = 0x001000
+count = 12
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb1_4"
+
+[[table.entry]]
+number = 1
+palette = "smb1_7"
+
+[[table.entry]]
+number = 2
+palette = "smb1_3"
+
+[[table.entry]]
+number = 3
+palette = "smb1_7"
+
+[[table.entry]]
+number = 4
+palette = "smb1_1"
+
+[[table.entry]]
+number = 5
+palette = "smb1_1"
+
+[[table.entry]]
+number = 6
+palette = "smb1_1"
+
+[[table.entry]]
+number = 7
+palette = "smb1_1"
+
+[[table.entry]]
+number = 9
+palette = "smb1_6"
+
+[[table.entry]]
+number = 11
+palette = "smb1_5"
+
+[[table]]
+name = "smb1_backgrounds"
+address = 0x040000
+stride = 0x001000
+count = 16
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb1_4"
+
+[[table.entry]]
+number = 1
+palette = "smb1_3"
+
+[[table.entry]]
+number = 2
+palette = "smb1_3"
+
+[[table.entry]]
+number = 3
+palette = "smb1_3"
+
+[[table.entry]]
+number = 4
+palette = "smb1_4"
+
+[[table.entry]]
+number = 9
+palette = "smb1_3"
+
+[[table.entry]]
+number = 12
+palette = "smb1_4"
+
+[[table.entry]]
+number = 13
+palette = "smb1_4"
+
+[[table.entry]]
+number = 14
+palette = "smb1_1"
+
+[[table.entry]]
+number = 15
+palette = "smb1_3"
+
+[[table]]
+name = "smb1_player"
+address = 0x050000
+stride = 0x001000
+count = 8
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb1_0"
+
+[[table.entry]]
+number = 1
+palette = "smb1_0"
+
+[[table]]
+name = "menu_tiles"
+address = 0x065000
+stride = 0x001000
+count = 3
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "menu_0"
+
+[[table.entry]]
+number = 1
+palette = "menu_1"
+
+[[table]]
+name = "lost_levels_tiles"
+address = 0x080000
+stride = 0x001000
+count = 8
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb1_4"
+
+[[table.entry]]
+number = 1
+palette = "smb1_7"
+
+[[table.entry]]
+number = 2
+palette = "smb1_3"
+
+[[table.entry]]
+number = 3
+palette = "smb1_2"
+
+[[table.entry]]
+number = 4
+palette = "smb1_7"
+
+[[table.entry]]
+number = 5
+palette = "smb1_1"
+
+[[table.entry]]
+number = 6
+palette = "smb1_7"
+
+[[table.entry]]
+number = 7
+palette = "smb1_1"
+
+# --------------------------- Super Mario Bros. 2 ---------------------------
+
+[[table]]
+name = "smb2_sprites"
+address = 0x0B0000
+stride = 0x001000
+count = 16
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb2_0"
+
+[[table.entry]]
+number = 4
+palette = "smb2_3"
+
+[[table.entry]]
+number = 5
+palette = "smb2_1"
+
+[[table.entry]]
+number = 6
+palette = "smb2_6"
+
+[[table]]
+name = "smb2_tiles"
+address = 0x0C0000
+stride = 0x001000
+count = 23
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb2_2"
+
+[[table.entry]]
+number = 1
+palette = "smb2_6"
+
+[[table.entry]]
+number = 2
+palette = "smb2_6"
+
+[[table.entry]]
+number = 3
+palette = "smb2_6"
+
+[[table.entry]]
+number = 4
+palette = "smb2_3"
+
+[[table.entry]]
+number = 5
+palette = "smb2_6"
+
+[[table.entry]]
+number = 6
+palette = "smb2_6"
+
+[[table.entry]]
+number = 7
+palette = "smb2_6"
+
+[[table.entry]]
+number = 8
+palette = "smb2_4"
+
+[[table.entry]]
+number = 9
+palette = "smb2_4"
+
+[[table.entry]]
+number = 10
+palette = "smb2_5"
+
+[[table.entry]]
+number = 11
+palette = "smb2_6"
+
+[[table.entry]]
+number = 15
+palette = "smb2_4"
+
+[[table]]
+name = "smb2_scenes"
+address = 0x0D8000
+stride = 0x001000
+count = 8
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 3
+palette = "smb2_7"
+
+[[table.entry]]
+number = 6
+palette = "smb2_4"
+
+[[table.entry]]
+number = 7
+palette = "smb2_4"
+
+[[table]]
+name = "smb2_animated"
+address = 0x0E0000
+stride = 0x001000
+count = 23
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb2_4"
+
+[[table.entry]]
+number = 2
+palette = "smb2_4"
+
+[[table.entry]]
+number = 3
+palette = "smb2_4"
+
+[[table.entry]]
+number = 5
+palette = "smb2_4"
+
+[[table.entry]]
+number = 6
+palette = "smb2_4"
+
+[[table.entry]]
+number = 7
+palette = "smb2_4"
+
+[[table.entry]]
+number = 9
+palette = "smb2_4"
+
+[[table.entry]]
+number = 10
+palette = "smb2_4"
+
+[[table.entry]]
+number = 12
+palette = "smb2_4"
+
+[[table.entry]]
+number = 13
+palette = "smb2_6"
+
+[[table.entry]]
+number = 14
+palette = "smb2_6"
+
+[[table.entry]]
+number = 15
+palette = "smb2_6"
+
+# --------------------------- Super Mario Bros. 3 ---------------------------
+
+[[table]]
+name = "smb3_backgrounds"
+address = 0x168000
+stride = 0x001000
+count = 8
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table]]
+name = "smb3_player"
+address = 0x170000
+stride = 0x001000
+count = 16
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 8
+palette = "smb2_0"
+
+[[table]]
+name = "smb3_screens"
+address = 0x1C0000
+stride = 0x001000
+count = 24
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 3
+palette = "smb1_5"
+
+[[table.entry]]
+number = 4
+palette = "smb3_1"
+
+[[table.entry]]
+number = 5
+palette = "menu_0"
+
+[[table.entry]]
+number = 6
+palette = "smb3_0"
+
+[[table.entry]]
+number = 7
+palette = "menu_0"
+
+[[table.entry]]
+number = 12
+palette = "smb3_2"
+
+[[table.entry]]
+number = 13
+palette = "smb3_2"
+
+[[table.entry]]
+number = 14
+palette = "smb3_2"
+
+[[table.entry]]
+number = 15
+palette = "smb3_2"
+
+[[table.entry]]
+number = 19
+palette = "smb3_7"
+
+[[table]]
+name = "smb3_ending"
+address = 0x1E8000
+stride = 0x001000
+count = 4
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb3_1"
+
+[[table]]
+name = "smb3_sprites"
+address = 0x1F0000
+stride = 0x001000
+count = 16
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 0
+palette = "smb3_1"
+
+[[table.entry]]
+number = 1
+palette = "smb3_1"
+
+[[table.entry]]
+number = 4
+palette = "smb3_1"
+
+[[table.entry]]
+number = 5
+palette = "smb3_1"
+
+[[table.entry]]
+number = 8
+palette = "smb3_1"
+
+[[table.entry]]
+number = 9
+palette = "smb3_1"
+
+[[table.entry]]
+number = 10
+palette = "menu_0"
+
+[[table]]
+name = "smb3_tiles"
+address = 0x200000
+stride = 0x001000
+count = 64
+format = "raw"
+type = "tiles"
+bpp = 4
+
+[[table.entry]]
+number = 10
+palette = "smb3_2"
+
+[[table.entry]]
+number = 11
+palette = "smb3_3"
+
+[[table.entry]]
+number = 39
+palette = "menu_0"
+
+[[table.entry]]
+number = 41
+palette = "menu_0"
+
+[[table.entry]]
+number = 43
+palette = "smb3_4"
+
+[[table.entry]]
+number = 56
+palette = "smb3_2"
+
+[[table.entry]]
+number = 57
+palette = "smb3_2"
+
+[[table.entry]]
+number = 58
+palette = "smb3_2"
+
+[[table.entry]]
+number = 60
+palette = "smb3_6"
+
+[[table.entry]]
+number = 61
+palette = "smb3_6"
+
+[[table.entry]]
+number = 62
+palette = "smb3_5"
+
+[[table.entry]]
+number = 63
+palette = "menu_0"
+
+# -------------------- world maps of Super Mario Bros. 3 --------------------
+
+# One byte per block, in screens of 16 x 9 blocks. The game has a table of the
+# palettes of these maps at 0x14C7BF.
+
+[[palette]]
+name = "smb3_map_9E00"
+colors = 128
+
+[[palette.part]]
+address = 0x1E23A0
+to = 16
+rows = 2
+
+[[palette.part]]
+address = 0x1E1E00
+to = 64
+rows = 4
+
+[[palette]]
+name = "smb3_map_9E80"
+colors = 128
+
+[[palette.part]]
+address = 0x1E23A0
+to = 16
+rows = 2
+
+[[palette.part]]
+address = 0x1E1E80
+to = 64
+rows = 4
+
+[[palette]]
+name = "smb3_map_9F00"
+colors = 128
+
+[[palette.part]]
+address = 0x1E23A0
+to = 16
+rows = 2
+
+[[palette.part]]
+address = 0x1E1F00
+to = 64
+rows = 4
+
+[[palette]]
+name = "smb3_map_9F80"
+colors = 128
+
+[[palette.part]]
+address = 0x1E23A0
+to = 16
+rows = 2
+
+[[palette.part]]
+address = 0x1E1F80
+to = 64
+rows = 4
+
+[[palette]]
+name = "smb3_map_A000"
+colors = 128
+
+[[palette.part]]
+address = 0x1E23A0
+to = 16
+rows = 2
+
+[[palette.part]]
+address = 0x1E2000
+to = 64
+rows = 4
+
+[[palette]]
+name = "smb3_map_A080"
+colors = 128
+
+[[palette.part]]
+address = 0x1E23A0
+to = 16
+rows = 2
+
+[[palette.part]]
+address = 0x1E2080
+to = 64
+rows = 4
+
+[[block]]
+name = "smb3_map_blocks"
+address = 0x10CF56
+format = "raw"
+size = 0x000800
+type = "binary"
+
+[[tileset]]
+name = "smb3_map"
+tiles = ["0:smb3_tiles/010", "128:smb3_tiles/011"]
+
+[[block]]
+name = "smb3_map_world_1"
+address = 0x156268
+format = "raw"
+size = 0x000090
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_1"
+tileset = "smb3_map"
+cells = "smb3_map_world_1"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 16
+height = 9
+palette = "smb3_map_9E00"
+
+[[block]]
+name = "smb3_map_world_2"
+address = 0x1562F9
+format = "raw"
+size = 0x000120
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_2"
+tileset = "smb3_map"
+cells = "smb3_map_world_2"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 32
+height = 9
+screen = [16, 9]
+palette = "smb3_map_9E80"
+
+[[block]]
+name = "smb3_map_world_3"
+address = 0x15641A
+format = "raw"
+size = 0x0001B0
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_3"
+tileset = "smb3_map"
+cells = "smb3_map_world_3"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 48
+height = 9
+screen = [16, 9]
+palette = "smb3_map_9E00"
+
+[[block]]
+name = "smb3_map_world_4"
+address = 0x1565CB
+format = "raw"
+size = 0x000120
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_4"
+tileset = "smb3_map"
+cells = "smb3_map_world_4"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 32
+height = 9
+screen = [16, 9]
+palette = "smb3_map_9F00"
+
+[[block]]
+name = "smb3_map_world_5"
+address = 0x1566EC
+format = "raw"
+size = 0x000120
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_5"
+tileset = "smb3_map"
+cells = "smb3_map_world_5"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 32
+height = 9
+screen = [16, 9]
+palette = "smb3_map_9F00"
+
+[[block]]
+name = "smb3_map_world_6"
+address = 0x15680D
+format = "raw"
+size = 0x0001B0
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_6"
+tileset = "smb3_map"
+cells = "smb3_map_world_6"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 48
+height = 9
+screen = [16, 9]
+palette = "smb3_map_9F80"
+
+[[block]]
+name = "smb3_map_world_7"
+address = 0x1569BE
+format = "raw"
+size = 0x000120
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_7"
+tileset = "smb3_map"
+cells = "smb3_map_world_7"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 32
+height = 9
+screen = [16, 9]
+palette = "smb3_map_A000"
+
+[[block]]
+name = "smb3_map_world_8"
+address = 0x156ADF
+format = "raw"
+size = 0x000240
+type = "binary"
+
+[[map]]
+name = "smb3_maps/world_8"
+tileset = "smb3_map"
+cells = "smb3_map_world_8"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 64
+height = 9
+screen = [16, 9]
+palette = "smb3_map_A080"
+
+[[block]]
+name = "smb3_map_warp_zone"
+address = 0x156D20
+format = "raw"
+size = 0x000090
+type = "binary"
+
+[[map]]
+name = "smb3_maps/warp_zone"
+tileset = "smb3_map"
+cells = "smb3_map_warp_zone"
+blocks = "smb3_map_blocks"
+layout = "columns"
+width = 16
+height = 9
+palette = "smb3_map_9E00"
+
+# ---------------------------- Super Mario World ----------------------------
+
+# Palettes of the levels, made like the game does: two rows of the background,
+# two of the ground, then what all the levels share.
+
+[[palette]]
+name = "world_level"
+colors = 256
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x1830B8
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183180
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 10
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[palette.part]]
+address = 0x182BF4
+to = 129
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x1832BC
+to = 134
+colors = 10
+
+[[table]]
+name = "world_tiles"
+split = [0x183983, 0x1839B5, 0x1839E7]
+count = 50
+format = "SC_LZ1"
+type = "tiles"
+bpp = 3
+
+[[table.entry]]
+number = 1
+palette = "world_level"
+first_color = 192
+
+[[table.entry]]
+number = 8
+palette = "world_main"
+first_color = 64
+
+[[table.entry]]
+number = 21
+palette = "world_level"
+first_color = 80
+
+[[table.entry]]
+number = 23
+palette = "world_level"
+first_color = 80
+
+[[table.entry]]
+number = 25
+palette = "world_level"
+first_color = 0
+
+[[table.entry]]
+number = 27
+palette = "world_level"
+first_color = 0
+
+[[table.entry]]
+number = 28
+palette = "world_main"
+first_color = 80
+
+[[table.entry]]
+number = 29
+palette = "world_main"
+first_color = 64
+
+[[table.entry]]
+number = 30
+palette = "world_main"
+first_color = 64
+
+[[table.entry]]
+number = 40
+bpp = 2
+palette = "world_level"
+first_color = 8
+
+[[table.entry]]
+number = 41
+bpp = 2
+palette = "world_level"
+first_color = 8
+
+[[table.entry]]
+number = 42
+bpp = 2
+palette = "world_level"
+first_color = 8
+
+[[table.entry]]
+number = 43
+bpp = 2
+palette = "world_level"
+first_color = 8
+
+[[table.entry]]
+number = 47
+bpp = 4
+
+[[block]]
+name = "world_player"
+address = 0x250000
+format = "SC_LZ1"
+type = "tiles"
+bpp = 4
+palette = "world_level"
+first_color = 128
+
+[[block]]
+name = "world_animated"
+address = 0x253FC0
+format = "SC_LZ1"
+type = "tiles"
+bpp = 3
+palette = "world_level"
+first_color = 96
+
+# ------------------------------- world maps --------------------------------
+
+# One plane of 64 x 128 cells: the main map, then the six others, side by side.
+# The low bytes of its cells are in one block, the high bytes in another.
+# Places, paths and what appears on them are on the other layer, made of blocks.
+
+[[palette]]
+name = "world_main"
+colors = 128
+
+[[palette.part]]
+address = 0x183400
+to = 65
+colors = 7
+rows = 4
+
+[[palette.part]]
+address = 0x183518
+to = 41
+colors = 7
+rows = 6
+
+[[palette.part]]
+address = 0x1835DC
+to = 8
+colors = 8
+rows = 2
+
+[[palette]]
+name = "world_yoshis_island"
+colors = 128
+
+[[palette.part]]
+address = 0x1833C8
+to = 65
+colors = 7
+rows = 4
+
+[[palette.part]]
+address = 0x183518
+to = 41
+colors = 7
+rows = 6
+
+[[palette.part]]
+address = 0x1835DC
+to = 8
+colors = 8
+rows = 2
+
+[[palette]]
+name = "world_vanilla_dome"
+colors = 128
+
+[[palette.part]]
+address = 0x183470
+to = 65
+colors = 7
+rows = 4
+
+[[palette.part]]
+address = 0x183518
+to = 41
+colors = 7
+rows = 6
+
+[[palette.part]]
+address = 0x1835DC
+to = 8
+colors = 8
+rows = 2
+
+[[palette]]
+name = "world_forest_of_illusion"
+colors = 128
+
+[[palette.part]]
+address = 0x1834A8
+to = 65
+colors = 7
+rows = 4
+
+[[palette.part]]
+address = 0x183518
+to = 41
+colors = 7
+rows = 6
+
+[[palette.part]]
+address = 0x1835DC
+to = 8
+colors = 8
+rows = 2
+
+[[palette]]
+name = "world_valley_of_bowser"
+colors = 128
+
+[[palette.part]]
+address = 0x183470
+to = 65
+colors = 7
+rows = 4
+
+[[palette.part]]
+address = 0x183518
+to = 41
+colors = 7
+rows = 6
+
+[[palette.part]]
+address = 0x1835DC
+to = 8
+colors = 8
+rows = 2
+
+[[palette]]
+name = "world_special_world"
+colors = 128
+
+[[palette.part]]
+address = 0x1834E0
+to = 65
+colors = 7
+rows = 4
+
+[[palette.part]]
+address = 0x183518
+to = 41
+colors = 7
+rows = 6
+
+[[palette.part]]
+address = 0x1835DC
+to = 8
+colors = 8
+rows = 2
+
+[[palette]]
+name = "world_star_world"
+colors = 128
+
+[[palette.part]]
+address = 0x183438
+to = 65
+colors = 7
+rows = 4
+
+[[palette.part]]
+address = 0x183518
+to = 41
+colors = 7
+rows = 6
+
+[[palette.part]]
+address = 0x1835DC
+to = 8
+colors = 8
+rows = 2
+
+[[block]]
+name = "world_map_low"
+address = 0x1A2533
+format = "SC_RLE2"
+size = 0x002000
+type = "binary"
+
+[[block]]
+name = "world_map_high"
+address = 0x1A402B
+format = "SC_RLE2"
+size = 0x002000
+type = "binary"
+
+[[block]]
+name = "world_places"
+address = 0x15F7DF
+format = "raw"
+size = 0x000800
+type = "binary"
+
+[[block]]
+name = "world_blocks"
+address = 0x1AD000
+format = "raw"
+size = 0x000800
+type = "binary"
+
+[[tileset]]
+name = "world_map"
+tiles = ["0:world_tiles/028", "128:world_tiles/029", "256:world_tiles/008", "384:world_tiles/030"]
+
+[[map]]
+name = "world_maps/main"
+tileset = "world_map"
+cells = "world_map_low"
+high = "world_map_high"
+plane = [64, 128]
+screen = [32, 32]
+from = [0, 0]
+width = 64
+height = 64
+palette = "world_main"
+
+[[map]]
+name = "world_maps/yoshis_island"
+tileset = "world_map"
+cells = "world_map_low"
+high = "world_map_high"
+plane = [64, 128]
+screen = [32, 32]
+from = [0, 64]
+width = 30
+height = 21
+palette = "world_yoshis_island"
+
+[[map]]
+name = "world_maps/vanilla_dome"
+tileset = "world_map"
+cells = "world_map_low"
+high = "world_map_high"
+plane = [64, 128]
+screen = [32, 32]
+from = [0, 85]
+width = 30
+height = 21
+palette = "world_vanilla_dome"
+
+[[map]]
+name = "world_maps/forest_of_illusion"
+tileset = "world_map"
+cells = "world_map_low"
+high = "world_map_high"
+plane = [64, 128]
+screen = [32, 32]
+from = [0, 106]
+width = 30
+height = 21
+palette = "world_forest_of_illusion"
+
+[[map]]
+name = "world_maps/valley_of_bowser"
+tileset = "world_map"
+cells = "world_map_low"
+high = "world_map_high"
+plane = [64, 128]
+screen = [32, 32]
+from = [30, 64]
+width = 32
+height = 21
+palette = "world_valley_of_bowser"
+
+[[map]]
+name = "world_maps/special_world"
+tileset = "world_map"
+cells = "world_map_low"
+high = "world_map_high"
+plane = [64, 128]
+screen = [32, 32]
+from = [30, 85]
+width = 32
+height = 21
+palette = "world_special_world"
+
+[[map]]
+name = "world_maps/star_world"
+tileset = "world_map"
+cells = "world_map_low"
+high = "world_map_high"
+plane = [64, 128]
+screen = [32, 32]
+from = [30, 106]
+width = 32
+height = 21
+palette = "world_star_world"
+
+[[map]]
+name = "world_maps/main_places"
+tileset = "world_map"
+cells = "world_places"
+blocks = "world_blocks"
+layout = "columns"
+plane = [32, 64]
+screen = [16, 16]
+width = 32
+height = 32
+palette = "world_main"
+
+[[map]]
+name = "world_maps/other_places"
+tileset = "world_map"
+cells = "world_places"
+blocks = "world_blocks"
+layout = "columns"
+plane = [32, 64]
+screen = [16, 16]
+from = [0, 32]
+width = 32
+height = 32
+palette = "world_yoshis_island"
+
+# ---------------------------- level backgrounds ----------------------------
+
+# Each one in the colors and with the tiles of a level that shows it. The game
+# finds them with 16-bit pointers scattered in the table of the levels, and
+# chooses the blocks from the address: they have to stay where they are.
+
+[[block]]
+name = "world_blocks_0"
+address = 0x161100
+format = "raw"
+size = 0x000800
+type = "binary"
+
+[[block]]
+name = "world_blocks_1"
+address = 0x161900
+format = "raw"
+size = 0x000800
+type = "binary"
+
+[[palette]]
+name = "level_1_0"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x1830B8
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183180
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_07"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/027", "384:world_tiles/021"]
+
+[[block]]
+name = "background_hills_blue"
+address = 0x15D900
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/hills_blue"
+tileset = "level_07"
+cells = "background_hills_blue"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_1_0"
+
+[[palette]]
+name = "level_4_2"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x183100
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x1831B0
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_09"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/013", "384:world_tiles/026"]
+
+[[block]]
+name = "background_underwater"
+address = 0x15DAB9
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/underwater"
+tileset = "level_09"
+cells = "background_underwater"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_4_2"
+
+[[palette]]
+name = "level_0_0"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x1830A0
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183180
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_00"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/025", "384:world_tiles/021"]
+
+[[block]]
+name = "background_hills_low"
+address = 0x15DC71
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/hills_low"
+tileset = "level_00"
+cells = "background_hills_low"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_0_0"
+
+[[palette]]
+name = "level_0_1"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x1830A0
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183198
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_08"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/025", "384:world_tiles/022"]
+
+[[block]]
+name = "background_clouds"
+address = 0x15DD44
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/clouds"
+tileset = "level_08"
+cells = "background_clouds"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_0_1"
+
+[[block]]
+name = "background_hills_grey"
+address = 0x15DE54
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/hills_grey"
+tileset = "level_00"
+cells = "background_hills_grey"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_1_0"
+
+[[palette]]
+name = "level_2_0"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x1830D0
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183180
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[block]]
+name = "background_rocks"
+address = 0x15DF59
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/rocks"
+tileset = "level_00"
+cells = "background_rocks"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_2_0"
+
+[[palette]]
+name = "level_3_3"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x1830E8
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x1831C8
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_01"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/027", "384:world_tiles/024"]
+
+[[block]]
+name = "background_castle_columns"
+address = 0x15E103
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/castle_columns"
+tileset = "level_01"
+cells = "background_castle_columns"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_3_3"
+
+[[block]]
+name = "background_mountains"
+address = 0x15E472
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/mountains"
+tileset = "level_00"
+cells = "background_mountains"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_0_0"
+
+[[palette]]
+name = "level_1_1"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x1830B8
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183198
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_04"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/027", "384:world_tiles/008"]
+
+[[block]]
+name = "background_checkered"
+address = 0x15E674
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/checkered"
+tileset = "level_04"
+cells = "background_checkered"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_1_1"
+
+[[palette]]
+name = "level_5_1"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x183118
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183198
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_06"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/012", "384:world_tiles/022"]
+
+[[block]]
+name = "background_cave_dark"
+address = 0x15E684
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/cave_dark"
+tileset = "level_06"
+cells = "background_cave_dark"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_5_1"
+
+[[block]]
+name = "background_rocks_green"
+address = 0x15E7C0
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/rocks_green"
+tileset = "level_00"
+cells = "background_rocks_green"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_0_0"
+
+[[palette]]
+name = "level_5_4"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x183118
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x1831E0
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[block]]
+name = "background_empty"
+address = 0x15E8EE
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/empty"
+tileset = "level_01"
+cells = "background_empty"
+blocks = "world_blocks_0"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_5_4"
+
+[[palette]]
+name = "level_6_2"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x183130
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x1831B0
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_03"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/012", "384:world_tiles/026"]
+
+[[block]]
+name = "background_cave"
+address = 0x15E8FE
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/cave"
+tileset = "level_03"
+cells = "background_cave"
+blocks = "world_blocks_1"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_6_2"
+
+[[palette]]
+name = "level_7_0"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x183148
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183180
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[block]]
+name = "background_forest"
+address = 0x15EC82
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/forest"
+tileset = "level_00"
+cells = "background_forest"
+blocks = "world_blocks_1"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_7_0"
+
+[[palette]]
+name = "level_6_4"
+colors = 128
+
+[[palette.part]]
+address = 0x182BE9
+to = 1
+colors = 1
+rows = 8
+step = 0
+
+[[palette.part]]
+address = 0x183160
+to = 8
+colors = 8
+rows = 2
+
+[[palette.part]]
+address = 0x183130
+to = 2
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x1831E0
+to = 34
+colors = 6
+rows = 2
+
+[[palette.part]]
+address = 0x183240
+to = 66
+colors = 6
+rows = 4
+
+[[palette.part]]
+address = 0x183664
+to = 41
+colors = 7
+rows = 3
+
+[[tileset]]
+name = "level_05"
+tiles = ["0:world_tiles/020", "128:world_tiles/023", "256:world_tiles/012", "384:world_tiles/007"]
+
+[[block]]
+name = "background_ghost_house"
+address = 0x15EF80
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/ghost_house"
+tileset = "level_05"
+cells = "background_ghost_house"
+blocks = "world_blocks_1"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_6_4"
+
+[[block]]
+name = "background_ghost_ship"
+address = 0x15F175
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/ghost_ship"
+tileset = "level_05"
+cells = "background_ghost_ship"
+blocks = "world_blocks_1"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_6_4"
+
+[[block]]
+name = "background_castle"
+address = 0x15F45A
+format = "SC_RLE1"
+type = "binary"
+
+[[map]]
+name = "backgrounds/castle"
+tileset = "level_01"
+cells = "background_castle"
+blocks = "world_blocks_1"
+layout = "columns"
+screen = [16, 27]
+width = 32
+height = 27
+palette = "level_3_3"

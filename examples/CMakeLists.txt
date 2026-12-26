@@ -1,0 +1,12 @@
+file(GLOB sources CONFIGURE_DEPENDS tools/*.c basics/*.c games/*/*.c)
+foreach(source ${sources})
+  get_filename_component(name ${source} NAME_WE)
+  get_filename_component(directory ${source} DIRECTORY)
+  get_filename_component(group ${directory} NAME)
+  set(target example_${group}_${name})
+  add_executable(${target} ${source} common/example.c)
+  target_include_directories(${target} PRIVATE common)
+  target_link_libraries(${target} PRIVATE solarcompress)
+  set_target_properties(${target} PROPERTIES OUTPUT_NAME ${name}
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/${group})
+endforeach()
